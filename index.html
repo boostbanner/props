@@ -70,7 +70,7 @@ tbody tr{cursor:pointer}tbody tr:hover{background:color-mix(in srgb,var(--hit) 1
 <div id="chart" aria-hidden="true"></div><p class="note" id="cx" style="margin:0"></p>
 <div class="set"><button type="button" id="dn" aria-label="Lower the line">−</button><input id="ln" type="range" min="1" max="10" value="1" aria-label="Line"><button type="button" id="up" aria-label="Raise the line">+</button></div>
 <div class="nums" aria-live="polite"><div><div class="big" id="n1">–</div><small id="n1t">this season</small></div><div><div class="big" id="n2">–</div><small>last 10</small></div><div><div class="big" id="n3">–</div><small>break-even odds</small></div></div>
-<div class="acts"><button type="button" class="main" id="addh">Add to parlay</button><a class="btn" id="shh" target="_blank" rel="noopener">Share on X</a></div>
+<div class="acts"><button type="button" class="main" id="addh">Add to parlay</button><a class="btn" id="bsh" target="_blank" rel="noopener">Get betslip</a><a class="btn" id="shh" target="_blank" rel="noopener">Share on X</a></div><div id="bsn"><p class="note">Get betslip opens a public X post. @Playbook replies with a slip to check at your sportsbook. 21+ where legal.</p></div>
 </section>
 <aside class="card" id="slip"><h2>Parlay builder</h2>
 <div class="pick"><label>Legs<select id="k"><option>2</option><option selected>3</option><option>4</option><option>5</option></select></label>
@@ -80,7 +80,7 @@ tbody tr{cursor:pointer}tbody tr:hover{background:color-mix(in srgb,var(--hit) 1
 <p class="note" id="msg" aria-live="polite"></p><ul id="li"></ul>
 <div id="sum" hidden><div class="nums"><div><div class="big" id="ch"></div><small>chance, by season records</small></div><div><div class="big" id="fp"></div><small>break-even profit on $100</small></div></div>
 <label>What your sportsbook pays on $100<input id="pay" inputmode="decimal" autocomplete="off" placeholder="Profit, like 25"></label><p id="vd" aria-live="polite"></p>
-<div class="acts"><a class="btn main" id="shp" target="_blank" rel="noopener">Share on X</a><button id="cl" type="button">Clear</button></div></div></aside>
+<div class="acts"><a class="btn main" id="bsp" target="_blank" rel="noopener">Get betslip</a><a class="btn" id="shp" target="_blank" rel="noopener">Share on X</a><button id="cl" type="button">Clear</button></div><p class="note">Get betslip opens a public X post. @Playbook replies with a slip to check at your sportsbook. 21+ where legal.</p></div></aside>
 </div></main>
 <section class="band" style="padding-top:0"><div class="in card">
 <div class="bar"><div><h2 id="bt">Today’s board</h2><p class="note" id="src"></p></div><div class="sel"><label>Show<select id="who"><option value="t">Playing today</option><option value="e">Everyone</option></select></label><label>Sort by<select id="so"><option value="top">Top players</option><option value="p">Highest hit rate</option><option value="l">Best last 10</option></select></label></div></div>
@@ -94,7 +94,7 @@ tbody tr{cursor:pointer}tbody tr:hover{background:color-mix(in srgb,var(--hit) 1
 <footer class="band"><div class="in"><h2>How it works</h2>
 <p>Hit counts come from this season’s box scores. Soccer covers the Premier League, La Liga and the Champions League. A game counts if the player appeared. In the NFL, the box score must list a stat for them. Scores, schedules and injuries are refreshed once a day.</p>
 <p>Break-even odds turn the season record into a price. NFL, NHL and soccer are marked down because records there overstated the next game. The odds don’t know about injuries, opponents or lineup changes. The parlay chance multiplies the legs and assumes different games.</p>
-<p>Past results, not betting advice, and no promise of profit. Not affiliated with any league or sportsbook. If gambling stops being fun, call <span style="white-space:nowrap">1-800-GAMBLER</span>.</p></div></footer>
+<p>Past results, not betting advice, and no promise of profit. Not affiliated with any league, sportsbook or Playbook. If gambling stops being fun, call <span style="white-space:nowrap">1-800-GAMBLER</span>.</p></div></footer>
 <dialog id="gate" aria-labelledby="gh"><h2 id="gh">Unlock every player</h2><p>Free, in two quick steps.</p><ol>
 <li><b>1. Follow me on X</b><a class="btn" id="gf" href="https://x.com/intent/follow?screen_name=boostbanner" target="_blank" rel="noopener">Follow @boostbanner</a></li>
 <li><b>2. Copy the link to my post</b><p class="note" style="margin:0 0 10px">On the post, tap Share, then Copy link.</p><a class="btn" id="gp" target="_blank" rel="noopener">Open my post</a><input id="gl" type="url" inputmode="url" autocomplete="off" aria-label="Link to the post" placeholder="Paste the link here"></li></ol>
@@ -126,6 +126,9 @@ const nm=r=>SP[r.s].s[r.b.st][0],lab=r=>`${r.b.pl} ${r.t}+ ${nm(r)}`,std=s=>O[s]
 const find=i=>{const[s,pl,tm,st,t]=i.split('|'),b=D[s]?.find(b=>b.pl===pl&&b.st===st&&b.tm===tm)||D[s]?.find(b=>b.pl===pl&&b.st===st);return b&&row(s,b,+t)},mine=()=>L.map(find).filter(Boolean);
 const hard=r=>r.t/SP[r.s].s[r.b.st].at(-1),S={top:(a,b)=>(b.h/b.n>=.6)-(a.h/a.n>=.6)||hard(b)-hard(a)||b.p-a.p,p:(a,b)=>b.h/b.n-a.h/a.n||b.n-a.n,l:(a,b)=>b.l/b.z.length-a.l/a.z.length||hard(b)-hard(a)};
 const tw=t=>'https://x.com/intent/post?text='+encodeURIComponent(t+(LINK?'\n\n'+LINK:'')+'\n\nvia @boostbanner');
+// betslip request: @Playbook goes last, since a post that starts with a handle is shown to fewer people
+const bet=r=>{const k=r.b.st,t=r.t,n=r.b.pl;if(t===1&&k==='TD')return n+' anytime touchdown';if(t===1&&k==='G')return n+' anytime goal scorer';return`${n} ${t}+ ${{TD:'touchdowns',PRA:'pts + reb + ast',THREES:'made threes'}[k]||nm(r)}`};
+const slipUrl=X=>{const top=(X.length>1?X.length+'-leg parlay\n\n':'')+X.map(bet).join('\n')+'\n\n@Playbook',end=`\n\nbuilt at ${LINK} via @boostbanner`;return'https://x.com/intent/post?text='+encodeURIComponent(top+(top.length>205?'\n'+LINK:end))};
 const day=d=>new Date(d+'T12:00').toLocaleDateString('en-US',{month:'long',day:'numeric'});
 // player card
 function show(r,scroll){C=r;if(r.s!==sp)sport(r.s,true);const b=r.b,m=vs(r);$('pn').textContent=b.pl;$('pm').innerHTML=`${SP[r.s].n}, ${esc(b.tm)}${m?' '+esc(m):''}${tag(r)}`;
@@ -135,7 +138,7 @@ function show(r,scroll){C=r;if(r.s!==sp)sport(r.s,true);const b=r.b,m=vs(r);$('p
 function line(t){if(!C)return;t=Math.max(1,Math.min(+$('ln').max,Math.round(t)));C=row(C.s,C.b,t);const mx=+$('chart').dataset.mx,v=C.b.v.slice(-20);$('ln').value=t;$('ln').setAttribute('aria-valuetext',lab(C));
  [...$('chart').querySelectorAll('i')].forEach((e,i)=>e.classList.toggle('h',v[i]>=t));$('rule').style.bottom=Math.min(97,100*t/mx)+'%';$('rule').firstChild.textContent=t+'+';
  $('n1').textContent=pc(C.h/C.n);$('n1t').textContent=`${C.h} of ${C.n} this season`;$('n2').textContent=C.l+'/'+C.z.length;$('n3').textContent=C.h?am(C.p):'None';
- $('shh').href=tw(`${lab(C)}\n\n${C.h} of ${C.n} this season\n${C.l} of the last ${C.z.length}\nBreak-even odds: ${C.h?am(C.p):'never hit'}`);btn()}
+ $('shh').href=tw(`${lab(C)}\n\n${C.h} of ${C.n} this season\n${C.l} of the last ${C.z.length}\nBreak-even odds: ${C.h?am(C.p):'never hit'}`);$('bsh').href=slipUrl([C]);$('bsh').hidden=$('bsn').hidden=!C.h||hurt(C)==='out'||!!(live()&&!game(C));btn()}
 const btn=()=>{if(C){const on=L.includes(C.id);$('addh').textContent=on?'In your parlay ✓':'Add to parlay';$('addh').disabled=!C.h}};
 const drag=e=>{if(e.type==='pointermove'&&!e.buttons)return;const b=$('chart').getBoundingClientRect();line((b.bottom-e.clientY)/b.height*$('chart').dataset.mx)};
 $('chart').addEventListener('pointerdown',e=>{if(e.pointerType==='touch'&&!e.target.closest('#rule'))return;$('chart').setPointerCapture(e.pointerId);drag(e)});$('chart').addEventListener('pointermove',e=>{if($('chart').hasPointerCapture(e.pointerId))drag(e)});$('chart').addEventListener('click',e=>{if(!e.target.closest('#rule'))drag(e)});
@@ -163,7 +166,7 @@ function slip(){const X=mine(),p=X.reduce((a,r)=>a*r.p,1);$('sum').hidden=!X.len
  $('ch').textContent=pc(p);$('fp').textContent='$'+Math.round(100*(1/p-1)).toLocaleString();const v=parseFloat($('pay').value.replace(/[$,+]/g,''));let t='';const add=x=>t+=(t?' ':'')+x;
  if(v>0){const nd=1/(1+v/100),g=Math.round(100*p)-Math.round(100*nd);add(`$${v.toLocaleString()} has to win ${Math.round(100*nd)}% of the time. The records say ${pc(p)}, `+(p>=nd?`${g>0?g+' '+(g===1?'point':'points')+' over':'about even'}. Check news and lineups first, since the sportsbook may know something the record doesn’t.`:g<0?`${-g} ${g===-1?'point':'points'} short.`:'just short.'))}
  if(new Set(X.map(gid)).size<X.length)add('Two legs come from the same game, so this chance is less reliable.');for(const r of X)if(hurt(r)==='out')add(r.b.pl+' is listed out.');else if(live()&&!game(r))add(r.b.pl+' has no game left today.');$('vd').textContent=t;
- $('shp').href=tw(`My ${X.length}-leg parlay:\n\n${X.map(r=>`${lab(r)} (${r.h} of ${r.n})`).join('\n')}\n\nSeason records say ${pc(p)}`);
+ if(X.length)$('bsp').href=slipUrl(X);$('shp').href=tw(`My ${X.length}-leg parlay:\n\n${X.map(r=>`${lab(r)} (${r.h} of ${r.n})`).join('\n')}\n\nSeason records say ${pc(p)}`);
  $('dk').textContent=X.length?`${X.length} ${X.length===1?'leg':'legs'}, ${pc(p)} chance by record`:'Tap + on any prop to start a parlay';$('db').textContent=X.length?'View parlay':'Build a parlay';if(!open){$('dk').textContent='Follow to unlock every player';$('db').textContent='Unlock free'}}
 const say=()=>{$('msg').textContent=live()?'Uses games that haven’t started, one leg per game. Skips anyone listed out or questionable. Check soccer lineups yourself.':'Today’s schedule isn’t loaded, so check that each player has a game.'};
 function pick(){let Q=$('fr').value==='all'?Object.keys(SP):[sp];const now=live();Q=Q.filter(s=>D[s]&&(!now||left(s).length));const k=+$('k').value,G=1/(1+$('tg').value/100),q=G**(1/k);
