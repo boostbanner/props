@@ -113,7 +113,7 @@ nfl:Array.from({length:13},(_,i)=>`<path d="M${i*100} 0V420"/>`+Array.from({leng
 nhl:'<g stroke-width="9"><path d="M600 0V420"/><circle cx="240" cy="110" r="66" stroke-width="4"/><circle cx="240" cy="330" r="66" stroke-width="4"/><circle cx="960" cy="110" r="66" stroke-width="4"/><circle cx="960" cy="330" r="66" stroke-width="4"/></g><g stroke-width="13"><path d="M430 0V420M770 0V420"/><circle cx="600" cy="210" r="84" stroke-width="4"/></g>',
 soccer:'<path d="M600 0V420M0 70H180V350H0M0 140H70V280H0M1200 70H1020V350H1200M1200 140H1130V280H1200M180 150a75 75 0 0 1 0 120M1020 150a75 75 0 0 0 0 120"/><circle cx="600" cy="210" r="92"/>'};
 // unlock: honor system, the page can't see who follows. POST = link to the launch post once it's up
-const POST='';let open=false,fol=false,want=null;try{open=localStorage.getItem('unlock-v1')==='1'}catch{}
+const POST='https://x.com/boostbanner/status/2137749130390737054';let open=false,fol=false,want=null;try{open=localStorage.getItem('unlock-v1')==='1'}catch{}
 const D={},O={};let T=null,META={},sp='nba',lim=12,L=[],C=null,sel=0,H=[];
 try{const v=JSON.parse(localStorage.getItem('parlay-v1'));if(Array.isArray(v))L=v}catch{}
 const save=()=>{try{localStorage.setItem('parlay-v1',JSON.stringify(L))}catch{}};
