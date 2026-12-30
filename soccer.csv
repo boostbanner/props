@@ -10,8 +10,8 @@ Abde Rebbach,ALA,SOG,1 0 0 0 2 0 0 0 1 0 0 0 0 0 0 0 0
 Abdoul Ouattara,IPS,A,0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0
 Abdoul Ouattara,IPS,SH,0 0 0 0 1 1 1 0 1 0 1 0 0 0 0 1 0
 Abdoul Ouattara,IPS,SOG,0 0 0 0 1 1 0 0 0 0 1 0 0 0 0 0 0
-Abdukodir Khusanov,MNC,SH,0 0 0 0 0 0 0 1 1 0 0 0 0 1 1 0 1 0
-Abdukodir Khusanov,MNC,SOG,0 0 0 0 0 0 0 1 1 0 0 0 0 0 1 0 0 0
+Abdukodir Khusanov,MNC,SH,0 0 0 0 0 0 0 1 1 0 0 0 0 1 1 0 1 0 0
+Abdukodir Khusanov,MNC,SOG,0 0 0 0 0 0 0 1 1 0 0 0 0 0 1 0 0 0 0
 Abel Bretones,OSA,SH,0 1 1 0 0 0 0 0 0 0 0 1
 Abiel Osorio,ELC,SH,3 0 4 2 0 1 0 0 0 0 0 2 2
 Abiel Osorio,ELC,SOG,1 0 1 1 0 0 0 0 0 0 0 0 1
@@ -133,9 +133,9 @@ Andrés García,GET,SOG,0 0 0 0 0 1 0 0 0 1 0 0 0 1 0 0
 Andrés Martín,RAC,SH,6 3 0 2 1 3
 Andrés Martín,RAC,SOG,1 2 0 2 0 1
 Andy Diouf,INT,SH,1 3 0 0 0
-Andy Robertson,TOT,A,0 0 0 0 1 1 0 0 0 0 1 0 1 0 0
-Andy Robertson,TOT,SH,0 1 0 1 0 0 1 2 0 0 0 0 0 0 0
-Andy Robertson,TOT,SOG,0 1 0 0 0 0 0 2 0 0 0 0 0 0 0
+Andy Robertson,TOT,A,0 0 0 0 1 1 0 0 0 0 1 0 1 0 0 0
+Andy Robertson,TOT,SH,0 1 0 1 0 0 1 2 0 0 0 0 0 0 0 0
+Andy Robertson,TOT,SOG,0 1 0 0 0 0 0 2 0 0 0 0 0 0 0 0
 Ange N'Guessan,SLP,SH,2 0 1 0 0
 Angelo Stiller,VFB,A,1 1 0 0 0
 Angelo Stiller,VFB,SH,0 0 3 0 2
@@ -151,11 +151,12 @@ Anthony Gordon,BAR,A,2 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0
 Anthony Gordon,BAR,G,0 0 0 0 0 0 0 1 1 0 0 0 1 0 0 0 2 0 0 1 0 0 0
 Anthony Gordon,BAR,SH,1 2 4 2 1 0 3 3 5 3 0 3 1 3 1 2 5 4 1 4 1 2 3
 Anthony Gordon,BAR,SOG,1 0 2 1 0 0 0 2 4 2 0 3 1 1 1 1 3 2 1 1 1 1 1
-Antoine Semenyo,MNC,A,0 1 1 0 0 1 0 0 0 0 0 0 0 0 0
-Antoine Semenyo,MNC,SH,1 2 2 1 0 2 1 6 0 2 5 0 1 2 3
-Antoine Semenyo,MNC,SOG,1 1 0 1 0 2 0 1 0 0 3 0 0 0 2
-Anton Stach,LEE,SH,3 1 1 1 1 2 2 0 2 0 0 1 0 1
-Anton Stach,LEE,SOG,1 0 1 0 0 0 1 0 0 0 0 0 0 0
+Antoine Semenyo,MNC,A,0 1 1 0 0 1 0 0 0 0 0 0 0 0 0 0
+Antoine Semenyo,MNC,SH,1 2 2 1 0 2 1 6 0 2 5 0 1 2 3 2
+Antoine Semenyo,MNC,SOG,1 1 0 1 0 2 0 1 0 0 3 0 0 0 2 0
+Anton Stach,LEE,G,1 0 0 0 0 0 0 0 0 0 0 0 0 0 2
+Anton Stach,LEE,SH,3 1 1 1 1 2 2 0 2 0 0 1 0 1 2
+Anton Stach,LEE,SOG,1 0 1 0 0 0 1 0 0 0 0 0 0 0 2
 Antonee Robinson,FUL,SH,1 0 2 1 0 0 0 1 0 0 0 0 0 1 1
 Antonee Robinson,FUL,SOG,0 0 0 0 0 0 0 1 0 0 0 0 0 1 0
 Antonio Blanco,ALA,SH,3 0 1 2 1 0 0 0 0 1 1 0 0 4 1 2
@@ -170,14 +171,14 @@ Antony,BET,SH,5 4 6 4 6 4 9 0 0 4 2 1 1 1 3 3 1 1 0 1
 Antony,BET,SOG,2 1 2 1 1 3 4 0 0 0 1 1 0 0 1 2 1 0 0 0
 António Silva,BOU,SH,0 1 1 2 0 2 0 0 0 0 1 1 0 3 2 4 0
 António Silva,BOU,SOG,0 0 1 0 0 1 0 0 0 0 0 1 0 1 0 2 0
-Ao Tanaka,LEE,SH,0 2 1 2 1 2 1 0 2 3 1 0 0 2 1 0
-Ao Tanaka,LEE,SOG,0 0 0 0 1 1 1 0 0 1 0 0 0 0 0 0
+Ao Tanaka,LEE,SH,0 2 1 2 1 2 1 0 2 3 1 0 0 2 1 0 2
+Ao Tanaka,LEE,SOG,0 0 0 0 1 1 1 0 0 1 0 0 0 0 0 0 0
 Archie Brown,FEN,A,0 0 0 1 0 1
 Archie Brown,FEN,G,1 0 0 1 0 0
 Archie Brown,FEN,SH,1 0 0 3 0 1
 Archie Brown,FEN,SOG,1 0 0 2 0 0
-Archie Gray,TOT,SH,0 0 2 1 0 1 0 1 1 0 0 1 0 1 0
-Archie Gray,TOT,SOG,0 0 0 1 0 0 0 1 0 0 0 0 0 0 0
+Archie Gray,TOT,SH,0 0 2 1 0 1 0 1 1 0 0 1 0 1 0 2
+Archie Gray,TOT,SOG,0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0
 Arda Güler,RMA,A,1 0 0 0 1 0 0 0 2 0 0 0 1 1 0 2 0 2 0 0 1 1
 Arda Güler,RMA,G,0 0 1 0 0 0 0 0 0 1 1 0 0 1 0 0 0 1 0 0 1 0
 Arda Güler,RMA,SH,0 2 2 2 1 3 1 1 0 1 3 5 5 2 4 2 0 1 1 0 8 1
@@ -206,9 +207,9 @@ Ayoze Pérez,VIL,A,0 0 0 1 0 1 0 0 1 0 1 0 0 0 1 0 1 0 0 0 0 0
 Ayoze Pérez,VIL,G,0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 2 0 0
 Ayoze Pérez,VIL,SH,2 1 3 1 0 3 5 1 1 2 2 1 0 1 0 0 0 0 1 4 0 2
 Ayoze Pérez,VIL,SOG,1 1 1 0 0 1 3 0 0 1 0 0 0 1 0 0 0 0 1 2 0 0
-Ayyoub Bouaddi,MNC,A,0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0
-Ayyoub Bouaddi,MNC,SH,0 0 1 1 0 0 0 0 1 1 1 1 0 0 4 0 1
-Ayyoub Bouaddi,MNC,SOG,0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0
+Ayyoub Bouaddi,MNC,A,0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0
+Ayyoub Bouaddi,MNC,SH,0 0 1 1 0 0 0 0 1 1 1 1 0 0 4 0 1 1
+Ayyoub Bouaddi,MNC,SOG,0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0
 Baris Alper Yilmaz,GAL,SH,2 0 1 1 0 4
 Bazoumana Touré,NEW,SH,0 1 0 2 0 0 0
 Bazoumana Touré,NEW,SOG,0 1 0 1 0 0 0
@@ -254,8 +255,8 @@ Brandon Thomas-Asante,COV,SH,0 0 0 2 3 1 2 3 0 1 2 1 6 2 3 2 0
 Brandon Thomas-Asante,COV,SOG,0 0 0 2 1 0 0 1 0 0 1 1 3 2 0 1 0
 Brenden Aaronson,LEE,SH,1 0 0 0 0 0 0 0 1 0 0 2
 Brenden Aaronson,LEE,SOG,1 0 0 0 0 0 0 0 1 0 0 1
-Brennan Johnson,EVE,SH,0 0 1 1 2 1 0 0 0 0 1 1 0 0 1
-Brennan Johnson,EVE,SOG,0 0 0 0 0 0 0 0 0 0 0 1 0 0 1
+Brennan Johnson,EVE,SH,0 0 1 1 2 1 0 0 0 0 1 1 0 0 1 0
+Brennan Johnson,EVE,SOG,0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 0
 Brian Brobbey,SUN,SH,2 1 3 0 5 2 2 2 0
 Brian Brobbey,SUN,SOG,1 0 0 0 4 2 0 0 0
 Brian Madjo,AVL,G,0 0 0 0 1 1 0
@@ -314,16 +315,16 @@ Carlos Soler,RSO,A,0 0 0 0 1 0 1 1 0 0 0 0 0 0 0
 Carlos Soler,RSO,G,0 0 0 0 0 0 1 0 0 0 0 0 0 0 1
 Carlos Soler,RSO,SH,0 0 1 0 0 1 3 1 2 4 0 1 0 0 5
 Carlos Soler,RSO,SOG,0 0 0 0 0 1 1 0 2 1 0 0 0 0 3
-Charalambos Kostoulas,BHA,A,0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0
-Charalambos Kostoulas,BHA,G,0 0 0 1 1 0 1 0 0 0 0 0 0 0 1 0 1
-Charalambos Kostoulas,BHA,SH,2 1 3 3 4 1 4 4 0 3 1 0 2 0 4 3 4
-Charalambos Kostoulas,BHA,SOG,0 1 1 1 2 0 2 1 0 2 1 0 1 0 1 1 2
+Charalambos Kostoulas,BHA,A,0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0
+Charalambos Kostoulas,BHA,G,0 0 0 1 1 0 1 0 0 0 0 0 0 0 1 0 1 1
+Charalambos Kostoulas,BHA,SH,2 1 3 3 4 1 4 4 0 3 1 0 2 0 4 3 4 2
+Charalambos Kostoulas,BHA,SOG,0 1 1 1 2 0 2 1 0 2 1 0 1 0 1 1 2 2
 Charles Vanhoutte,FEY,SH,0 0 0 0 1 1
-Charly Alcaraz,EVE,SH,1 1 1 1 0 1 0 2 1
-Charly Alcaraz,EVE,SOG,1 0 0 0 0 0 0 1 0
-Chema Andrés,BHA,A,1 0 0 0 0 0 0 0 0 0 0 1 0
-Chema Andrés,BHA,SH,1 2 0 0 1 0 0 0 0 1 1 0 2
-Chema Andrés,BHA,SOG,0 1 0 0 0 0 0 0 0 0 0 0 1
+Charly Alcaraz,EVE,SH,1 1 1 1 0 1 0 2 1 1
+Charly Alcaraz,EVE,SOG,1 0 0 0 0 0 0 1 0 1
+Chema Andrés,BHA,A,1 0 0 0 0 0 0 0 0 0 0 1 0 0
+Chema Andrés,BHA,SH,1 2 0 0 1 0 0 0 0 1 1 0 2 0
+Chema Andrés,BHA,SOG,0 1 0 0 0 0 0 0 0 0 0 0 1 0
 Chemsdine Talbi,SUN,SH,0 1 2 2 2 1 1 1 0
 Chidera Ejuke,SEV,A,0 0 0 0 0 0 0 0 0 0 0 0 2 0 1
 Chidera Ejuke,SEV,SH,0 1 1 0 0 0 1 2 3 0 0 0 2 0 1
@@ -358,12 +359,12 @@ Cole Palmer,CHE,A,1 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 1
 Cole Palmer,CHE,G,1 1 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0
 Cole Palmer,CHE,SH,5 4 3 3 2 0 6 2 3 1 1 0 4 5 1 3 3
 Cole Palmer,CHE,SOG,2 1 2 0 0 0 1 1 1 1 0 0 2 1 1 1 0
-Conor Gallagher,TOT,SH,1 0 1 2 0 2 3 1 0 0 0 0
-Conor Gallagher,TOT,SOG,0 0 1 1 0 1 1 0 0 0 0 0
+Conor Gallagher,TOT,SH,1 0 1 2 0 2 3 1 0 0 0 0 0
+Conor Gallagher,TOT,SOG,0 0 1 1 0 1 1 0 0 0 0 0 0
 Copete,VAL,SH,2 0 0 0 1
 Copete,VAL,SOG,1 0 0 0 1
-Costinha,BHA,SH,2 0 0 0 0 0 1 0 1 2 1 0 0 0 0
-Costinha,BHA,SOG,1 0 0 0 0 0 0 0 0 0 1 0 0 0 0
+Costinha,BHA,SH,2 0 0 0 0 0 1 0 1 2 1 0 0 0 0 0
+Costinha,BHA,SOG,1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0
 Couhaib Driouech,CEL,SH,0 1 1 2 1 0 0 0 0 0
 Cristian Romero,ATM,SH,1 0 0 2 1 2 0 0 1 1
 Cristian Romero,ATM,SOG,0 0 0 1 1 1 0 0 0 0
@@ -440,23 +441,23 @@ Deniz Undav,VFB,SH,4 4 0 2 0 1
 Deniz Undav,VFB,SOG,0 3 0 1 0 0
 Denzel Dumfries,RMA,SH,4 1 0 1 1 0 0 0 0 0 1 0 0 0 0
 Denzel Dumfries,RMA,SOG,1 0 0 0 1 0 0 0 0 0 1 0 0 0 0
-Diego Gómez,BHA,A,1 0 0 0 1 0 0 0 0 0 0 0 0 0 2 0 0
-Diego Gómez,BHA,G,0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 2 0
-Diego Gómez,BHA,SH,3 5 4 2 0 4 1 2 2 3 4 5 3 2 2 5 0
-Diego Gómez,BHA,SOG,2 1 1 0 0 2 1 0 1 1 2 1 0 0 0 3 0
+Diego Gómez,BHA,A,1 0 0 0 1 0 0 0 0 0 0 0 0 0 2 0 0 0
+Diego Gómez,BHA,G,0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 2 0 0
+Diego Gómez,BHA,SH,3 5 4 2 0 4 1 2 2 3 4 5 3 2 2 5 0 5
+Diego Gómez,BHA,SOG,2 1 1 0 0 2 1 0 1 1 2 1 0 0 0 3 0 1
 Diego Rico,OSA,SH,0 0 0 1 1 0 1
 Diego Villares,DEP,SH,0 0 1 1 2 2 0 0 0 0 1
 Diogo Dalot,MAN,SH,0 4 1 1 2 0 0 0 2 1 0 2 1 0 1 0 0 2 0 0 2 2
 Diogo Dalot,MAN,SOG,0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0
 Djed Spence,INT,SH,0 0 2 1 0
 Djed Spence,INT,SOG,0 0 1 1 0
-Dominic Calvert-Lewin,LEE,A,0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0
-Dominic Calvert-Lewin,LEE,G,0 1 0 1 0 0 1 0 0 0 1 1 0 2 0 2 0
-Dominic Calvert-Lewin,LEE,SH,3 1 2 4 1 0 3 0 2 3 6 2 0 4 2 5 1
-Dominic Calvert-Lewin,LEE,SOG,0 1 2 2 1 0 1 0 1 1 3 2 0 2 0 4 0
-Dominic Solanke,TOT,G,0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0
-Dominic Solanke,TOT,SH,1 1 1 0 2 4 3 0 4 0 5 1 1 2 3 2
-Dominic Solanke,TOT,SOG,0 1 0 0 0 2 0 0 1 0 4 0 0 2 1 0
+Dominic Calvert-Lewin,LEE,A,0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0
+Dominic Calvert-Lewin,LEE,G,0 1 0 1 0 0 1 0 0 0 1 1 0 2 0 2 0 1
+Dominic Calvert-Lewin,LEE,SH,3 1 2 4 1 0 3 0 2 3 6 2 0 4 2 5 1 1
+Dominic Calvert-Lewin,LEE,SOG,0 1 2 2 1 0 1 0 1 1 3 2 0 2 0 4 0 1
+Dominic Solanke,TOT,G,0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0
+Dominic Solanke,TOT,SH,1 1 1 0 2 4 3 0 4 0 5 1 1 2 3 2 1
+Dominic Solanke,TOT,SOG,0 1 0 0 0 2 0 0 1 0 4 0 0 2 1 0 1
 Dominik Szoboszlai,LIV,A,0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 1
 Dominik Szoboszlai,LIV,G,1 0 0 1 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0
 Dominik Szoboszlai,LIV,SH,3 3 3 1 2 2 1 0 2 1 7 1 1 6 4 0 1 1 3
@@ -482,10 +483,10 @@ Eduardo Camavinga,RMA,A,0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 0 0
 Eduardo Camavinga,RMA,SH,0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 1 0 0 2 0
 Eduardo Camavinga,RMA,SOG,0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0
 El Hadji Malick Diouf,BRE,SH,0 0 2 0 0 0 0 0 0 0 0 1 0
-Elliot Anderson,MNC,A,0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 1 0 0
-Elliot Anderson,MNC,G,0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0
-Elliot Anderson,MNC,SH,0 2 1 1 0 1 2 2 0 3 0 0 1 1 4 4 2 1 0 0 1 2 0
-Elliot Anderson,MNC,SOG,0 1 0 1 0 0 0 0 0 1 0 0 0 1 1 3 0 0 0 0 0 0 0
+Elliot Anderson,MNC,A,0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 1 0 0 0
+Elliot Anderson,MNC,G,0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0
+Elliot Anderson,MNC,SH,0 2 1 1 0 1 2 2 0 3 0 0 1 1 4 4 2 1 0 0 1 2 0 1
+Elliot Anderson,MNC,SOG,0 1 0 1 0 0 0 0 0 1 0 0 0 1 1 3 0 0 0 0 0 0 0 0
 Elliot Stroud,HUL,SH,0 1 1 1 0 0 0 2 0 1 0
 Elliot Stroud,HUL,SOG,0 0 0 0 0 0 0 1 0 1 0
 Ellis Simms,COV,SH,0 1 0 1 0
@@ -516,10 +517,10 @@ Enrique Salas,SEV,SOG,0 0 0 1 1 0 0 2 1 0 1 0 0 0 0
 Enzo Bardeli,LEV,SH,0 0 1 1 0 0 1 0 0 0 0
 Enzo Bardeli,LEV,SOG,0 0 1 0 0 0 1 0 0 0 0
 Enzo Boyomo,OSA,SH,0 0 0 1 1 1 0 0 0 0 0 1
-Enzo Fernández,MNC,A,0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0
-Enzo Fernández,MNC,G,0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 1 1 0 0 0 0 0
-Enzo Fernández,MNC,SH,0 2 3 2 1 1 3 2 2 1 2 1 2 0 1 3 1 3 1 0 3 0
-Enzo Fernández,MNC,SOG,0 0 1 1 1 1 0 1 0 0 0 1 0 0 0 1 1 0 1 0 0 0
+Enzo Fernández,MNC,A,0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0
+Enzo Fernández,MNC,G,0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 1 1 0 0 0 0 0 0
+Enzo Fernández,MNC,SH,0 2 3 2 1 1 3 2 2 1 2 1 2 0 1 3 1 3 1 0 3 0 0
+Enzo Fernández,MNC,SOG,0 0 1 1 1 1 0 1 0 0 0 1 0 0 0 1 1 0 1 0 0 0 0
 Enzo Le Fée,SUN,G,0 0 1 0 0 0 0 0 1 1 0 0
 Enzo Le Fée,SUN,SH,0 4 3 3 0 1 1 2 2 1 2 1
 Enzo Le Fée,SUN,SOG,0 1 1 1 0 0 0 0 1 1 1 0
@@ -528,17 +529,17 @@ Ephron Mason-Clark,COV,SOG,0 0 2 0 0 0 0 1 0 0 1
 Eric García,BAR,SH,0 2 0 1 0 1 1 0 1 0 2 3 0 0 0 0 0
 Eric García,BAR,SOG,0 0 0 0 0 0 1 0 1 0 1 0 0 0 0 0 0
 Erik Botheim,VFK,SH,0 1 0 4 2 1
-Erling Haaland,MNC,G,0 2 1 2 1 1 1 2 2 1 0 1 0 0 0 1 1 1 1 1 2 1
-Erling Haaland,MNC,SH,5 5 4 6 2 4 2 8 5 3 4 3 4 4 1 4 1 1 2 6 5 3
-Erling Haaland,MNC,SOG,2 3 3 4 1 1 1 3 2 2 1 3 2 1 1 2 1 1 2 3 2 2
+Erling Haaland,MNC,G,0 2 1 2 1 1 1 2 2 1 0 1 0 0 0 1 1 1 1 1 2 1 0
+Erling Haaland,MNC,SH,5 5 4 6 2 4 2 8 5 3 4 3 4 4 1 4 1 1 2 6 5 3 2
+Erling Haaland,MNC,SOG,2 3 3 4 1 1 1 3 2 2 1 3 2 1 1 2 1 1 2 3 2 2 0
 Ermedin Demirovic,VFB,G,3 1 0 0 0 0
 Ermedin Demirovic,VFB,SH,4 1 0 0 4 0
 Ermedin Demirovic,VFB,SOG,3 1 0 0 0 0
 Estêvão,CHE,G,0 0 0 0 0 0 0 0 0 1 1 0 0
 Estêvão,CHE,SH,0 1 1 0 0 1 6 0 2 3 1 0 5
 Estêvão,CHE,SOG,0 1 1 0 0 0 3 0 1 2 1 0 1
-Ethan Ampadu,LEE,SH,0 1 0 1 0 1 0 0 0 3 0 3 1 0 0 1
-Ethan Ampadu,LEE,SOG,0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1
+Ethan Ampadu,LEE,SH,0 1 0 1 0 1 0 0 0 3 0 3 1 0 0 1 0
+Ethan Ampadu,LEE,SOG,0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0
 Ethan Nwaneri,DOR,SH,6 2 0 0 0
 Ethan Pinnock,COV,SH,0 1 1 0 0 1 1 0 0 1 0 1 0 1 0 1
 Ethan Pinnock,COV,SOG,0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1
@@ -581,8 +582,8 @@ Felix Nmecha,DOR,SOG,0 2 1 0 0 1
 Fer Niño,ELC,G,0 0 1 1 0 1 2 0 0 1 0 0 0 0 0 0 0
 Fer Niño,ELC,SH,1 0 3 4 0 1 2 1 1 3 4 2 0 1 2 0 1
 Fer Niño,ELC,SOG,1 0 2 3 0 1 2 0 0 1 0 0 0 0 1 0 1
-Ferdi Kadioglu,BHA,SH,1 2 0 1 0 1 0 0 0 1 1 0 0 1
-Ferdi Kadioglu,BHA,SOG,0 1 0 0 0 1 0 0 0 0 0 0 0 0
+Ferdi Kadioglu,BHA,SH,1 2 0 1 0 1 0 0 0 1 1 0 0 1 1
+Ferdi Kadioglu,BHA,SOG,0 1 0 0 0 1 0 0 0 0 0 0 0 0 0
 Fermín López,BAR,A,0 0 0 2 0 0 0 0 0 1 1 0 2 1 0 0 0 1 0 0 0
 Fermín López,BAR,G,2 1 0 1 0 0 0 0 1 0 0 0 1 0 2 1 0 0 1 2 0
 Fermín López,BAR,SH,2 3 1 4 2 1 0 2 2 1 3 1 2 4 6 3 2 4 2 5 3
@@ -629,8 +630,8 @@ Fábio Silva,DOR,SOG,3 0 2 1 0 0
 Gabri Veiga,FCP,G,0 1 0 1 0 0
 Gabri Veiga,FCP,SH,1 3 1 4 1 1
 Gabri Veiga,FCP,SOG,0 1 0 2 0 0
-Gabriel Gudmundsson,LEE,A,0 0 0 1 0 0 0 0 0 1 0 0 0
-Gabriel Gudmundsson,LEE,SH,0 0 0 2 0 1 0 0 2 0 1 2 0
+Gabriel Gudmundsson,LEE,A,0 0 0 1 0 0 0 0 0 1 0 0 0 0
+Gabriel Gudmundsson,LEE,SH,0 0 0 2 0 1 0 0 2 0 1 2 0 0
 Gabriel Jesus,BAR,G,0 1 1 0 1 0 1 0 0 0 1 0 0 0 2 0
 Gabriel Jesus,BAR,SH,2 2 1 0 2 1 3 0 0 0 7 0 1 0 4 0
 Gabriel Jesus,BAR,SOG,0 1 1 0 1 1 1 0 0 0 4 0 0 0 2 0
@@ -650,9 +651,9 @@ Georges Mikautadze,VIL,A,1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0
 Georges Mikautadze,VIL,G,0 1 0 0 0 0 0 1 0 1 0 1 1 0 0 0 0 0 2 1 1 0 2
 Georges Mikautadze,VIL,SH,4 5 1 2 2 4 1 2 2 2 0 1 1 3 3 1 0 1 2 6 2 7 6
 Georges Mikautadze,VIL,SOG,2 2 0 0 0 4 0 2 1 1 0 1 1 2 0 0 0 1 2 3 2 2 5
-Georginio Rutter,BHA,A,1 0 1 0 0 0 0 0 0 0 0 0 0
-Georginio Rutter,BHA,SH,2 1 0 1 1 1 0 4 6 1 1 0 1
-Georginio Rutter,BHA,SOG,0 0 0 1 0 0 0 2 4 0 0 0 0
+Georginio Rutter,BHA,A,1 0 1 0 0 0 0 0 0 0 0 0 0 0
+Georginio Rutter,BHA,SH,2 1 0 1 1 1 0 4 6 1 1 0 1 0
+Georginio Rutter,BHA,SOG,0 0 0 1 0 0 0 2 4 0 0 0 0 0
 Geovany Quenda,CHE,SH,0 1 0 0 0 1 0 1 0
 Gerard Martín,BAR,SH,0 1 0 0 0 0 0 0 0 0 1 0 0 0 2 0 0 0 0 0 0 1
 Gerard Martín,BAR,SOG,0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0
@@ -705,19 +706,19 @@ Habib Diarra,SUN,SH,1 0 0 0 1 2 0
 Hans Vanaken,BRU,SH,0 2 2 0 0 0
 Harold Moukoudi,AEK,SH,1 3 0 1 1 1
 Harold Moukoudi,AEK,SOG,0 0 0 1 0 1
-Harrison Armstrong,EVE,SH,0 0 2 0 2 2 0 1 1 1 1 1 1 0 1 1 1
-Harrison Armstrong,EVE,SOG,0 0 0 0 0 2 0 0 0 1 1 0 0 0 1 1 0
+Harrison Armstrong,EVE,SH,0 0 2 0 2 2 0 1 1 1 1 1 1 0 1 1 1 0
+Harrison Armstrong,EVE,SOG,0 0 0 0 0 2 0 0 0 1 1 0 0 0 1 1 0 0
 Harry Maguire,MAN,SH,2 1 0 2 1 3 1 0 2 0 0 1 0 1 0 4 1 1 7 0 2
 Harry Maguire,MAN,SOG,1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 2 1 1 1 0 0
-Harry Wilson,LEE,A,0 0 0 0 0 0 0 0 1 0 0 0 0 1 0
-Harry Wilson,LEE,SH,0 1 0 0 0 0 2 0 1 1 0 1 3 2 2
+Harry Wilson,LEE,A,0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 1
+Harry Wilson,LEE,SH,0 1 0 0 0 0 2 0 1 1 0 1 3 2 2 0
 Harvey Barnes,NEW,A,0 0 0 0 2 0 0 0 0 0 0 0 0 0 0 1 0
 Harvey Barnes,NEW,G,0 0 1 0 0 0 0 1 0 0 1 1 2 0 0 2 0
 Harvey Barnes,NEW,SH,1 1 2 2 2 3 3 5 1 3 2 1 5 4 1 5 2
 Harvey Barnes,NEW,SOG,0 0 1 2 1 1 0 1 0 2 1 1 3 1 0 3 1
 Harvey Elliott,VAL,SH,0 0 1 1 1 0 2
-Hayden Hackney,EVE,SH,1 0 1 0 0 0 1 0 1 0 1 0 1 0 1 0
-Hayden Hackney,EVE,SOG,0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0
+Hayden Hackney,EVE,SH,1 0 1 0 0 0 1 0 1 0 1 0 1 0 1 0 0
+Hayden Hackney,EVE,SOG,0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0
 Henrik Bjørdal,VFK,A,1 0 0 0 0 1
 Henrik Bjørdal,VFK,SH,2 0 0 0 0 2
 Henrik Bjørdal,VFK,SOG,1 0 0 0 0 1
@@ -769,12 +770,12 @@ Ilaix Moriba,CEL,SOG,0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 1 0
 Ilias Akhomach,VIL,A,0 0 0 0 1 1 0 0 0 0
 Ilias Akhomach,VIL,SH,0 0 0 1 1 1 1 4 2 1
 Ilias Akhomach,VIL,SOG,0 0 0 0 1 0 0 1 0 0
-Iliman Ndiaye,MNC,A,1 0 0 0 0 0 0 1 1 1 0 1 0 0 1 0 1 0 0 0 0 0
-Iliman Ndiaye,MNC,SH,2 2 1 2 0 2 0 4 4 2 4 0 0 0 1 1 3 2 1 2 6 0
-Iliman Ndiaye,MNC,SOG,2 1 0 1 0 0 0 2 0 1 2 0 0 0 0 1 1 1 0 2 1 0
+Iliman Ndiaye,MNC,A,1 0 0 0 0 0 0 1 1 1 0 1 0 0 1 0 1 0 0 0 0 0 0
+Iliman Ndiaye,MNC,SH,2 2 1 2 0 2 0 4 4 2 4 0 0 0 1 1 3 2 1 2 6 0 1
+Iliman Ndiaye,MNC,SOG,2 1 0 1 0 0 0 2 0 1 2 0 0 0 0 1 1 1 0 2 1 0 1
 Illia Zabarnyi,PSG,SH,0 0 1 1 0
-Ilyas Ansah,HUL,SH,0 0 1 1 1
-Ilyas Ansah,HUL,SOG,0 0 1 1 0
+Ilyas Ansah,HUL,SH,0 0 1 1 1 0
+Ilyas Ansah,HUL,SOG,0 0 1 1 0 0
 Irfan Can Kahveci,FEN,SH,2 0 1 1 0
 Isaac Romero,SEV,A,0 1 0 0 0 0 0 0 0 0 1 0 0 0 0
 Isaac Romero,SEV,G,0 1 0 0 0 0 1 1 0 0 0 1 1 0 0
@@ -821,9 +822,9 @@ Jack Clarke,IPS,SH,2 1 1 0 0 0 1 1 1 1 1 0 0 0 0 0
 Jack Clarke,IPS,SOG,1 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0
 Jack Grealish,EVE,SH,0 1 0 0 2 1 0 0 2 1 0 0 3
 Jack Grealish,EVE,SOG,0 0 0 0 1 1 0 0 0 0 0 0 0
-Jack Hinshelwood,BHA,G,2 1 0 0 0 0 0 0 0 0 2
-Jack Hinshelwood,BHA,SH,3 1 0 1 1 0 2 0 4 6 3
-Jack Hinshelwood,BHA,SOG,2 1 0 0 0 0 0 0 1 3 2
+Jack Hinshelwood,BHA,G,2 1 0 0 0 0 0 0 0 0 2 0
+Jack Hinshelwood,BHA,SH,3 1 0 1 1 0 2 0 4 6 3 1
+Jack Hinshelwood,BHA,SOG,2 1 0 0 0 0 0 0 1 3 2 1
 Jack Rudoni,COV,A,0 0 0 0 0 0 0 0 0 0 2 0 1 0 0 0
 Jack Rudoni,COV,G,0 0 0 0 0 1 1 0 1 0 0 0 0 1 0 0
 Jack Rudoni,COV,SH,1 1 1 2 1 1 2 1 4 3 1 0 3 2 3 0
@@ -845,31 +846,33 @@ Jaidon Anthony,BRE,SH,1 2 1 0 1 2 4 2 0 1 3 1 2 6 3 1
 Jaidon Anthony,BRE,SOG,0 0 0 0 1 1 1 1 0 0 0 0 2 2 0 1
 Jair Cunha,NFO,SH,0 0 1 1 0 1 0 3 0 0 0 0 0 1 0
 Jair Cunha,NFO,SOG,0 0 0 0 0 1 0 2 0 0 0 0 0 0 0
-Jaka Bijol,LEE,SH,2 0 0 0 1 0
-Jake O'Brien,EVE,SH,0 0 0 0 2 0 0 1 1 0 1
-Jake O'Brien,EVE,SOG,0 0 0 0 1 0 0 1 1 0 1
+Jaka Bijol,LEE,SH,2 0 0 0 1 0 0
+Jake O'Brien,EVE,SH,0 0 0 0 2 0 0 1 1 0 1 0
+Jake O'Brien,EVE,SOG,0 0 0 0 1 0 0 1 1 0 1 0
 Jakub Kiwior,FCP,SH,0 0 1 2 0 0
-James Garner,EVE,SH,0 0 0 1 2 1 0 1 3 0 0 3 1 4 0 1
-James Garner,EVE,SOG,0 0 0 1 0 0 0 1 0 0 0 1 0 0 0 0
+James Garner,EVE,SH,0 0 0 1 2 1 0 1 3 0 0 3 1 4 0 1 0
+James Garner,EVE,SOG,0 0 0 1 0 0 0 1 0 0 0 1 0 0 0 0 0
 James Hill,BOU,A,0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0
 James Hill,BOU,SH,0 0 0 0 0 0 2 0 1 1 0 0 0 2 2 1 0
 James Hill,BOU,SOG,0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0
-James Justin,LEE,SH,0 1 2 0 1 3 0 1 1 0 0 2 3 0 0 0 0
-James Justin,LEE,SOG,0 1 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0
-James Maddison,TOT,G,0 0 0 0 1 0 0 2 0 0 1 1
-James Maddison,TOT,SH,0 0 2 0 2 0 4 3 2 3 2 3
-James Maddison,TOT,SOG,0 0 1 0 1 0 1 2 2 0 1 2
+James Justin,LEE,G,0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1
+James Justin,LEE,SH,0 1 2 0 1 3 0 1 1 0 0 2 3 0 0 0 0 2
+James Justin,LEE,SOG,0 1 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1
+James Maddison,TOT,G,0 0 0 0 1 0 0 2 0 0 1 1 0
+James Maddison,TOT,SH,0 0 2 0 2 0 4 3 2 3 2 3 0
+James Maddison,TOT,SOG,0 0 1 0 1 0 1 2 2 0 1 2 0
 James McAtee,NFO,SH,0 0 3 2 4 1 2 1 3 1 3 2 0
 James McAtee,NFO,SOG,0 0 1 1 1 0 0 1 1 0 0 2 0
-James Tarkowski,EVE,SH,1 1 1 0 1 0 0 0 0 0 0 0 0 2
-James Tarkowski,EVE,SOG,0 1 0 0 0 0 0 0 0 0 0 0 0 1
+James Tarkowski,EVE,SH,1 1 1 0 1 0 0 0 0 0 0 0 0 2 1
+James Tarkowski,EVE,SOG,0 1 0 0 0 0 0 0 0 0 0 0 0 1 0
 Jamie Leweling,VFB,SH,2 1 2 2 1 0
 Jamie Leweling,VFB,SOG,0 1 1 0 0 0
-Jan Paul van Hecke,TOT,G,0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0
-Jan Paul van Hecke,TOT,SH,0 1 2 1 1 0 0 0 5 1 1 1 1 0 2 0
-Jan Paul van Hecke,TOT,SOG,0 1 0 0 1 0 0 0 2 1 0 0 0 0 2 0
-Jarrad Branthwaite,EVE,SH,0 1 2 0 0 1 1 1 0 0 1 2 1 0 0 1
-Jarrad Branthwaite,EVE,SOG,0 1 2 0 0 0 0 1 0 0 0 0 0 0 0 0
+Jan Paul van Hecke,TOT,G,0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0
+Jan Paul van Hecke,TOT,SH,0 1 2 1 1 0 0 0 5 1 1 1 1 0 2 0 0
+Jan Paul van Hecke,TOT,SOG,0 1 0 0 1 0 0 0 2 1 0 0 0 0 2 0 0
+Jaouen Hadjam,BHA,SH,1 0 0 0 0 0 0 1
+Jarrad Branthwaite,EVE,SH,0 1 2 0 0 1 1 1 0 0 1 2 1 0 0 1 1
+Jarrad Branthwaite,EVE,SOG,0 1 2 0 0 0 0 1 0 0 0 0 0 0 0 0 0
 Javi Galán,CEL,SH,0 0 0 0 0 0 0 0 0 1 0 1 0 0
 Javi Guerra,VAL,A,0 0 0 0 0 1 0 1 0 0 0 0 1 0 2 0 0
 Javi Guerra,VAL,SH,1 0 2 0 0 2 6 3 3 0 0 0 1 1 0 1 2
@@ -888,9 +891,9 @@ Javier Puado,ESP,SH,0 0 1 0 2 1
 Javier Puado,ESP,SOG,0 0 1 0 1 0
 Jay Da Silva,COV,SH,0 1 0 0 2 0 0 0 0 1 0 0 0 0
 Jay Da Silva,COV,SOG,0 1 0 0 1 0 0 0 0 0 0 0 0 0
-Jayden Bogle,LEE,G,0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0
-Jayden Bogle,LEE,SH,0 0 1 3 2 1 1 2 0 3 3 3 1 1 1 3
-Jayden Bogle,LEE,SOG,0 0 1 3 0 1 1 0 0 0 0 1 0 0 1 3
+Jayden Bogle,LEE,G,0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0
+Jayden Bogle,LEE,SH,0 0 1 3 2 1 1 2 0 3 3 3 1 1 1 3 0
+Jayden Bogle,LEE,SOG,0 0 1 3 0 1 1 0 0 0 0 1 0 0 1 3 0
 Jean-Philippe Mateta,CRY,G,0 0 0 0 1 2 2 0
 Jean-Philippe Mateta,CRY,SH,2 1 3 0 2 3 6 0
 Jean-Philippe Mateta,CRY,SOG,0 0 2 0 1 3 3 0
@@ -914,9 +917,9 @@ Job Ochieng,RSO,SH,1 4 0 4 0 1 0 0 1 0 1
 Job Ochieng,RSO,SOG,0 2 0 0 0 0 0 0 1 0 0
 Jobe Bellingham,DOR,SH,0 1 0 4 1 0
 Jobe Bellingham,DOR,SOG,0 0 0 2 1 0
-Joe Gelhardt,HUL,SH,3 4 0 2 0 0 0 0
+Joe Gelhardt,HUL,SH,3 4 0 2 0 0 0 0 0
 Joe Gomez,LIV,SH,0 0 0 0 1 0 0 1 2 0 0 1
-Joe Rodon,LEE,SH,1 0 0 0 1
+Joe Rodon,LEE,SH,1 0 0 0 1 1
 Joe Willock,NEW,G,1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0
 Joe Willock,NEW,SH,1 3 2 2 2 5 1 0 2 1 4 0 2 2 1 1
 Joe Willock,NEW,SOG,1 0 0 1 1 0 0 0 0 1 0 0 1 1 0 0
@@ -930,8 +933,8 @@ Johan Manzambi,AVL,SH,0 4 7 2 3 1 2 2 1 2 0 5 3 1 2 5 1 5
 Johan Manzambi,AVL,SOG,0 2 1 1 1 0 1 1 0 1 0 1 1 0 1 1 0 2
 Johan Mojica,GET,SH,0 1 0 1 0 3 1 0 0 0 1 0 1 0 0
 Johaneko Louis Jean,ATH,SH,0 0 0 0 1 3 1 0 0 0 0
-John Egan,HUL,SH,0 0 0 1 1 1 0 1 1 1 1 0 0 0 2
-John Egan,HUL,SOG,0 0 0 0 1 0 0 0 0 0 0 0 0 0 1
+John Egan,HUL,SH,0 0 0 1 1 1 0 1 1 1 1 0 0 0 2 0
+John Egan,HUL,SOG,0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0
 John McGinn,AVL,A,0 0 0 0 1 1 0 0 0 0 1 0 0 1 0 0 0 0 0 0 1 0 0
 John McGinn,AVL,G,0 0 0 1 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0
 John McGinn,AVL,SH,1 2 1 3 0 0 3 2 0 1 0 1 0 1 1 1 2 0 1 2 1 1 3
@@ -1046,10 +1049,10 @@ Justin Kluivert,BOU,A,0 0 0 0 0 1 1 0 0 0 0 1 0 0
 Justin Kluivert,BOU,G,0 0 0 1 0 0 0 0 1 1 0 0 0 0
 Justin Kluivert,BOU,SH,1 4 2 3 3 0 1 2 3 1 4 1 1 1
 Justin Kluivert,BOU,SOG,1 2 0 3 0 0 0 1 2 1 1 0 0 1
-Jérémy Doku,MNC,A,0 0 0 1 0 0 0 0 0 1 0 1 0 0 1 0 0
-Jérémy Doku,MNC,G,0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
-Jérémy Doku,MNC,SH,1 2 1 1 3 3 1 1 1 0 1 1 0 1 0 2 1
-Jérémy Doku,MNC,SOG,0 1 1 0 0 1 0 0 1 0 1 0 0 1 0 1 1
+Jérémy Doku,MNC,A,0 0 0 1 0 0 0 0 0 1 0 1 0 0 1 0 0 0
+Jérémy Doku,MNC,G,0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0
+Jérémy Doku,MNC,SH,1 2 1 1 3 3 1 1 1 0 1 1 0 1 0 2 1 1
+Jérémy Doku,MNC,SOG,0 1 1 0 0 1 0 0 1 0 1 0 0 1 0 1 1 0
 Jérémy Jacquet,LIV,SH,0 0 0 0 0 0 1 1 1 0 0 0 2 2 0 0 1 2 0 1 1 1 0
 Jérémy Jacquet,LIV,SOG,0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0
 Jørgen Strand Larsen,CRY,G,0 0 0 1 0 0 0 0 1 1 0 0 0
@@ -1079,9 +1082,9 @@ Kevin De Bruyne,NAP,SOG,1 0 0 0 0 1
 Kevin Schade,BRE,G,0 1 0 2 0 0 0 0 0 0 0 1 0 0 0 0 0
 Kevin Schade,BRE,SH,5 3 0 2 3 4 0 1 0 1 2 2 3 0 1 1 1
 Kevin Schade,BRE,SOG,2 1 0 2 1 1 0 0 0 0 0 1 2 0 0 0 0
-Kiernan Dewsbury-Hall,EVE,G,1 0 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0
-Kiernan Dewsbury-Hall,EVE,SH,3 2 4 3 6 1 0 1 3 3 1 2 3 4 2 2 1
-Kiernan Dewsbury-Hall,EVE,SOG,1 1 2 1 0 1 0 0 1 1 0 1 1 4 0 0 0
+Kiernan Dewsbury-Hall,EVE,G,1 0 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0 0
+Kiernan Dewsbury-Hall,EVE,SH,3 2 4 3 6 1 0 1 3 3 1 2 3 4 2 2 1 3
+Kiernan Dewsbury-Hall,EVE,SOG,1 1 2 1 0 1 0 0 1 1 0 1 1 4 0 0 0 1
 Kobbie Mainoo,MAN,SH,1 3 0 0 1 1 0 0 1 1 1 0 2 1 0 2 0
 Kobbie Mainoo,MAN,SOG,0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0
 Kodai Sano,PSV,SH,2 0 0 1 2 0
@@ -1152,10 +1155,10 @@ Loum Tchaouna,COV,SH,2 1 2 1 1
 Loum Tchaouna,COV,SOG,0 0 1 1 0
 Lovro Majer,AEK,SH,1 1 1 0 0 0
 Luca Netz,NFO,SH,0 0 0 0 0 0 0 1 1
-Luca Williams-Barnett,TOT,SH,0 0 4 0 1 2 2 1
-Luca Williams-Barnett,TOT,SOG,0 0 4 0 0 0 1 0
-Lucas Bergvall,TOT,SH,0 1 0 1 0 1 0 0 0
-Lucas Bergvall,TOT,SOG,0 1 0 0 0 1 0 0 0
+Luca Williams-Barnett,TOT,SH,0 0 4 0 1 2 2 1 1
+Luca Williams-Barnett,TOT,SOG,0 0 4 0 0 0 1 0 0
+Lucas Bergvall,TOT,SH,0 1 0 1 0 1 0 0 0 1
+Lucas Bergvall,TOT,SOG,0 1 0 0 0 1 0 0 0 1
 Lucas Boyé,ALA,G,0 1 3 0 0 0 1 0 0 0 0 1 1 1
 Lucas Boyé,ALA,SH,2 3 3 4 4 0 1 4 2 2 1 6 1 5
 Lucas Boyé,ALA,SOG,0 2 3 0 1 0 1 3 0 0 1 4 1 3
@@ -1191,10 +1194,10 @@ Luka Jovic,AEK,SOG,1 0 0 1 0 2
 Luka Sucic,RSO,G,0 1 0 0 1 0 1 0 0 1 0 0 1 0 1 0 0
 Luka Sucic,RSO,SH,2 2 1 2 4 2 2 0 1 3 3 5 3 0 2 0 6
 Luka Sucic,RSO,SOG,1 1 0 0 2 1 1 0 1 1 0 2 2 0 1 0 4
-Luka Vuskovic,BHA,SH,2 2 2 2 0 2 3 2 0 1 0 2 2 0 0 0 1
-Luka Vuskovic,BHA,SOG,0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0
-Lukas Nmecha,LEE,A,1 0 0 0 0 0 0 0 0 0 0 1 0 0 0
-Lukas Nmecha,LEE,SH,1 2 0 0 0 1 0 1 2 1 0 0 0 0 1
+Luka Vuskovic,BHA,SH,2 2 2 2 0 2 3 2 0 1 0 2 2 0 0 0 1 1
+Luka Vuskovic,BHA,SOG,0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0
+Lukas Nmecha,LEE,A,1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0
+Lukas Nmecha,LEE,SH,1 2 0 0 0 1 0 1 2 1 0 0 0 0 1 1
 Luke O'Nien,SUN,SH,1 0 3 3 0 0 0 0 0 3 0 1
 Luke Shaw,MAN,SH,0 0 1 1 0 0 2 0 0 0 0 0
 Lutsharel Geertruida,PSV,SH,1 0 0 0 0 1
@@ -1226,7 +1229,7 @@ Marc Bartra,BET,SOG,0 1 1 2 0 1 0 2 0 2 1 0 0 0 0 0
 Marc Bernal,BAR,A,0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0
 Marc Bernal,BAR,SH,1 0 2 0 1 0 0 1 0 0 1 0 0 1 2 0 0
 Marc Cucurella,RMA,SH,0 0 0 0 0 0 0 0 0 1 0 0 0 0 2 0 0 0 1 0 0 0 0
-Marc Guéhi,MNC,SH,2 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Marc Guéhi,MNC,SH,2 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 Marc Pubill,ATM,G,1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0
 Marc Pubill,ATM,SH,1 1 0 0 0 1 0 0 0 1 1 0 0 1 0 2 0 1 0
 Marc Pubill,ATM,SOG,1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0
@@ -1286,21 +1289,21 @@ Mason Greenwood,FEN,SH,3 3 1 4 3 6
 Mason Greenwood,FEN,SOG,0 1 1 2 2 1
 Mason Mount,MAN,SH,0 1 0 1 1 3 0 0 3 0 0 0 4 2 2 2 3
 Mason Mount,MAN,SOG,0 0 0 0 0 1 0 0 0 0 0 0 0 2 2 1 0
-Mateus Fernandes,TOT,SH,0 1 0 3 2 0 1 1 3 0 0 0 1 0 0
-Mateus Fernandes,TOT,SOG,0 0 0 1 0 0 1 0 0 0 0 0 0 0 0
+Mateus Fernandes,TOT,SH,0 1 0 3 2 0 1 1 3 0 0 0 1 0 0 0
+Mateus Fernandes,TOT,SOG,0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0
 Matheus Cunha,MAN,A,0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0
 Matheus Cunha,MAN,G,0 0 0 1 0 1 0 0 0 0 0 0 2 0 0 0 0 2 0 0
 Matheus Cunha,MAN,SH,3 2 2 4 3 3 1 1 1 1 2 1 4 3 0 2 0 3 1 0
 Matheus Cunha,MAN,SOG,1 1 0 3 0 2 0 1 0 0 1 1 3 2 0 1 0 2 0 0
-Matheus Nunes,MNC,SH,0 0 0 0 0 0 0 1 0 0 2 0 0 0 0 0
+Matheus Nunes,MNC,SH,0 0 0 0 0 0 0 1 0 0 2 0 0 0 0 0 0
 Mathias Jensen,BRE,SH,2 0 0 1 1 1 0 0 0 0 0 0 0
-Mathys Tel,TOT,SH,2 3 0 1 1 2 4 0 3 2 1
-Mathys Tel,TOT,SOG,0 1 0 0 0 1 0 0 0 2 0
+Mathys Tel,TOT,SH,2 3 0 1 1 2 4 0 3 2 1 1
+Mathys Tel,TOT,SOG,0 1 0 0 0 1 0 0 0 2 0 0
 Matias Fernandez-Pardo,NEW,G,0 0 0 0 0 0 0 2 1 0
 Matias Fernandez-Pardo,NEW,SH,0 0 1 1 0 1 0 3 3 4
 Matias Fernandez-Pardo,NEW,SOG,0 0 0 1 0 0 0 2 1 1
-Mats Wieffer,BHA,SH,1 1 0 2 1 1 0
-Matt Crooks,HUL,SH,0 0 0 0 0 0 1 1 1 0 1 0 0
+Mats Wieffer,BHA,SH,1 1 0 2 1 1 0 0
+Matt Crooks,HUL,SH,0 0 0 0 0 0 1 1 1 0 1 0 0 0
 Matt Grimes,COV,SH,0 1 1 1 1 0 0 1 0 0 0 0 0 0
 Matteo Guendouzi,FEN,SH,0 1 3 0 5
 Matteo Politano,NAP,SH,2 1 2 1 0 1
@@ -1318,19 +1321,19 @@ Max Dowman,ARS,SH,0 1 0 0 0 0 2 0 2
 Maxence Lacroix,CHE,SH,0 1 0 0 1 0 1 0 0
 Maxi Araújo,SCP,SH,0 1 1 2 2 0
 Maxi Araújo,SCP,SOG,0 1 0 1 0 0
-Maxim De Cuyper,BHA,A,0 0 1 1 0 0 0 0 1 0 0 0 0 0 0 2 1
-Maxim De Cuyper,BHA,G,1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0
-Maxim De Cuyper,BHA,SH,4 1 0 1 1 1 0 2 2 3 0 3 1 3 3 4 0
-Maxim De Cuyper,BHA,SOG,1 0 0 0 0 1 0 0 1 0 0 0 0 0 2 0 0
+Maxim De Cuyper,BHA,A,0 0 1 1 0 0 0 0 1 0 0 0 0 0 0 2 1 0
+Maxim De Cuyper,BHA,G,1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0
+Maxim De Cuyper,BHA,SH,4 1 0 1 1 1 0 2 2 3 0 3 1 3 3 4 0 0
+Maxim De Cuyper,BHA,SOG,1 0 0 0 0 1 0 0 1 0 0 0 0 0 2 0 0 0
 Maximilian Beier,DOR,G,0 0 0 0 1 1
 Maximilian Beier,DOR,SH,2 0 0 0 1 1
 Maximilian Beier,DOR,SOG,0 0 0 0 1 1
 Melayro Bogarde,LAS,SH,1 0 1 0 1
-Merlin Röhl,EVE,SH,0 0 0 1 0 1 0 0 0 1 0 1 0 0
-Merlin Röhl,EVE,SOG,0 0 0 1 0 0 0 0 0 1 0 0 0 0
+Merlin Röhl,EVE,SH,0 0 0 1 0 1 0 0 0 1 0 1 0 0 0
+Merlin Röhl,EVE,SOG,0 0 0 1 0 0 0 0 0 1 0 0 0 0 0
 Michael Kayode,BRE,SH,4 1 1 0 0 0 1 0 0 0 2 0 0 0 1 0 0
 Michael Keane,EVE,SH,1 0 0 0 0 0 2
-Micky van de Ven,TOT,SH,0 2 0 1 0 1 0 0 0 1 0 1 1 0 0
+Micky van de Ven,TOT,SH,0 2 0 1 0 1 0 0 0 1 0 1 1 0 0 0
 Miguel Loureiro,DEP,SH,0 0 0 0 0 1 0 0 1 0 0 0 1
 Miguel Román,CEL,A,0 1 0 0 0 0 1
 Miguel Román,CEL,SH,0 0 0 0 3 2 2
@@ -1355,12 +1358,12 @@ Milan Skriniar,FEN,SH,0 1 1 0 0 0
 Milan van Ewijk,COV,SH,0 0 0 0 0 0 1 0 0 0 0 0 1 1 0 0
 Milos Kerkez,LIV,SH,2 0 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0 0 2 0 0
 Milán Vitális,AEK,SH,1 1 2 1 0
-Mohamed Belloumi,HUL,A,0 1 0 0 1 0 0 0 0 1 0 0 0 0 0 0
-Mohamed Belloumi,HUL,G,0 0 0 2 0 1 0 0 0 0 0 0 1 0 0 0
-Mohamed Belloumi,HUL,SH,2 1 2 3 5 2 3 4 1 3 2 3 1 2 4 2
-Mohamed Belloumi,HUL,SOG,0 0 1 2 2 1 0 0 0 1 1 0 1 2 3 1
-Mohamed-Ali Cho,HUL,SH,0 1 2 1 1 0 1 1 0 1 1 0 0
-Mohamed-Ali Cho,HUL,SOG,0 1 1 1 1 0 0 0 0 0 0 0 0
+Mohamed Belloumi,HUL,A,0 1 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0
+Mohamed Belloumi,HUL,G,0 0 0 2 0 1 0 0 0 0 0 0 1 0 0 0 0
+Mohamed Belloumi,HUL,SH,2 1 2 3 5 2 3 4 1 3 2 3 1 2 4 2 1
+Mohamed Belloumi,HUL,SOG,0 0 1 2 2 1 0 0 0 1 1 0 1 2 3 1 1
+Mohamed-Ali Cho,HUL,SH,0 1 2 1 1 0 1 1 0 1 1 0 0 1
+Mohamed-Ali Cho,HUL,SOG,0 1 1 1 1 0 0 0 0 0 0 0 0 1
 Mohammed Kudus,TOT,A,0 0 0 1 0 1 0 1 0 0 0 0 0 0 1 0
 Mohammed Kudus,TOT,SH,1 0 0 2 2 2 2 3 1 2 1 0 1 3 4 3
 Mohammed Kudus,TOT,SOG,0 0 0 0 0 0 1 0 1 0 0 0 1 1 1 1
@@ -1413,9 +1416,9 @@ Newertton,SHK,SH,0 2 1 1 2 1
 Newertton,SHK,SOG,0 0 1 1 0 1
 Niccolò Pisilli,ROMA,SH,0 1 3 0 1 0
 Niccolò Pisilli,ROMA,SOG,0 0 1 0 1 0
-Nico Elvedi,LEE,SH,0 0 1 1 0 1 0 1 1 1 0 0 0 1 0
-Nico Elvedi,LEE,SOG,0 0 0 1 0 1 0 0 0 0 0 0 0 0 0
-Nico O'Reilly,MNC,SH,1 1 0 1 0 0 1 2 1 1 1 1 0 0 1 0 0 1
+Nico Elvedi,LEE,SH,0 0 1 1 0 1 0 1 1 1 0 0 0 1 0 2
+Nico Elvedi,LEE,SOG,0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 1
+Nico O'Reilly,MNC,SH,1 1 0 1 0 0 1 2 1 1 1 1 0 0 1 0 0 1 1
 Nico Paz,COMO,A,2 0 1 2 0 0
 Nico Paz,COMO,G,0 0 2 1 0 0
 Nico Paz,COMO,SH,3 3 4 4 7 2
@@ -1444,9 +1447,9 @@ Nilson Angulo,SUN,SOG,1 0 0 0 1 0 2 0 0 0 0 0 0 0 1 2
 Nino Marcelli,SLB,SH,1 2 0 0 1 1
 Noa Lang,NAP,SH,0 4 1 2 1
 Noa Lang,NAP,SOG,0 3 1 1 0
-Noah Okafor,LEE,G,0 0 0 1 0 0 0 0 1 2 0 0 0 0
-Noah Okafor,LEE,SH,0 2 0 2 1 1 1 2 1 3 4 1 1 1
-Noah Okafor,LEE,SOG,0 0 0 1 0 0 0 0 1 2 1 0 0 0
+Noah Okafor,LEE,G,0 0 0 1 0 0 0 0 1 2 0 0 0 0 0
+Noah Okafor,LEE,SH,0 2 0 2 1 1 1 2 1 3 4 1 1 1 2
+Noah Okafor,LEE,SOG,0 0 0 1 0 0 0 0 1 2 1 0 0 0 1
 Noah Sadiki,SUN,SH,1 1 3 1 1 0 0 0 0 0 0 1 1 0 1 1
 Noah Sadiki,SUN,SOG,1 0 2 0 0 0 0 0 0 0 0 0 0 0 0 1
 Nobel Mendy,HUL,SH,1 1 2 0 1 0 0 2 0 1 0 0 1 0
@@ -1476,8 +1479,9 @@ Oliver McBurnie,HUL,SOG,2 0 0 1 0 0 0 1 1 0 2 1 1 1
 Olivier Boscagli,BHA,A,0 0 0 0 0 0 1 0 0 0 0 0 0 0 1
 Olivier Boscagli,BHA,SH,0 1 0 1 1 0 0 1 0 0 0 0 1 1 5
 Olivier Boscagli,BHA,SOG,0 1 0 0 0 0 0 0 0 0 0 0 0 0 1
-Omar Marmoush,TOT,SH,3 3 1 1 0 2 3 4 2 1 1 3 0 0 3
-Omar Marmoush,TOT,SOG,1 0 0 0 0 2 1 1 1 0 0 0 0 0 0
+Omar Marmoush,TOT,G,0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1
+Omar Marmoush,TOT,SH,3 3 1 1 0 2 3 4 2 1 1 3 0 0 3 3
+Omar Marmoush,TOT,SOG,1 0 0 0 0 2 1 1 1 0 0 0 0 0 0 1
 Orel Mangala,GET,SH,1 1 1 0 0 0 0 1 1 0 2 1
 Orel Mangala,GET,SOG,0 0 0 0 0 0 0 1 0 0 1 0
 Orio Rey,LEV,SH,0 0 0 1 0 0 0 0 0 1 0 1 2
@@ -1520,11 +1524,11 @@ Paco Cortés,LEV,SH,0 1 0 0 1 0 0 0
 Pape Gueye,VIL,G,1 0 0 0 0 0 2 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0
 Pape Gueye,VIL,SH,1 2 0 1 1 0 2 0 4 2 0 1 6 2 3 1 0 1 4 3 1 0
 Pape Gueye,VIL,SOG,1 0 0 1 0 0 2 0 2 0 0 1 0 1 1 0 0 0 1 1 1 0
-Pascal Gross,BHA,A,0 0 0 2 1 1 0 0 0 0 0 0 0 0 0 0 0
-Pascal Gross,BHA,G,0 1 0 1 1 0 0 0 0 1 0 0 0 0 1 1 0
-Pascal Gross,BHA,SH,0 1 5 2 2 1 2 0 0 2 1 4 1 2 3 2 1
-Pascal Gross,BHA,SOG,0 1 0 1 1 0 0 0 0 1 1 1 1 0 2 1 1
-Pascal Struijk,BHA,SH,0 0 1 1 0 0 1 0 2 2
+Pascal Gross,BHA,A,0 0 0 2 1 1 0 0 0 0 0 0 0 0 0 0 0 1
+Pascal Gross,BHA,G,0 1 0 1 1 0 0 0 0 1 0 0 0 0 1 1 0 0
+Pascal Gross,BHA,SH,0 1 5 2 2 1 2 0 0 2 1 4 1 2 3 2 1 3
+Pascal Gross,BHA,SOG,0 1 0 1 1 0 0 0 0 1 1 1 1 0 2 1 1 0
+Pascal Struijk,BHA,SH,0 0 1 1 0 0 1 0 2 2 0
 Pathé Ciss,RAY,SH,0 0 0 1 0 0 2 0 1 0 0 1 3 1 0 0
 Patrick Berg,BODO,SH,0 1 3 0 2 3
 Patrick Berg,BODO,SOG,0 0 1 0 1 1
@@ -1547,8 +1551,8 @@ Pedro Neto,CHE,A,0 0 0 0 0 1 0 0 0 0 0 1 0 1 2 0 0
 Pedro Neto,CHE,G,0 1 0 0 0 0 2 0 0 0 0 0 0 0 0 0 0
 Pedro Neto,CHE,SH,1 2 1 1 2 2 3 2 3 1 0 1 2 1 1 2 4
 Pedro Neto,CHE,SOG,0 2 0 1 1 1 3 2 2 1 0 0 0 0 0 0 0
-Pedro Porro,TOT,SH,4 2 1 1 3 0 0 1 4 3 1 2
-Pedro Porro,TOT,SOG,1 0 0 0 0 0 0 0 0 1 0 1
+Pedro Porro,TOT,SH,4 2 1 1 3 0 0 1 4 3 1 2 2
+Pedro Porro,TOT,SOG,1 0 0 0 0 0 0 0 0 1 0 1 0
 Peio Canales,ATH,SH,3 0 0 1 1 0 1 1 0 1 1 1 0 0 1
 Peio Canales,ATH,SOG,2 0 0 0 0 0 0 0 0 0 1 0 0 0 0
 Pep Chavarría,CHE,SH,0 0 0 0 1 0 0 0 0 0 0 2 0 1 0
@@ -1600,9 +1604,9 @@ Rasmus Højlund,NAP,SH,1 3 1 3 2 5
 Rasmus Højlund,NAP,SOG,0 1 0 1 1 3
 Rayan,BOU,SH,1 5 1 5 0 2 7 5 1 1 5 3 2 2 4 0 1
 Rayan,BOU,SOG,1 2 0 1 0 1 3 2 0 0 2 0 0 1 1 0 0
-Rayan Cherki,MNC,G,0 2 0 0 0 1 1 0 1 0 0 0 1 0 1 0 0 0 0 0
-Rayan Cherki,MNC,SH,0 3 3 1 1 2 5 0 5 1 2 4 1 1 5 1 2 0 2 3
-Rayan Cherki,MNC,SOG,0 3 0 1 0 1 1 0 2 1 0 1 1 0 2 1 1 0 0 1
+Rayan Cherki,MNC,G,0 2 0 0 0 1 1 0 1 0 0 0 1 0 1 0 0 0 0 0 0
+Rayan Cherki,MNC,SH,0 3 3 1 1 2 5 0 5 1 2 4 1 1 5 1 2 0 2 3 0
+Rayan Cherki,MNC,SOG,0 3 0 1 0 1 1 0 2 1 0 1 1 0 2 1 1 0 0 1 0
 Razvan Marin,AEK,SH,2 2 1 2 1 0
 Razvan Marin,AEK,SOG,1 1 0 0 0 0
 Raúl García,OSA,SH,1 3 2 0 2 1 2 2 0 2 1 0 0 1 1 0 0
@@ -1610,9 +1614,9 @@ Raúl García,OSA,SOG,0 2 0 0 0 1 2 1 0 0 0 0 0 0 0 0 0
 Raúl Moro,OSA,A,0 0 0 0 0 0 0 0 0 0 1 1 0 0
 Raúl Moro,OSA,SH,0 0 3 1 0 1 0 2 1 0 2 1 1 4
 Raúl Moro,OSA,SOG,0 0 1 0 0 0 0 0 0 0 2 1 0 0
-Regan Slater,HUL,A,1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0
-Regan Slater,HUL,SH,0 0 2 1 1 0 1 2 1 0 1 2 0 0 2 0 0
-Regan Slater,HUL,SOG,0 0 1 1 0 0 0 0 0 0 0 1 0 0 1 0 0
+Regan Slater,HUL,A,1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0
+Regan Slater,HUL,SH,0 0 2 1 1 0 1 2 1 0 1 2 0 0 2 0 0 0
+Regan Slater,HUL,SOG,0 0 1 1 0 0 0 0 0 0 0 1 0 0 1 0 0 0
 Reinildo Mandava,SUN,SH,0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 1
 Renato Veiga,VIL,SH,0 0 2 0 1 0 1 0 2 1 0 0 0 0 0 0 0 0
 Riccardo Calafiori,ARS,A,1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
@@ -1645,8 +1649,8 @@ Rocco Reitz,RBL,SH,0 0 1 1 0
 Rodri,BAR,A,0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1
 Rodri,BAR,SH,0 0 1 0 0 1 2 0 1 1 0 1 0 0 0 0 2 1 0 0
 Rodri,BAR,SOG,0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 1 0 0
-Rodrigo Bentancur,TOT,SH,0 0 1 0 0 0 1 1 1 2
-Rodrigo Bentancur,TOT,SOG,0 0 0 0 0 0 1 1 0 0
+Rodrigo Bentancur,TOT,SH,0 0 1 0 0 0 1 1 1 2 0
+Rodrigo Bentancur,TOT,SOG,0 0 0 0 0 0 1 1 0 0 0
 Rodrigo Mendoza,ATM,SH,3 2 0 0 1 0 0 1 1 0 0 0
 Rodrigo Mendoza,ATM,SOG,2 1 0 0 0 0 0 1 0 0 0 0
 Rodrigo Mora,ROMA,A,0 1 0 1 0
@@ -1697,8 +1701,8 @@ Ryan Sessegnon,FUL,SOG,1 0 0 1 0 1 0 0 1 1
 Ryan Yates,NFO,SH,1 1 0 0 4 1 0 0
 Ryunosuke Sato,VAL,SH,0 4 1 0 0
 Rômulo,RBL,SH,2 4 0 0 2
-Rúben Dias,MNC,SH,0 1 0 0 0 1 0 0 3 1 0 0 0 0 2 0 0 0 0
-Rúben Dias,MNC,SOG,0 1 0 0 0 0 0 0 2 0 0 0 0 0 0 0 0 0 0
+Rúben Dias,MNC,SH,0 1 0 0 0 1 0 0 3 1 0 0 0 0 2 0 0 0 0 0
+Rúben Dias,MNC,SOG,0 1 0 0 0 0 0 0 2 0 0 0 0 0 0 0 0 0 0 0
 Samu Aghehowa,FCP,G,1 0 1 0 0
 Samu Aghehowa,FCP,SH,1 1 2 1 2
 Samu Aghehowa,FCP,SOG,1 0 2 1 0
@@ -1722,12 +1726,13 @@ Saud Abdulhamid,RCL,SH,1 1 0 0 1
 Scott McTominay,NAP,G,0 2 1 0 0
 Scott McTominay,NAP,SH,2 7 3 3 4
 Scott McTominay,NAP,SOG,0 2 2 0 1
-Sean Longstaff,LEE,SH,0 0 0 2 1 1 1 2 0 0 1 0 0
-Sean Longstaff,LEE,SOG,0 0 0 2 0 1 1 2 0 0 0 0 0
+Sean Longstaff,LEE,A,0 0 0 0 0 0 0 1 0 0 0 0 0 2
+Sean Longstaff,LEE,SH,0 0 0 2 1 1 1 2 0 0 1 0 0 1
+Sean Longstaff,LEE,SOG,0 0 0 2 0 1 1 2 0 0 0 0 0 0
 Sebastián Boselli,GET,SH,0 0 0 0 0 0 0 2 2 1 0 1
 Sebastián Cáceres,CEL,SH,1 0 0 1 0 0 0
-Semi Ajayi,HUL,SH,1 0 0 1 1 0 0 0 0 2 0 0 2 2 0 0 0
-Semi Ajayi,HUL,SOG,1 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0
+Semi Ajayi,HUL,SH,1 0 0 1 1 0 0 0 0 2 0 0 2 2 0 0 0 0
+Semi Ajayi,HUL,SOG,1 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0
 Senny Mayulu,PSG,SH,2 0 1 1 1
 Senny Mayulu,PSG,SOG,2 0 1 0 0
 Sepp van den Berg,BRE,SH,0 2 0 0 0 0 0 1 0 2 0
@@ -1762,9 +1767,9 @@ Sondre Auklend,BODO,SH,0 0 2 1 1 0
 Sondre Auklend,BODO,SOG,0 0 1 1 0 0
 Sondre Brunstad Fet,BODO,SH,1 2 2 1 0 0
 Sondre Brunstad Fet,BODO,SOG,0 0 2 1 0 0
-Sorba Thomas,HUL,A,0 0 0 1 0 0 0 0 0 0 0 1
-Sorba Thomas,HUL,SH,0 1 2 1 0 0 2 4 1 0 0 1
-Sorba Thomas,HUL,SOG,0 0 0 0 0 0 1 3 1 0 0 0
+Sorba Thomas,HUL,A,0 0 0 1 0 0 0 0 0 0 0 1 0
+Sorba Thomas,HUL,SH,0 1 2 1 0 0 2 4 1 0 0 1 0
+Sorba Thomas,HUL,SOG,0 0 0 0 0 0 1 3 1 0 0 0 0
 Soriba Diaoune,LILL,SH,0 3 2 2 2
 Soriba Diaoune,LILL,SOG,0 3 0 0 1
 Stavros Pilios,AEK,G,0 0 1 1 0 0
@@ -1791,9 +1796,9 @@ Tammy Abraham,AVL,SH,0 0 0 0 0 1 0 1
 Tani Oluwaseyi,VIL,G,0 0 0 0 0 1 0 1 0 0 0 1 0 0 0 0
 Tani Oluwaseyi,VIL,SH,0 0 0 1 1 2 4 2 1 0 4 1 1 0 1 5
 Tani Oluwaseyi,VIL,SOG,0 0 0 0 0 2 2 1 0 0 1 1 1 0 0 1
-Tarik Muharemovic,LEE,A,0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0
-Tarik Muharemovic,LEE,SH,1 0 0 0 4 0 1 1 0 0 0 2 1 0 1 1 1
-Tarik Muharemovic,LEE,SOG,1 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0
+Tarik Muharemovic,LEE,A,0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0
+Tarik Muharemovic,LEE,SH,1 0 0 0 4 0 1 1 0 0 0 2 1 0 1 1 1 1
+Tarik Muharemovic,LEE,SOG,1 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0
 Tasos Douvikas,COMO,G,1 1 1 3 0 0
 Tasos Douvikas,COMO,SH,1 2 3 3 1 2
 Tasos Douvikas,COMO,SOG,1 1 2 3 0 0
@@ -1804,10 +1809,10 @@ Taylor Harwood-Bellis,AVL,SH,0 1 1 1 0 1 0 1 0 1
 Taylor Harwood-Bellis,AVL,SOG,0 0 0 0 0 0 0 1 0 1
 Thiago Fernandez,LEV,SH,1 1 3 1 2 3 1 1 1 0 2 3 4 2 0
 Thiago Fernandez,LEV,SOG,0 0 1 0 0 0 1 0 0 0 0 0 1 0 0
-Thierno Barry,EVE,A,0 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0
-Thierno Barry,EVE,G,1 0 0 0 1 1 0 0 1 2 0 0 0 1 0 0 0
-Thierno Barry,EVE,SH,2 3 4 5 3 5 3 2 3 6 1 2 3 4 0 1 3
-Thierno Barry,EVE,SOG,1 2 0 1 1 3 3 1 1 2 1 0 0 1 0 0 0
+Thierno Barry,EVE,A,0 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0
+Thierno Barry,EVE,G,1 0 0 0 1 1 0 0 1 2 0 0 0 1 0 0 0 0
+Thierno Barry,EVE,SH,2 3 4 5 3 5 3 2 3 6 1 2 3 4 0 1 3 0
+Thierno Barry,EVE,SOG,1 2 0 1 1 3 3 1 1 2 1 0 0 1 0 0 0 0
 Thomas Lemar,ELC,SH,3 0 0 0 2 1 1 0 0 1
 Thomas Lemar,ELC,SOG,1 0 0 0 0 1 0 0 0 0
 Thomas Meunier,SUN,SH,2 1 1 3 0 1 0 0 0 0 1
@@ -1844,8 +1849,8 @@ Tymur Tutierov,SUN,SH,0 1 0 1 2
 Tyrhys Dolan,ESP,SH,4 0 0 0 0 2 1 1 0 0 0 1 0
 Tyrick Mitchell,CRY,SH,0 2 3 0 0 1 0 1 0 0 0 0 0 0
 Tyrick Mitchell,CRY,SOG,0 0 2 0 0 1 0 0 0 0 0 0 0 0
-Tyrique George,EVE,SH,5 2 1 1 1 0 0 1 2 3 0 0 0 0 2 1 2
-Tyrique George,EVE,SOG,0 1 1 0 0 0 0 0 1 1 0 0 0 0 0 1 0
+Tyrique George,EVE,SH,5 2 1 1 1 0 0 1 2 3 0 0 0 0 2 1 2 4
+Tyrique George,EVE,SOG,0 1 1 0 0 0 0 0 1 1 0 0 0 0 0 1 0 1
 Tyrone Mings,AVL,SH,0 3 1 0 0 0 0 0 0 0 0
 Umar Sadiq,VAL,G,0 0 1 1 0 0 0 0 1 0
 Umar Sadiq,VAL,SH,0 1 2 3 0 2 1 0 1 2
@@ -1882,7 +1887,7 @@ Vinícius Tobias,SHK,SH,0 1 1 0 0 1
 Vinícius Tobias,SHK,SOG,0 1 0 0 0 1
 Virgil van Dijk,LIV,SH,2 0 0 0 0 0 0 1 1 1 0 2 3 1 2 0 1 2 0
 Virgil van Dijk,LIV,SOG,1 0 0 0 0 0 0 0 0 0 0 0 2 0 1 0 0 1 0
-Vitaliy Mykolenko,EVE,SH,0 0 0 0 1 0 0 0 1 0 1 0 1 0 0 2
+Vitaliy Mykolenko,EVE,SH,0 0 0 0 1 0 0 0 1 0 1 0 1 0 0 2 1
 Vitaly Janelt,BRE,G,1 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0
 Vitaly Janelt,BRE,SH,2 0 1 0 1 0 0 0 0 1 0 1 0 0 0 2
 Vitaly Janelt,BRE,SOG,1 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0
@@ -1923,15 +1928,15 @@ Yan Diomande,RMA,SH,0 0 0 0 1 1 1 1 2 2 4 1 1 3 1 1 1 3 0 2 0 2 1
 Yan Diomande,RMA,SOG,0 0 0 0 1 0 0 1 1 0 1 1 0 1 0 0 0 0 0 1 0 1 0
 Yangel Herrera,RSO,SH,0 0 0 1 3 0 0 2 0 0 1
 Yangel Herrera,RSO,SOG,0 0 0 1 1 0 0 0 0 0 0
-Yankuba Minteh,BHA,SH,0 0 1 1 1 0
-Yankuba Minteh,BHA,SOG,0 0 1 0 1 0
+Yankuba Minteh,BHA,SH,0 0 1 1 1 0 1
+Yankuba Minteh,BHA,SOG,0 0 1 0 1 0 1
 Yann Bisseck,INT,SH,0 0 0 1 3 0
 Yann Bisseck,INT,SOG,0 0 0 1 1 0
 Yann Gboho,COV,SH,2 3 1 2 3 1 0 1 1
 Yann Gboho,COV,SOG,1 2 0 1 1 0 0 0 1
-Yasin Ayari,BHA,G,0 0 1 0 0 1 0 1 0 0 0 0 0 0 0 1
-Yasin Ayari,BHA,SH,2 2 4 2 2 4 3 1 4 2 2 0 4 0 1 2
-Yasin Ayari,BHA,SOG,0 1 2 0 0 2 0 1 2 1 1 0 1 0 0 1
+Yasin Ayari,BHA,G,0 0 1 0 0 1 0 1 0 0 0 0 0 0 0 1 0
+Yasin Ayari,BHA,SH,2 2 4 2 2 4 3 1 4 2 2 0 4 0 1 2 0
+Yasin Ayari,BHA,SOG,0 1 2 0 0 2 0 1 2 1 1 0 1 0 0 1 0
 Yassir Zabiri,RAC,G,0 0 3 0 2 1 0 1 0 1 0 1 2 1 0 1 0
 Yassir Zabiri,RAC,SH,0 0 5 1 5 2 1 3 1 4 3 4 4 6 5 5 1
 Yassir Zabiri,RAC,SOG,0 0 3 0 3 2 0 3 0 2 0 2 3 3 1 4 1
