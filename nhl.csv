@@ -3,10 +3,10 @@ A.J. Greer,ANA,A,1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0
 A.J. Greer,ANA,G,0 0 0 0 0 0 1 0 0 1 2 0 0 0 0 0 0 0 0 0 0 0 0 0
 A.J. Greer,ANA,P,1 0 0 0 0 0 1 1 0 1 2 0 0 0 0 0 0 0 1 0 0 0 0 0
 A.J. Greer,ANA,SOG,4 2 1 2 1 2 4 0 0 2 2 1 2 1 2 1 0 2 2 0 2 2 0 1
-Aaron Ekblad,FLA,A,0 1 0 1 0 1 0 0 0 1 0 0 0 0 0 0 2 1 0 0 0 0 0 0 0 0 0 1 2 0 0 0 0 0 1 1 0
-Aaron Ekblad,FLA,G,0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0
-Aaron Ekblad,FLA,P,0 1 0 1 0 1 0 0 0 1 0 0 1 0 0 0 2 1 0 0 0 0 0 1 0 1 0 1 2 0 0 0 0 0 1 1 0
-Aaron Ekblad,FLA,SOG,0 0 3 3 2 3 0 0 2 1 0 2 3 2 3 1 0 2 0 1 1 2 0 2 1 4 2 1 1 0 0 1 4 0 0 0 1
+Aaron Ekblad,FLA,A,0 1 0 1 0 1 0 0 0 1 0 0 0 0 0 0 2 1 0 0 0 0 0 0 0 0 0 1 2 0 0 0 0 0 1 1 0 0
+Aaron Ekblad,FLA,G,0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0
+Aaron Ekblad,FLA,P,0 1 0 1 0 1 0 0 0 1 0 0 1 0 0 0 2 1 0 0 0 0 0 1 0 1 0 1 2 0 0 0 0 0 1 1 0 0
+Aaron Ekblad,FLA,SOG,0 0 3 3 2 3 0 0 2 1 0 2 3 2 3 1 0 2 0 1 1 2 0 2 1 4 2 1 1 0 0 1 4 0 0 0 1 1
 Aatu Raty,TOR,SOG,3 0 0 1 2 1 0
 Adam Beckman,COL,P,0 1 0 0 0 1 0 0 0
 Adam Beckman,COL,SOG,1 1 0 0 1 1 0 1 1
@@ -35,34 +35,34 @@ Adam Klapka,CGY,A,0 0 0 0 0 0 0 0 1 1 0 0 0 0 1 0 0 0 0 0 0 1 1 0 0 1 0 0 0 0 0 
 Adam Klapka,CGY,G,0 0 0 1 0 1 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 Adam Klapka,CGY,P,0 0 0 1 0 1 0 0 1 1 0 0 0 0 2 0 0 0 1 0 0 1 1 0 0 1 0 0 0 0 0 0 0 0 1 1 0 0 0 0
 Adam Klapka,CGY,SOG,0 0 3 1 0 2 1 4 1 3 0 2 1 3 2 1 1 1 4 1 0 0 1 1 5 1 3 1 1 4 2 3 0 2 1 1 3 4 1 1
-Adam Larsson,SEA,A,0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0
-Adam Larsson,SEA,P,0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 1 0 0 0 0 0
-Adam Larsson,SEA,SOG,1 0 1 2 2 0 1 2 1 1 0 1 0 1 1 2 0 1 1 1 1 1 1 1 1 0 0 0 1 1 0 4 1 2 1 1 2
+Adam Larsson,SEA,A,0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0
+Adam Larsson,SEA,P,0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 1 0 0 0 0 0 0
+Adam Larsson,SEA,SOG,1 0 1 2 2 0 1 2 1 1 0 1 0 1 1 2 0 1 1 1 1 1 1 1 1 0 0 0 1 1 0 4 1 2 1 1 2 2
 Adam Lowry,WPG,A,2 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 0 0 0 0 0 1 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0
 Adam Lowry,WPG,G,0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 2 0 0 1 1 0 0 0 1 0 0 0
 Adam Lowry,WPG,P,2 0 1 0 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0 0 0 1 1 1 0 0 0 1 0 2 0 0 1 1 0 0 0 1 0 0 0
 Adam Lowry,WPG,SOG,2 0 1 2 0 1 0 2 0 0 0 3 0 0 0 3 0 0 0 1 0 1 0 2 1 4 3 1 2 2 0 0 3 1 0 0 0 1 1 0 1
-Adam Pelech,NYI,A,0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 0
-Adam Pelech,NYI,G,0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0
-Adam Pelech,NYI,P,0 1 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 1 0
-Adam Pelech,NYI,SOG,0 0 0 2 0 5 1 0 2 0 2 2 3 0 1 1 0 1 1 3 1 0 1 2 3 1 1 3 3 1 1 1 2 1 1 1 2 2 0
+Adam Pelech,NYI,A,0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 0 1
+Adam Pelech,NYI,G,0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0
+Adam Pelech,NYI,P,0 1 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 1 0 1
+Adam Pelech,NYI,SOG,0 0 0 2 0 5 1 0 2 0 2 2 3 0 1 1 0 1 1 3 1 0 1 2 3 1 1 3 3 1 1 1 2 1 1 1 2 2 0 2
 Adam Wilsby,NSH,A,0 0 1 1 0 0 0 3 0 0 0 0 0 1 0 0 0 0 0 1 1 0 0 0 1 1 0 0 0 0 0 1 2 0 0 0 0 0 0 1
 Adam Wilsby,NSH,G,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0
 Adam Wilsby,NSH,P,0 0 1 1 0 0 0 3 0 0 0 0 0 1 0 0 0 1 0 1 1 0 0 0 1 1 0 0 0 0 0 1 2 0 1 1 0 0 0 1
 Adam Wilsby,NSH,SOG,0 1 2 0 2 2 0 0 1 3 2 1 1 3 1 2 1 1 1 2 2 0 1 0 1 2 1 0 1 2 2 1 1 0 2 1 1 1 1 2
-Adrian Kempe,LA,A,0 1 0 1 0 1 0 1 1 0 0 0 1 1 0 0 0 0 1 0 0 0 1 1 1 0 1 2 1 0 0 2 0 2 0 1
-Adrian Kempe,LA,G,0 1 0 0 0 0 2 0 0 0 0 0 3 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 1 0 1 0 0 3 2 1
-Adrian Kempe,LA,P,0 2 0 1 0 1 2 1 1 0 0 0 4 1 0 0 0 0 1 0 0 1 1 1 1 1 1 2 2 0 1 2 0 5 2 2
-Adrian Kempe,LA,SOG,3 6 3 3 1 1 6 5 0 7 1 5 4 2 3 3 3 0 2 0 3 4 5 1 2 2 4 2 4 4 4 6 4 4 5 3
+Adrian Kempe,LA,A,0 1 0 1 0 1 0 1 1 0 0 0 1 1 0 0 0 0 1 0 0 0 1 1 1 0 1 2 1 0 0 2 0 2 0 1 0
+Adrian Kempe,LA,G,0 1 0 0 0 0 2 0 0 0 0 0 3 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 1 0 1 0 0 3 2 1 0
+Adrian Kempe,LA,P,0 2 0 1 0 1 2 1 1 0 0 0 4 1 0 0 0 0 1 0 0 1 1 1 1 1 1 2 2 0 1 2 0 5 2 2 0
+Adrian Kempe,LA,SOG,3 6 3 3 1 1 6 5 0 7 1 5 4 2 3 3 3 0 2 0 3 4 5 1 2 2 4 2 4 4 4 6 4 4 5 3 0
 Albert Johansson,DET,A,0 0 0 0 0 0 0 0 0 1 0 1 0 1 0 0 0 0 0 0 2 0 0 0 0 0 0 0 0
 Albert Johansson,DET,G,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0
 Albert Johansson,DET,P,0 0 0 0 0 0 0 0 0 1 0 1 0 1 0 0 0 0 0 0 2 0 0 0 0 1 1 0 0
 Albert Johansson,DET,SOG,0 1 3 3 2 2 1 0 1 0 1 0 2 2 2 1 0 3 1 2 0 1 1 0 0 3 1 1 2
 Alberts Smits,NYR,SOG,0 0 0 1 0 1 0 0 2 1 0 0 0 1 0 0 2
-Aleksander Barkov,FLA,A,0 0 0 0 0 2 0 1 1 1 1 1 1 1 0 1 0
-Aleksander Barkov,FLA,G,0 0 1 0 0 0 0 0 1 1 0 0 0 0 1 0 1
-Aleksander Barkov,FLA,P,0 0 1 0 0 2 0 1 2 2 1 1 1 1 1 1 1
-Aleksander Barkov,FLA,SOG,1 1 2 2 0 0 0 1 2 3 4 0 1 4 3 3 7
+Aleksander Barkov,FLA,A,0 0 0 0 0 2 0 1 1 1 1 1 1 1 0 1 0 1
+Aleksander Barkov,FLA,G,0 0 1 0 0 0 0 0 1 1 0 0 0 0 1 0 1 0
+Aleksander Barkov,FLA,P,0 0 1 0 0 2 0 1 2 2 1 1 1 1 1 1 1 1
+Aleksander Barkov,FLA,SOG,1 1 2 2 0 0 0 1 2 3 4 0 1 4 3 3 7 0
 Aleksanteri Kaskimaki,STL,A,0 1 0 0 0 0 0 0 0 0 0 1 0 0 1 1 1 0 0 0 0 0 0 0 0 0 1 1 0 0
 Aleksanteri Kaskimaki,STL,G,0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 0 0 1 0
 Aleksanteri Kaskimaki,STL,P,0 1 0 0 0 1 0 0 0 0 0 1 0 0 2 1 1 0 0 0 0 0 0 0 0 1 1 1 1 0
@@ -72,10 +72,10 @@ Alex DeBrincat,DET,A,0 1 1 1 0 1 0 0 1 1 0 1 2 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0
 Alex DeBrincat,DET,G,0 0 2 0 0 2 0 1 1 0 0 0 0 0 1 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 1 1 0 1 0 1 1 0 0 1
 Alex DeBrincat,DET,P,0 1 3 1 0 3 0 1 2 1 0 1 2 0 1 0 0 0 0 0 0 0 1 0 1 0 1 0 0 0 1 2 2 1 0 1 2 1 1 1
 Alex DeBrincat,DET,SOG,1 4 3 3 7 6 4 2 5 4 3 2 4 3 4 4 5 2 1 2 3 5 6 2 2 2 5 3 1 3 8 7 3 5 0 3 2 6 2 5
-Alex Formenton,EDM,A,1 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0
-Alex Formenton,EDM,G,0 0 0 0 1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0
-Alex Formenton,EDM,P,1 0 1 0 1 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 1 0 0 0
-Alex Formenton,EDM,SOG,2 0 2 0 2 1 1 1 3 0 0 1 1 1 3 1 1 0 1 0 1 0 0 0 1 0 0 2 1 0 1 2 2 0 0 1 0 1 1 1 1
+Alex Formenton,EDM,A,1 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0
+Alex Formenton,EDM,G,0 0 0 0 1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0
+Alex Formenton,EDM,P,1 0 1 0 1 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 1 0 0 0 0
+Alex Formenton,EDM,SOG,2 0 2 0 2 1 1 1 3 0 0 1 1 1 3 1 1 0 1 0 1 0 0 0 1 0 0 2 1 0 1 2 2 0 0 1 0 1 1 1 1 1
 Alex Iafallo,WPG,A,0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0
 Alex Iafallo,WPG,G,0 0 1 0 0 0 1 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 1 0 0 0 0
 Alex Iafallo,WPG,P,0 0 2 0 0 0 1 1 0 1 0 0 0 0 0 0 1 1 1 0 0 0 0 0 0 0 0 0 0 2 0 0 1 2 0 0 0 0
@@ -84,26 +84,26 @@ Alex Killorn,ANA,A,0 0 0 0 1 0 0 1 0 0 1 0 0 0 0 0 0 1 0 0 2 0 0 0 0 0 1 0 0 2 0
 Alex Killorn,ANA,G,1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 2 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0
 Alex Killorn,ANA,P,1 0 0 0 1 0 0 1 1 0 1 0 0 0 0 0 0 1 0 0 2 1 0 0 0 2 1 0 0 2 0 0 1 0 0 1 0 0 0 0 0
 Alex Killorn,ANA,SOG,2 0 2 1 4 3 2 1 1 0 3 0 1 0 1 0 1 2 2 1 3 1 1 1 1 3 0 3 0 1 3 0 1 1 1 2 0 2 2 1 1
-Alex Laferriere,LA,A,2 0 0 0 0 0 2 1 0 2 0 0 0 1 0 0 0 2 0 0 0 0 0 3 1 0 0 1 1 1 0 0 0 0 3 1 1
-Alex Laferriere,LA,G,0 0 1 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 1 0 1 1 0 0 2 1 1 0 0 3 0 1 0 0
-Alex Laferriere,LA,P,2 0 1 0 0 1 2 1 0 2 0 0 0 1 1 0 0 2 0 1 0 1 0 4 2 0 0 3 2 2 0 0 3 0 4 1 1
-Alex Laferriere,LA,SOG,2 0 3 2 2 2 3 2 0 2 5 7 3 4 7 5 1 5 2 6 2 4 3 4 7 2 3 2 3 7 3 3 3 2 3 5 3
+Alex Laferriere,LA,A,2 0 0 0 0 0 2 1 0 2 0 0 0 1 0 0 0 2 0 0 0 0 0 3 1 0 0 1 1 1 0 0 0 0 3 1 1 0
+Alex Laferriere,LA,G,0 0 1 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 1 0 1 1 0 0 2 1 1 0 0 3 0 1 0 0 2
+Alex Laferriere,LA,P,2 0 1 0 0 1 2 1 0 2 0 0 0 1 1 0 0 2 0 1 0 1 0 4 2 0 0 3 2 2 0 0 3 0 4 1 1 2
+Alex Laferriere,LA,SOG,2 0 3 2 2 2 3 2 0 2 5 7 3 4 7 5 1 5 2 6 2 4 3 4 7 2 3 2 3 7 3 3 3 2 3 5 3 3
 Alex Newhook,MTL,A,0 0 1 0 0 0 2 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 1 1 0 0 0 0 0
 Alex Newhook,MTL,G,0 0 0 1 0 0 0 0 0 0 0 0 2 0 0 0 2 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0
 Alex Newhook,MTL,P,0 0 1 1 0 0 2 0 0 0 0 0 2 0 0 1 2 0 1 0 0 1 0 1 1 0 0 0 0 0 0 0 0 1 1 1 1 0 0 0 0
 Alex Newhook,MTL,SOG,1 2 0 1 0 1 3 2 1 0 0 1 2 0 1 0 2 2 3 2 1 2 2 0 2 0 1 1 2 0 3 2 1 2 0 0 1 1 1 1 1
-Alex Ovechkin,WSH,A,1 0 0 0 0 0 1 1 0 0 0 0 0 0 0 1 0 0 0 1 1 0 0 0 0 0 1 0 1 0 0 0 0 0 1 1
-Alex Ovechkin,WSH,G,0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0
-Alex Ovechkin,WSH,P,1 0 0 0 1 0 1 1 0 0 0 0 0 0 0 1 0 0 0 1 1 0 0 0 0 0 2 0 1 0 1 0 0 0 1 1
-Alex Ovechkin,WSH,SOG,1 0 2 2 3 2 0 1 2 1 2 3 2 2 3 0 2 4 1 3 1 1 0 0 0 0 1 2 2 1 3 2 4 3 1 3
-Alex Tuch,WSH,A,0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 1 0 2 0 0 1 0 1 2 0 0 0 0 0 1 0 0
-Alex Tuch,WSH,G,2 0 1 0 0 0 2 0 0 2 2 1 0 0 1 0 0 0 1 1 1 1 0 0 0 1 0 0 0 0 0 0 0 0 3 0
-Alex Tuch,WSH,P,2 0 1 0 0 0 3 1 0 2 2 1 0 0 1 0 0 0 1 2 1 3 0 0 1 1 1 2 0 0 0 0 0 1 3 0
-Alex Tuch,WSH,SOG,3 2 6 2 2 1 3 3 2 3 5 1 4 2 3 0 0 3 3 2 5 2 2 1 0 4 2 2 6 1 4 1 2 0 6 4
-Alex Turcotte,LA,A,1 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0
-Alex Turcotte,LA,G,0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0 0 0 0
-Alex Turcotte,LA,P,1 0 0 0 0 0 1 0 0 1 0 2 0 0 0 1 0 0 0 0
-Alex Turcotte,LA,SOG,1 0 0 1 0 1 4 1 2 0 1 2 1 0 1 3 1 0 0 0
+Alex Ovechkin,WSH,A,1 0 0 0 0 0 1 1 0 0 0 0 0 0 0 1 0 0 0 1 1 0 0 0 0 0 1 0 1 0 0 0 0 0 1 1 0
+Alex Ovechkin,WSH,G,0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0
+Alex Ovechkin,WSH,P,1 0 0 0 1 0 1 1 0 0 0 0 0 0 0 1 0 0 0 1 1 0 0 0 0 0 2 0 1 0 1 0 0 0 1 1 0
+Alex Ovechkin,WSH,SOG,1 0 2 2 3 2 0 1 2 1 2 3 2 2 3 0 2 4 1 3 1 1 0 0 0 0 1 2 2 1 3 2 4 3 1 3 2
+Alex Tuch,WSH,A,0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 1 0 2 0 0 1 0 1 2 0 0 0 0 0 1 0 0 0
+Alex Tuch,WSH,G,2 0 1 0 0 0 2 0 0 2 2 1 0 0 1 0 0 0 1 1 1 1 0 0 0 1 0 0 0 0 0 0 0 0 3 0 1
+Alex Tuch,WSH,P,2 0 1 0 0 0 3 1 0 2 2 1 0 0 1 0 0 0 1 2 1 3 0 0 1 1 1 2 0 0 0 0 0 1 3 0 1
+Alex Tuch,WSH,SOG,3 2 6 2 2 1 3 3 2 3 5 1 4 2 3 0 0 3 3 2 5 2 2 1 0 4 2 2 6 1 4 1 2 0 6 4 5
+Alex Turcotte,LA,A,1 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0
+Alex Turcotte,LA,G,0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0 0 0 0 0
+Alex Turcotte,LA,P,1 0 0 0 0 0 1 0 0 1 0 2 0 0 0 1 0 0 0 0 0
+Alex Turcotte,LA,SOG,1 0 0 1 0 1 4 1 2 0 1 2 1 0 1 3 1 0 0 0 2
 Alex Vlasic,CHI,A,0 0 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 0 1 0 0 1 0 0 0 0 0 0 1 0 1 0 0 0 1 1
 Alex Vlasic,CHI,P,0 0 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 0 1 0 0 1 0 0 0 0 0 0 1 0 1 0 0 0 1 1
 Alex Vlasic,CHI,SOG,0 1 0 1 1 1 0 0 1 0 1 3 1 7 1 0 2 0 1 1 2 0 1 1 1 0 2 2 0 2 0 0 0 0 0 2 0 2
@@ -135,10 +135,10 @@ Alexis Lafreniere,NYR,A,0 0 0 1 1 0 1 0 1 0 2 0 0 1 0 0 0 2 0 2 1 0 0 0 0 0 0 4 
 Alexis Lafreniere,NYR,G,0 0 0 0 3 1 1 2 0 0 0 1 1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 1 2 0 2 0 1 1
 Alexis Lafreniere,NYR,P,0 0 0 1 4 1 2 2 1 0 2 1 1 1 0 0 0 2 0 2 2 0 0 0 0 0 0 5 0 0 0 2 1 2 2 1 2 1 2 1
 Alexis Lafreniere,NYR,SOG,0 3 1 4 3 1 2 4 1 0 3 1 7 2 4 2 1 2 0 2 2 3 3 0 4 2 3 4 1 2 1 3 1 5 5 1 3 0 3 4
-Aliaksei Protas,WSH,A,1 0 0 0 1 0 0 0 0 0 0 2 0 0 1 1 1 1 1 1 0 0 0 0 0 0 1 1 1 0 1 0 0 0 0 1
-Aliaksei Protas,WSH,G,0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 1 1
-Aliaksei Protas,WSH,P,1 0 0 0 1 0 0 0 0 0 1 2 0 0 2 1 1 1 1 1 0 0 0 0 1 0 1 1 1 0 2 0 0 0 1 2
-Aliaksei Protas,WSH,SOG,2 0 1 1 1 2 1 0 1 4 3 0 1 0 2 1 1 5 4 2 3 5 1 2 2 2 1 0 0 4 2 3 3 4 4 4
+Aliaksei Protas,WSH,A,1 0 0 0 1 0 0 0 0 0 0 2 0 0 1 1 1 1 1 1 0 0 0 0 0 0 1 1 1 0 1 0 0 0 0 1 1
+Aliaksei Protas,WSH,G,0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 1 1 1
+Aliaksei Protas,WSH,P,1 0 0 0 1 0 0 0 0 0 1 2 0 0 2 1 1 1 1 1 0 0 0 0 1 0 1 1 1 0 2 0 0 0 1 2 2
+Aliaksei Protas,WSH,SOG,2 0 1 1 1 2 1 0 1 4 3 0 1 0 2 1 1 5 4 2 3 5 1 2 2 2 1 0 0 4 2 3 3 4 4 4 3
 Amadeus Lombardi,NJ,A,0 0 0 1 0 0 2 0 0 0 1 0 0 0 0 0 0 2 1 0 0 0 0 0 0 0 0 0 0 0 0 0
 Amadeus Lombardi,NJ,P,0 0 0 1 0 0 2 0 0 0 1 0 0 0 0 0 0 2 1 0 0 0 0 0 0 0 0 0 0 0 0 0
 Amadeus Lombardi,NJ,SOG,0 1 3 1 4 3 2 0 2 1 4 1 1 1 0 2 0 0 0 1 0 0 1 0 0 2 1 1 1 1 2 0
@@ -150,10 +150,10 @@ Andre Burakovsky,OTT,A,0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0
 Andre Burakovsky,OTT,G,0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 0 1 1
 Andre Burakovsky,OTT,P,0 0 0 0 0 0 0 0 1 0 0 0 1 0 1 0 0 1 0 1 1
 Andre Burakovsky,OTT,SOG,0 0 0 2 0 0 0 1 1 0 3 0 0 2 1 1 0 2 1 3 3
-Andre Lee,LA,A,0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0
-Andre Lee,LA,G,0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 1 0 0
-Andre Lee,LA,P,0 0 0 0 0 0 1 0 1 0 1 0 0 0 0 0 1 0 0 0 1 0 0 0 2 1 0 0 0 0 0 0 1 0 0
-Andre Lee,LA,SOG,1 1 1 1 1 1 0 0 2 0 2 0 2 1 2 0 2 1 0 1 1 0 0 0 4 1 0 0 0 0 2 1 1 1 1
+Andre Lee,LA,A,0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0
+Andre Lee,LA,G,0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 1 0 0 0
+Andre Lee,LA,P,0 0 0 0 0 0 1 0 1 0 1 0 0 0 0 0 1 0 0 0 1 0 0 0 2 1 0 0 0 0 0 0 1 0 0 0
+Andre Lee,LA,SOG,1 1 1 1 1 1 0 0 2 0 2 0 2 1 2 0 2 1 0 1 1 0 0 0 4 1 0 0 0 0 2 1 1 1 1 0
 Andreas Englund,CGY,P,0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0
 Andreas Englund,CGY,SOG,0 1 1 2 0 0 0 0 0 0 0 1 0 0 1 0 0 1 0 0 0 2 0 1 0 3 0
 Andrei Kuzmenko,PIT,P,0 0 0 0 0 1 0 0 0 0 0 0 1
@@ -174,10 +174,10 @@ Andrew Peeke,UTA,A,1 0 0 0 0 0 1 0 0 0 0 1 0 1 0 0 0 0 2 0 0 0 0 0 0 1 0 1 0 0 0
 Andrew Peeke,UTA,G,0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 Andrew Peeke,UTA,P,1 0 1 0 0 0 1 0 0 0 0 1 0 1 0 1 0 0 2 0 0 0 0 1 1 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1
 Andrew Peeke,UTA,SOG,0 2 3 0 1 0 0 1 1 1 1 1 0 1 1 2 0 2 0 1 0 0 2 1 3 2 0 1 0 0 4 2 2 1 0 2 0 0 1 0 0
-Anthony Beauvillier,WSH,A,0 0 0 0 0 0 0 0 1 0 0 0 1 1 0 0 0 0 0 0 1 0 0 1 0 0 0 1 0 1 0 0 0 0 0
-Anthony Beauvillier,WSH,G,0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1
-Anthony Beauvillier,WSH,P,0 0 1 0 0 0 0 0 1 0 0 0 1 1 0 0 0 1 0 0 1 0 1 1 0 0 0 1 0 1 0 0 0 0 1
-Anthony Beauvillier,WSH,SOG,3 2 1 0 0 2 0 0 1 0 2 1 1 0 0 1 1 4 2 0 1 0 2 1 0 2 1 2 0 0 1 3 2 1 1
+Anthony Beauvillier,WSH,A,0 0 0 0 0 0 0 0 1 0 0 0 1 1 0 0 0 0 0 0 1 0 0 1 0 0 0 1 0 1 0 0 0 0 0 0
+Anthony Beauvillier,WSH,G,0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0
+Anthony Beauvillier,WSH,P,0 0 1 0 0 0 0 0 1 0 0 0 1 1 0 0 0 1 0 0 1 0 1 1 0 0 0 1 0 1 0 0 0 0 1 0
+Anthony Beauvillier,WSH,SOG,3 2 1 0 0 2 0 0 1 0 2 1 1 0 0 1 1 4 2 0 1 0 2 1 0 2 1 2 0 0 1 3 2 1 1 4
 Anthony Cirelli,TB,A,0 0 0 0 1 0 1 0 0 0 0 2 0 0 1 0 1 3 0 0 0 0 0 0 1 1 0 0 0 0 0 0
 Anthony Cirelli,TB,G,0 0 0 1 0 0 0 0 2 0 0 1 0 1 0 0 0 0 1 0 0 1 0 0 0 1 0 0 0 0 1 0
 Anthony Cirelli,TB,P,0 0 0 1 1 0 1 0 2 0 0 3 0 1 1 0 1 3 1 0 0 1 0 0 1 2 0 0 0 0 1 0
@@ -198,10 +198,10 @@ Anton Johansson,DET,A,0 0 0 0 0 1 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 
 Anton Johansson,DET,G,0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 Anton Johansson,DET,P,0 0 0 0 0 1 1 0 1 1 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 Anton Johansson,DET,SOG,0 0 0 3 1 0 1 0 1 2 2 0 2 2 0 1 2 1 2 2 2 0 0 0 2 2 1 3 1 0 0 1 2 1 2 0 2 0
-Anton Lundell,FLA,A,0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0 1 1 0 0 0 0 1 0 1 0 0 0 0 0 0
-Anton Lundell,FLA,G,0 0 0 0 0 1 0 0 0 0 0 0 0 3 0 0 0 0 2 1 0 0 0 1 0 0 0 0 1 0 0 1 0 0 0 0 0 1
-Anton Lundell,FLA,P,0 1 0 0 0 1 1 0 0 0 0 0 0 3 0 0 0 2 2 1 0 0 0 2 1 0 0 0 1 1 0 2 0 0 0 0 0 1
-Anton Lundell,FLA,SOG,3 3 1 3 6 3 1 4 1 1 2 2 4 8 1 0 5 2 3 1 2 2 0 4 0 0 1 0 1 1 4 3 5 5 2 2 3 3
+Anton Lundell,FLA,A,0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0 1 1 0 0 0 0 1 0 1 0 0 0 0 0 0 0
+Anton Lundell,FLA,G,0 0 0 0 0 1 0 0 0 0 0 0 0 3 0 0 0 0 2 1 0 0 0 1 0 0 0 0 1 0 0 1 0 0 0 0 0 1 0
+Anton Lundell,FLA,P,0 1 0 0 0 1 1 0 0 0 0 0 0 3 0 0 0 2 2 1 0 0 0 2 1 0 0 0 1 1 0 2 0 0 0 0 0 1 0
+Anton Lundell,FLA,SOG,3 3 1 3 6 3 1 4 1 1 2 2 4 8 1 0 5 2 3 1 2 2 0 4 0 0 1 0 1 1 4 3 5 5 2 2 3 3 0
 Anton Silaev,NJ,A,0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0
 Anton Silaev,NJ,P,0 0 0 0 0 0 1 0 0 0 0 0 1 1 0 0 0
 Anton Silaev,NJ,SOG,2 3 3 1 0 1 1 2 2 1 1 1 1 1 3 2 0
@@ -221,10 +221,10 @@ Artem Duda,UTA,SOG,4 0 2 0 1 0 0 0 0 0
 Artem Zub,OTT,A,1 0 0 0 1 0 0 1 1 0 0 0 0 0 0 1 0 0 2 0 0 1 0 0 0 0 0 0 1 0 0 0
 Artem Zub,OTT,P,1 0 0 0 1 0 0 1 1 0 0 0 0 0 0 1 0 0 2 1 0 1 0 0 0 0 0 0 1 0 0 0
 Artem Zub,OTT,SOG,1 1 0 0 1 2 1 0 1 1 0 0 0 2 1 1 1 2 1 1 0 1 2 0 0 0 1 0 0 2 3 1
-Artemi Panarin,LA,A,0 1 0 0 0 0 2 0 0 1 0 1 0 4 1 0 1 1 1 2 1 0 1 1 1 1 0 1 4 0 3 2 0
-Artemi Panarin,LA,G,1 1 0 1 0 0 1 2 0 1 0 1 0 0 0 0 0 0 0 2 0 1 0 1 1 0 0 0 0 0 1 0 1
-Artemi Panarin,LA,P,1 2 0 1 0 0 3 2 0 2 0 2 0 4 1 0 1 1 1 4 1 1 1 2 2 1 0 1 4 0 4 2 1
-Artemi Panarin,LA,SOG,2 4 4 5 1 3 3 4 3 3 0 7 3 3 3 3 5 1 2 4 2 2 1 3 6 0 3 4 3 1 1 0 2
+Artemi Panarin,LA,A,0 1 0 0 0 0 2 0 0 1 0 1 0 4 1 0 1 1 1 2 1 0 1 1 1 1 0 1 4 0 3 2 0 1
+Artemi Panarin,LA,G,1 1 0 1 0 0 1 2 0 1 0 1 0 0 0 0 0 0 0 2 0 1 0 1 1 0 0 0 0 0 1 0 1 0
+Artemi Panarin,LA,P,1 2 0 1 0 0 3 2 0 2 0 2 0 4 1 0 1 1 1 4 1 1 1 2 2 1 0 1 4 0 4 2 1 1
+Artemi Panarin,LA,SOG,2 4 4 5 1 3 3 4 3 3 0 7 3 3 3 3 5 1 2 4 2 2 1 3 6 0 3 4 3 1 1 0 2 3
 Arttu Hyry,DAL,A,0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 1 0 0 0 1 1 1 0 0 0 0 0 0 0
 Arttu Hyry,DAL,G,0 0 0 0 0 0 1 2 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0
 Arttu Hyry,DAL,P,0 0 0 0 0 0 1 2 0 0 0 0 0 2 1 0 0 1 0 0 0 0 0 0 1 0 0 1 1 1 2 0 0 0 0 0 0 0
@@ -241,10 +241,10 @@ Atley Calvert,PIT,A,0 0 0 0 0 0 1 0 0 0 1 0 0
 Atley Calvert,PIT,G,0 0 0 0 0 0 2 0 1 0 0 0 0
 Atley Calvert,PIT,P,0 0 0 0 0 0 3 0 1 0 1 0 0
 Atley Calvert,PIT,SOG,1 2 0 0 1 1 3 0 1 1 0 0 0
-Auston Matthews,TOR,A,0 0 0 3 1 2 1 0 0 2 1 0 0 1 2 0 2 1 0 1 0 0 1 1 0 1 0 0 2 0 0 0 0 0 0 0 0 0 1 0 0
-Auston Matthews,TOR,G,0 0 1 1 0 2 1 1 0 1 1 0 1 0 1 1 0 0 0 0 1 0 0 1 1 0 0 0 0 1 0 0 0 1 0 0 0 0 1 1 0
-Auston Matthews,TOR,P,0 0 1 4 1 4 2 1 0 3 2 0 1 1 3 1 2 1 0 1 1 0 1 2 1 1 0 0 2 1 0 0 0 1 0 0 0 0 2 1 0
-Auston Matthews,TOR,SOG,3 1 6 4 2 5 4 1 1 3 3 4 2 1 4 2 5 3 4 4 2 2 6 5 4 1 0 4 3 2 3 2 7 5 2 1 4 3 5 4 2
+Auston Matthews,TOR,A,0 0 0 3 1 2 1 0 0 2 1 0 0 1 2 0 2 1 0 1 0 0 1 1 0 1 0 0 2 0 0 0 0 0 0 0 0 0 1 0 0 1
+Auston Matthews,TOR,G,0 0 1 1 0 2 1 1 0 1 1 0 1 0 1 1 0 0 0 0 1 0 0 1 1 0 0 0 0 1 0 0 0 1 0 0 0 0 1 1 0 0
+Auston Matthews,TOR,P,0 0 1 4 1 4 2 1 0 3 2 0 1 1 3 1 2 1 0 1 1 0 1 2 1 1 0 0 2 1 0 0 0 1 0 0 0 0 2 1 0 1
+Auston Matthews,TOR,SOG,3 1 6 4 2 5 4 1 1 3 3 4 2 1 4 2 5 3 4 4 2 2 6 5 4 1 0 4 3 2 3 2 7 5 2 1 4 3 5 4 2 1
 Avery Hayes,PIT,SOG,5 1 2 0 1 3 2
 Axel Sandin-Pellikka,DET,SOG,2 3 1 0 0 0 0
 Aydar Suniev,CGY,A,0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 1 0 0 0 1 0 1 0 0
@@ -258,10 +258,10 @@ Barrett Hayton,UTA,A,0 0 0 1 1 2 1 0 0 1 0 1 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0
 Barrett Hayton,UTA,G,0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0
 Barrett Hayton,UTA,P,0 0 0 1 1 2 1 1 0 1 0 1 0 1 0 0 0 1 0 0 1 1 1 0 0 0 0 1 0 0 0 0 0 2 0 1 0 0 0 0 0
 Barrett Hayton,UTA,SOG,4 0 1 2 3 1 2 1 1 2 3 3 3 3 1 1 1 3 1 1 2 3 2 2 4 1 4 4 1 2 1 1 2 3 0 0 5 1 1 0 1
-Beck Malenstyn,BUF,A,0 0 0 0 0 0 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0
-Beck Malenstyn,BUF,G,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0
-Beck Malenstyn,BUF,P,0 0 0 0 0 0 2 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0
-Beck Malenstyn,BUF,SOG,1 0 0 0 0 0 0 0 1 1 0 4 0 0 0 0 1 1 0 1 0 1 0 1 1 2 2 2 0 1 0 2 0 1 0 0 0 1 1
+Beck Malenstyn,BUF,A,0 0 0 0 0 0 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1
+Beck Malenstyn,BUF,G,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0
+Beck Malenstyn,BUF,P,0 0 0 0 0 0 2 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 1
+Beck Malenstyn,BUF,SOG,1 0 0 0 0 0 0 0 1 1 0 4 0 0 0 0 1 1 0 1 0 1 0 1 1 2 2 2 0 1 0 2 0 1 0 0 0 1 1 1
 Beckett Sennecke,ANA,A,0 1 0 2 0 0 0 0 0 0 0 0 1 0 4 1 2 1 1 0 1 0 0 1 2 0 1 0 1 0 0 1 1 1 0 0 1
 Beckett Sennecke,ANA,G,1 0 2 0 0 1 1 0 0 0 1 1 1 0 0 2 0 0 0 0 2 0 1 1 0 1 0 0 2 0 0 1 0 0 0 0 0
 Beckett Sennecke,ANA,P,1 1 2 2 0 1 1 0 0 0 1 1 2 0 4 3 2 1 1 0 3 0 1 2 2 1 1 0 3 0 0 2 1 1 0 0 1
@@ -271,10 +271,10 @@ Ben Chiarot,DET,G,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 
 Ben Chiarot,DET,P,0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 1 0 0 0 1 0 0 0 0 0 1 1
 Ben Chiarot,DET,SOG,1 1 1 0 2 1 0 1 0 1 0 1 0 2 1 1 2 1 2 2 0 1 2 0 1 2 2 2 0 3 1 0 2 1 0 1 3
 Ben Danford,TOR,SOG,1 0 0 0 2 1
-Ben Hutton,NYI,A,0 0 0 0 0 0 1 1 0 0 1 0 0 0 0 0 1 0 0 0 0 1 0 0
-Ben Hutton,NYI,G,0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-Ben Hutton,NYI,P,0 1 0 1 0 0 1 1 0 0 1 0 0 0 0 0 1 0 0 0 0 1 0 0
-Ben Hutton,NYI,SOG,0 4 0 3 2 2 2 1 1 2 1 1 1 2 1 2 1 1 1 2 0 1 0 0
+Ben Hutton,NYI,A,0 0 0 0 0 0 1 1 0 0 1 0 0 0 0 0 1 0 0 0 0 1 0 0 0
+Ben Hutton,NYI,G,0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Ben Hutton,NYI,P,0 1 0 1 0 0 1 1 0 0 1 0 0 0 0 0 1 0 0 0 0 1 0 0 0
+Ben Hutton,NYI,SOG,0 4 0 3 2 2 2 1 1 2 1 1 1 2 1 2 1 1 1 2 0 1 0 0 0
 Ben Kindel,PIT,A,0 1 1 0 0 0 0 0 0 1 0 0 0 1 0 0 1 0 1 0 1 1 1 0 1 1 1 0 0 0 1 0 2 0 0 0
 Ben Kindel,PIT,G,1 1 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 1 0 0 0 0 0 1 0 0 0 0 0
 Ben Kindel,PIT,P,1 2 1 0 0 0 0 0 0 2 0 0 0 1 0 1 1 0 1 0 1 2 1 0 2 1 1 0 0 0 2 0 2 0 0 0
@@ -304,10 +304,10 @@ Bobby Brink,MIN,A,1 1 0 1 0 1 0 0 0 1 0 0 0 0 0 2 1 0 0 0 0 1 0 0 0 0 0 0 0 1 0 
 Bobby Brink,MIN,G,0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 1 0 1 1 1 0 0 0 1 0 0 0
 Bobby Brink,MIN,P,1 1 0 1 0 1 0 0 0 1 0 0 1 0 0 2 1 0 0 1 0 1 0 0 0 0 1 0 0 2 0 1 1 2 1 1 0 1 0 0 0
 Bobby Brink,MIN,SOG,2 1 2 1 3 0 2 2 0 1 2 0 2 1 1 4 2 1 1 5 1 0 3 1 0 1 1 1 4 2 1 3 2 2 1 2 0 5 1 1 1
-Bobby McMann,SEA,A,0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 1 0 0 1 0 0 0 2 0 0 1 0 0 0 0 0
-Bobby McMann,SEA,G,0 1 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0
-Bobby McMann,SEA,P,0 1 1 0 0 1 1 0 0 0 1 0 0 0 0 0 0 1 0 0 1 0 0 0 2 0 1 2 0 0 0 0 0
-Bobby McMann,SEA,SOG,3 3 6 3 3 4 2 1 0 2 1 2 4 3 5 2 1 1 3 1 1 3 1 1 4 1 5 1 3 5 4 1 6
+Bobby McMann,SEA,A,0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 1 0 0 1 0 0 0 2 0 0 1 0 0 0 0 0 0
+Bobby McMann,SEA,G,0 1 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0
+Bobby McMann,SEA,P,0 1 1 0 0 1 1 0 0 0 1 0 0 0 0 0 0 1 0 0 1 0 0 0 2 0 1 2 0 0 0 0 0 0
+Bobby McMann,SEA,SOG,3 3 6 3 3 4 2 1 0 2 1 2 4 3 5 2 1 1 3 1 1 3 1 1 4 1 5 1 3 5 4 1 6 2
 Bokondji Imama,FLA,SOG,0 0 0 1 3 0 1 0 1 0 1 1 0 0 0 1 1 1 0 0 1 1 2 0 0 0 0 0 1 0 0 0 1 0
 Boone Jenner,WSH,A,0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 1 0 0 0 0 0 0 1 0 0
 Boone Jenner,WSH,G,0 0 0 1 1 1 0 1 0 0 0 1 0 1 0 0 0 0 0 1 0 1 0 1 1 0 2 1 2 0 0
@@ -315,20 +315,20 @@ Boone Jenner,WSH,P,0 1 0 1 1 1 0 1 0 0 0 1 0 1 0 0 0 1 0 1 1 2 0 1 1 0 2 1 3 0 0
 Boone Jenner,WSH,SOG,3 3 2 3 5 2 0 4 2 1 0 1 0 4 4 1 2 3 0 3 2 4 2 3 2 3 3 2 4 2 1
 Bowen Byram,CHI,SOG,0 0 2 2 1 0
 Brad Lambert,WPG,SOG,0 2 1 0 0 0 0 0 1 0 0
-Brad Marchand,FLA,A,0 0 3 1 0 0 0 0 1 0 2 0 0 0 1 0 1
-Brad Marchand,FLA,G,1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 0
-Brad Marchand,FLA,P,1 0 3 1 0 0 1 0 1 0 2 0 0 0 1 1 1
-Brad Marchand,FLA,SOG,3 2 6 2 2 1 3 3 3 0 0 3 2 0 1 3 3
-Braden Schneider,BUF,A,0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 2 0 0 0
-Braden Schneider,BUF,P,0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 2 0 0 0
-Braden Schneider,BUF,SOG,2 3 1 0 2 0 0 1 2 4 2 2 1 0 2 2 2 2 2 0 1 2 0 1 1 3 1 2 1 1 0 0 0 1 0 1 1 3 1
+Brad Marchand,FLA,A,0 0 3 1 0 0 0 0 1 0 2 0 0 0 1 0 1 0
+Brad Marchand,FLA,G,1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 0 0
+Brad Marchand,FLA,P,1 0 3 1 0 0 1 0 1 0 2 0 0 0 1 1 1 0
+Brad Marchand,FLA,SOG,3 2 6 2 2 1 3 3 3 0 0 3 2 0 1 3 3 3
+Braden Schneider,BUF,A,0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 2 0 0 0 0
+Braden Schneider,BUF,P,0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 2 0 0 0 0
+Braden Schneider,BUF,SOG,2 3 1 0 2 0 0 1 2 4 2 2 1 0 2 2 2 2 2 0 1 2 0 1 1 3 1 2 1 1 0 0 0 1 0 1 1 3 1 1
 Brady Skjei,NSH,A,0 0 1 1 0 0 0 0 0 0 1 0 0 1 1 0 0 1 0 0 0 0 2 1 0 0 0 2 0 0 1 0 0 0 1 0 0 1 1 1
 Brady Skjei,NSH,P,0 0 1 1 0 0 0 0 0 0 1 0 0 1 1 0 0 1 0 0 0 0 2 1 0 0 1 2 0 0 1 0 0 0 1 0 0 1 1 1
 Brady Skjei,NSH,SOG,0 2 0 0 1 3 1 1 2 1 2 1 0 0 0 1 2 1 0 2 2 2 0 1 2 1 1 3 0 0 2 0 3 2 2 4 2 4 0 1
-Brady Tkachuk,FLA,A,0 0 0 0 0 1 1 0 2 0 0 1 2 0 1 1 0 1 0 1 1 0 1 0 0 2 0 0 0 0 0 0 0 1 1 1 1 0 0
-Brady Tkachuk,FLA,G,0 0 0 0 0 0 3 3 0 1 0 0 1 0 0 0 2 0 0 0 1 0 0 0 0 0 0 2 0 0 3 0 0 0 1 0 0 1 0
-Brady Tkachuk,FLA,P,0 0 0 0 0 1 4 3 2 1 0 1 3 0 1 1 2 1 0 1 2 0 1 0 0 2 0 2 0 0 3 0 0 1 2 1 1 1 0
-Brady Tkachuk,FLA,SOG,1 4 4 2 1 3 4 6 7 3 3 1 1 6 2 3 7 8 2 4 3 4 3 1 0 2 5 4 3 2 4 1 4 3 3 3 2 7 6
+Brady Tkachuk,FLA,A,0 0 0 0 0 1 1 0 2 0 0 1 2 0 1 1 0 1 0 1 1 0 1 0 0 2 0 0 0 0 0 0 0 1 1 1 1 0 0 1
+Brady Tkachuk,FLA,G,0 0 0 0 0 0 3 3 0 1 0 0 1 0 0 0 2 0 0 0 1 0 0 0 0 0 0 2 0 0 3 0 0 0 1 0 0 1 0 0
+Brady Tkachuk,FLA,P,0 0 0 0 0 1 4 3 2 1 0 1 3 0 1 1 2 1 0 1 2 0 1 0 0 2 0 2 0 0 3 0 0 1 2 1 1 1 0 1
+Brady Tkachuk,FLA,SOG,1 4 4 2 1 3 4 6 7 3 3 1 1 6 2 3 7 8 2 4 3 4 3 1 0 2 5 4 3 2 4 1 4 3 3 3 2 7 6 1
 Braeden Bowman,VGK,A,0 0 1 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 2 0 0 0 1 0 1
 Braeden Bowman,VGK,G,0 1 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 0
 Braeden Bowman,VGK,P,0 1 1 0 0 0 0 0 1 0 1 0 1 1 0 0 0 1 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 2 0 1 0 1 1 1
@@ -337,22 +337,22 @@ Brandon Carlo,STL,A,0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 1 
 Brandon Carlo,STL,G,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0
 Brandon Carlo,STL,P,0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 2 0 0 0 0 2 0 1 0 0 0 0 0 0 0 0
 Brandon Carlo,STL,SOG,0 2 1 1 0 0 0 0 2 0 1 1 2 1 1 0 0 0 3 2 0 3 3 0 0 0 1 0 0 1 1 1 0 0 0 0 4 0
-Brandon Duhaime,TOR,A,0 0 0 0 0 0 0 0 0 0 0 2 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-Brandon Duhaime,TOR,G,0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 1
-Brandon Duhaime,TOR,P,0 0 0 0 0 0 0 0 0 0 0 3 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 1 1
-Brandon Duhaime,TOR,SOG,0 2 0 1 0 1 1 0 1 0 0 2 3 2 0 0 0 2 1 0 1 0 0 3 0 3 0 0 0 3 2 0 0 2 1 1 2 3 0 1 2
+Brandon Duhaime,TOR,A,0 0 0 0 0 0 0 0 0 0 0 2 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Brandon Duhaime,TOR,G,0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 1 0
+Brandon Duhaime,TOR,P,0 0 0 0 0 0 0 0 0 0 0 3 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 1 1 0
+Brandon Duhaime,TOR,SOG,0 2 0 1 0 1 1 0 1 0 0 2 3 2 0 0 0 2 1 0 1 0 0 3 0 3 0 0 0 3 2 0 0 2 1 1 2 3 0 1 2 2
 Brandon Hagel,TB,A,0 2 0 1 1 0 0 1 0 1 0 2 0 0 1 0 0 1 1 0 0 1 0
 Brandon Hagel,TB,G,0 0 1 0 3 0 2 0 1 0 0 1 0 0 0 0 1 2 2 0 0 0 0
 Brandon Hagel,TB,P,0 2 1 1 4 0 2 1 1 1 0 3 0 0 1 0 1 3 3 0 0 1 0
 Brandon Hagel,TB,SOG,3 6 8 3 6 1 6 5 3 2 7 5 3 1 3 0 3 5 6 4 3 1 0
-Brandon Montour,SEA,A,0 0 2 0 2 1 0 0 0 1 1 0 0 1 1 0 0 2 1 1 0 0 0 1 0 1 1 1 0 0 1 1 0 0 0 1
-Brandon Montour,SEA,G,0 0 0 0 0 0 0 0 1 1 0 1 0 0 0 0 0 0 0 0 0 0 0 1 1 1 2 0 0 0 0 0 0 1 0 0
-Brandon Montour,SEA,P,0 0 2 0 2 1 0 0 1 2 1 1 0 1 1 0 0 2 1 1 0 0 0 2 1 2 3 1 0 0 1 1 0 1 0 1
-Brandon Montour,SEA,SOG,4 0 3 0 0 1 3 2 3 2 2 1 2 1 3 2 3 2 2 1 3 3 1 2 1 2 3 0 0 4 3 0 1 3 3 2
-Brandt Clarke,LA,A,0 2 0 1 0 1 0 1 0 0 0 1 1 1 0 0 1 1 1 0 0 0 0 0 1 1 1 0 0 0 0 1 1 0 1 0 0
-Brandt Clarke,LA,G,0 0 0 0 1 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-Brandt Clarke,LA,P,0 2 0 1 1 1 0 2 0 1 0 1 1 1 0 0 1 1 1 0 0 0 0 0 1 1 1 0 0 0 0 1 1 0 1 0 0
-Brandt Clarke,LA,SOG,1 5 0 3 6 0 1 2 1 1 1 0 1 0 1 3 2 1 0 2 1 2 0 3 3 5 2 1 1 3 2 5 1 3 3 1 2
+Brandon Montour,SEA,A,0 0 2 0 2 1 0 0 0 1 1 0 0 1 1 0 0 2 1 1 0 0 0 1 0 1 1 1 0 0 1 1 0 0 0 1 0
+Brandon Montour,SEA,G,0 0 0 0 0 0 0 0 1 1 0 1 0 0 0 0 0 0 0 0 0 0 0 1 1 1 2 0 0 0 0 0 0 1 0 0 0
+Brandon Montour,SEA,P,0 0 2 0 2 1 0 0 1 2 1 1 0 1 1 0 0 2 1 1 0 0 0 2 1 2 3 1 0 0 1 1 0 1 0 1 0
+Brandon Montour,SEA,SOG,4 0 3 0 0 1 3 2 3 2 2 1 2 1 3 2 3 2 2 1 3 3 1 2 1 2 3 0 0 4 3 0 1 3 3 2 1
+Brandt Clarke,LA,A,0 2 0 1 0 1 0 1 0 0 0 1 1 1 0 0 1 1 1 0 0 0 0 0 1 1 1 0 0 0 0 1 1 0 1 0 0 1
+Brandt Clarke,LA,G,0 0 0 0 1 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Brandt Clarke,LA,P,0 2 0 1 1 1 0 2 0 1 0 1 1 1 0 0 1 1 1 0 0 0 0 0 1 1 1 0 0 0 0 1 1 0 1 0 0 1
+Brandt Clarke,LA,SOG,1 5 0 3 6 0 1 2 1 1 1 0 1 0 1 3 2 1 0 2 1 2 0 3 3 5 2 1 1 3 2 5 1 3 3 1 2 1
 Brayden McNabb,VGK,A,2 1 1 0 0 0 0 1 0 1 0 1 0 0 1 0 0 0 0 0 0 0 1 0 0 0 0 1 0 1 0 1 0 0 0 0 0 0 0 0 0
 Brayden McNabb,VGK,G,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1
 Brayden McNabb,VGK,P,2 1 1 0 0 0 0 1 0 1 0 1 0 0 1 0 0 0 0 0 0 0 1 0 0 0 0 1 0 2 0 1 0 0 0 0 0 0 0 0 1
@@ -361,17 +361,17 @@ Brayden Point,TB,A,1 0 0 1 0 0 1 2 0 2 0 0 1 0 1 2 0 1 1 0 0 0 1 1 0 0 0 0 2 0 1
 Brayden Point,TB,G,0 0 1 0 0 0 0 0 0 0 1 1 0 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0 0 0 1
 Brayden Point,TB,P,1 0 1 1 0 0 1 2 0 2 1 1 1 2 1 2 0 1 1 0 0 0 1 1 0 0 0 0 4 0 1 1 0 0 0 0 1
 Brayden Point,TB,SOG,1 3 3 2 1 5 1 0 1 3 2 3 3 4 0 2 2 3 3 2 2 2 0 1 2 3 5 4 2 2 3 2 2 4 0 0 3
-Brayden Schenn,NYI,A,0 1 2 0 0 0 0 0 1 1 0 0 0 0 1 1 1 2 0 0 0 0 1 1 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0
-Brayden Schenn,NYI,G,0 1 0 0 1 0 0 0 0 0 1 1 0 0 1 0 0 1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0
-Brayden Schenn,NYI,P,0 2 2 0 1 0 0 0 1 1 1 1 0 0 2 1 1 3 0 0 0 0 1 1 1 1 0 0 0 0 0 0 1 0 0 0 1 0 0
-Brayden Schenn,NYI,SOG,1 4 2 1 2 3 1 2 2 3 2 1 1 0 1 3 1 2 0 1 0 0 2 1 0 3 0 1 3 3 2 0 2 3 3 3 1 2 0
+Brayden Schenn,NYI,A,0 1 2 0 0 0 0 0 1 1 0 0 0 0 1 1 1 2 0 0 0 0 1 1 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1
+Brayden Schenn,NYI,G,0 1 0 0 1 0 0 0 0 0 1 1 0 0 1 0 0 1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0
+Brayden Schenn,NYI,P,0 2 2 0 1 0 0 0 1 1 1 1 0 0 2 1 1 3 0 0 0 0 1 1 1 1 0 0 0 0 0 0 1 0 0 0 1 0 0 1
+Brayden Schenn,NYI,SOG,1 4 2 1 2 3 1 2 2 3 2 1 1 0 1 3 1 2 0 1 0 0 2 1 0 3 0 1 3 3 2 0 2 3 3 3 1 2 0 2
 Brayden Yager,WPG,A,0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0
 Brayden Yager,WPG,P,0 0 1 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0
 Brayden Yager,WPG,SOG,1 2 1 1 3 0 1 1 1 0 0 1 1 1 3 0 2 0 0
-Brendan Gallagher,VAN,A,0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0
-Brendan Gallagher,VAN,G,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0
-Brendan Gallagher,VAN,P,0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 1 1 0 0 0
-Brendan Gallagher,VAN,SOG,1 0 2 1 1 1 2 1 1 0 1 1 3 0 3 1 2 1 2 2 0 2 1 3 1 1 2
+Brendan Gallagher,VAN,A,0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0
+Brendan Gallagher,VAN,G,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 1
+Brendan Gallagher,VAN,P,0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 1 1 0 0 0 1
+Brendan Gallagher,VAN,SOG,1 0 2 1 1 1 2 1 1 0 1 1 3 0 3 1 2 1 2 2 0 2 1 3 1 1 2 3
 Brenden Dillon,NJ,A,0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0
 Brenden Dillon,NJ,P,0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0
 Brenden Dillon,NJ,SOG,0 0 0 1 0 0 0 0 0 0 2 0 0 1 1 0 0 0 0 2 0 1 0 1 0 2 1 0
@@ -389,14 +389,14 @@ Brett Kulak,COL,SOG,0 0 2 0 1 1 0 1 2 1 0 1 3 3 0 0 0 2 1 2 0 3 3 1 0 0 1 1 2 3 
 Brett Pesce,NJ,A,0 0 0 0 0 0 2 0 0 1 0 1 0 0 0 2 1 0 0 0 2 0 1 0 0 0 0 0
 Brett Pesce,NJ,P,0 0 0 0 0 0 2 0 0 1 1 1 0 0 0 2 1 0 0 0 2 0 1 0 0 0 0 0
 Brett Pesce,NJ,SOG,0 2 1 2 0 0 2 0 2 2 1 0 0 1 2 1 3 0 0 1 0 1 1 1 0 0 0 1
-Brian Dumoulin,LA,A,0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 1 0 0 2 0 0 0 2 0 0 0 0 1 0 0 0 1 0
-Brian Dumoulin,LA,G,1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0
-Brian Dumoulin,LA,P,1 0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 1 0 0 2 0 0 0 2 1 0 0 0 1 0 0 0 1 0
-Brian Dumoulin,LA,SOG,2 0 1 1 0 3 0 0 0 1 1 0 0 0 2 0 2 0 0 0 0 0 1 0 1 3 1 1 3 1 3 0 0 0 2 1 0
-Brock Boeser,VAN,A,1 1 0 0 0 1 0 0 1 1 1 0 0 2 0 0 1 0 0 1 1 2 2 1 3 1 0 0 1 0 1 0 1 0 0 0 0 0 0 0 1
-Brock Boeser,VAN,G,0 1 0 0 0 0 0 1 0 0 0 0 1 1 0 1 0 1 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0
-Brock Boeser,VAN,P,1 2 0 0 0 1 0 1 1 1 1 0 1 3 0 1 1 1 1 1 1 2 3 1 3 1 0 0 1 0 1 0 1 0 0 0 0 0 1 1 1
-Brock Boeser,VAN,SOG,1 2 3 0 1 1 1 3 1 1 0 1 1 6 1 1 3 3 2 1 1 1 2 3 2 3 0 3 1 3 3 2 2 1 1 4 0 2 1 3 2
+Brian Dumoulin,LA,A,0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 1 0 0 2 0 0 0 2 0 0 0 0 1 0 0 0 1 0 1
+Brian Dumoulin,LA,G,1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0
+Brian Dumoulin,LA,P,1 0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 1 0 0 2 0 0 0 2 1 0 0 0 1 0 0 0 1 0 1
+Brian Dumoulin,LA,SOG,2 0 1 1 0 3 0 0 0 1 1 0 0 0 2 0 2 0 0 0 0 0 1 0 1 3 1 1 3 1 3 0 0 0 2 1 0 1
+Brock Boeser,VAN,A,1 1 0 0 0 1 0 0 1 1 1 0 0 2 0 0 1 0 0 1 1 2 2 1 3 1 0 0 1 0 1 0 1 0 0 0 0 0 0 0 1 0
+Brock Boeser,VAN,G,0 1 0 0 0 0 0 1 0 0 0 0 1 1 0 1 0 1 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0
+Brock Boeser,VAN,P,1 2 0 0 0 1 0 1 1 1 1 0 1 3 0 1 1 1 1 1 1 2 3 1 3 1 0 0 1 0 1 0 1 0 0 0 0 0 1 1 1 0
+Brock Boeser,VAN,SOG,1 2 3 0 1 1 1 3 1 1 0 1 1 6 1 1 3 3 2 1 1 1 2 3 2 3 0 3 1 3 3 2 2 1 1 4 0 2 1 3 2 0
 Brock Faber,MIN,A,1 0 0 0 0 0 1 0 1 2 0 0 0 0 1 0 0 0 1 0
 Brock Faber,MIN,G,0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 Brock Faber,MIN,P,1 1 0 0 1 0 1 0 1 2 0 0 0 0 1 0 0 0 1 0
@@ -409,7 +409,7 @@ Bryan Rust,PIT,A,0 0 0 0 0 0 2 0 0 0 1 0 0 1 0 1 0 0 0 0
 Bryan Rust,PIT,G,1 1 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0
 Bryan Rust,PIT,P,1 1 0 0 1 0 2 0 0 0 1 0 0 1 1 1 0 0 0 0
 Bryan Rust,PIT,SOG,3 2 0 1 2 1 0 2 6 1 2 0 1 1 3 2 7 3 2 1
-Cale Fleury,SEA,SOG,2 1 1 0 0 2 0 1 2
+Cale Fleury,SEA,SOG,2 1 1 0 0 2 0 1 2 1
 Cale Makar,COL,A,2 0 0 1 1 0 2 0 2 0 0 0 4 1 1 0 2 2 0 3 1 0 0 0 0 1 1 0 1 3 0 3 1 0
 Cale Makar,COL,G,0 1 0 2 0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 2 0 0 0 0 0 0 0 1 0 0 1
 Cale Makar,COL,P,2 1 0 3 1 0 2 0 2 0 0 0 4 1 2 0 3 2 0 3 1 0 2 0 0 1 1 0 1 3 1 3 1 1
@@ -434,25 +434,25 @@ Carter Mazur,DET,A,1 0 0 0 0 0 0 1 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0
 Carter Mazur,DET,G,0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0
 Carter Mazur,DET,P,1 0 0 0 0 0 0 1 1 0 1 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0
 Carter Mazur,DET,SOG,1 2 0 0 3 2 0 1 1 0 1 1 0 1 0 0 0 0 1 3 2 1 2 0 1 0 0 0
-Carter Verhaeghe,FLA,A,1 0 0 0 0 0 0 1 0 0 0 1 0 1 1 1 0 0 1 3 0 0 1 0 1 0 0 0 0 0 1 1 0 1 0 0 0 1 1
-Carter Verhaeghe,FLA,G,0 0 1 0 0 0 2 0 3 0 0 0 2 0 0 1 0 1 0 0 0 0 0 0 0 0 1 1 0 0 0 1 0 0 0 1 1 1 0
-Carter Verhaeghe,FLA,P,1 0 1 0 0 0 2 1 3 0 0 1 2 1 1 2 0 1 1 3 0 0 1 0 1 0 1 1 0 0 1 2 0 1 0 1 1 2 1
-Carter Verhaeghe,FLA,SOG,1 0 3 3 0 0 3 1 5 1 1 4 3 3 2 4 2 2 4 3 2 1 2 3 1 5 1 5 0 3 4 1 0 2 3 3 4 6 1
+Carter Verhaeghe,FLA,A,1 0 0 0 0 0 0 1 0 0 0 1 0 1 1 1 0 0 1 3 0 0 1 0 1 0 0 0 0 0 1 1 0 1 0 0 0 1 1 0
+Carter Verhaeghe,FLA,G,0 0 1 0 0 0 2 0 3 0 0 0 2 0 0 1 0 1 0 0 0 0 0 0 0 0 1 1 0 0 0 1 0 0 0 1 1 1 0 0
+Carter Verhaeghe,FLA,P,1 0 1 0 0 0 2 1 3 0 0 1 2 1 1 2 0 1 1 3 0 0 1 0 1 0 1 1 0 0 1 2 0 1 0 1 1 2 1 0
+Carter Verhaeghe,FLA,SOG,1 0 3 3 0 0 3 1 5 1 1 4 3 3 2 4 2 2 4 3 2 1 2 3 1 5 1 5 0 3 4 1 0 2 3 3 4 6 1 4
 Carter Yakemchuk,OTT,A,0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0
 Carter Yakemchuk,OTT,P,0 0 1 1 0 0 0 0 0 0 0 1 0 0 0 0
 Carter Yakemchuk,OTT,SOG,1 1 2 2 1 1 2 1 2 0 2 3 2 2 1 0
-Casey Cizikas,NYI,A,0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1
-Casey Cizikas,NYI,G,0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0
-Casey Cizikas,NYI,P,0 2 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 1 0 0 0 0 0 1 0 0 0 0 0 0 0 1 0 0 1
-Casey Cizikas,NYI,SOG,0 4 0 2 0 0 1 0 0 1 0 0 2 0 1 0 0 0 1 1 1 0 1 0 0 2 0 3 0 0 0 0 0 2 0 1 0 1 0
-Casey Mittelstadt,BOS,A,0 0 0 0 0 0 1 0 0 1 0 1 0 1 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 1 1 0 1 1 0 1 0
-Casey Mittelstadt,BOS,G,0 0 0 0 1 1 0 0 0 0 1 1 0 0 1 0 0 0 2 0 0 1 0 0 1 0 0 1 1 0 1 0 0 0 0 0 0 0 0
-Casey Mittelstadt,BOS,P,0 0 0 0 1 1 1 0 0 1 1 2 0 1 1 0 0 1 2 0 0 2 0 0 1 0 0 1 1 0 1 1 1 0 1 1 0 1 0
-Casey Mittelstadt,BOS,SOG,3 2 1 0 1 2 2 1 1 0 2 3 1 0 3 2 0 1 3 1 0 1 0 2 1 3 0 1 1 2 1 1 2 0 2 1 1 1 0
-Chandler Stephenson,SEA,A,0 1 2 0 1 1 1 1 0 1 0 0 1 1 0 1 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 1 0 1 1 1
-Chandler Stephenson,SEA,G,1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 0
-Chandler Stephenson,SEA,P,1 1 2 0 1 1 1 1 0 1 0 0 2 1 0 1 0 0 0 0 0 0 1 0 0 0 2 0 0 0 0 0 1 0 1 2 1
-Chandler Stephenson,SEA,SOG,2 1 1 0 0 0 1 0 1 1 0 1 1 0 2 2 1 0 2 0 1 1 1 2 0 0 2 0 0 0 0 1 0 1 0 2 1
+Casey Cizikas,NYI,A,0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 0
+Casey Cizikas,NYI,G,0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0
+Casey Cizikas,NYI,P,0 2 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 1 0 0 0 0 0 1 0 0 0 0 0 0 0 1 0 0 1 0
+Casey Cizikas,NYI,SOG,0 4 0 2 0 0 1 0 0 1 0 0 2 0 1 0 0 0 1 1 1 0 1 0 0 2 0 3 0 0 0 0 0 2 0 1 0 1 0 0
+Casey Mittelstadt,BOS,A,0 0 0 0 0 0 1 0 0 1 0 1 0 1 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 1 1 0 1 1 0 1 0 0
+Casey Mittelstadt,BOS,G,0 0 0 0 1 1 0 0 0 0 1 1 0 0 1 0 0 0 2 0 0 1 0 0 1 0 0 1 1 0 1 0 0 0 0 0 0 0 0 0
+Casey Mittelstadt,BOS,P,0 0 0 0 1 1 1 0 0 1 1 2 0 1 1 0 0 1 2 0 0 2 0 0 1 0 0 1 1 0 1 1 1 0 1 1 0 1 0 0
+Casey Mittelstadt,BOS,SOG,3 2 1 0 1 2 2 1 1 0 2 3 1 0 3 2 0 1 3 1 0 1 0 2 1 3 0 1 1 2 1 1 2 0 2 1 1 1 0 1
+Chandler Stephenson,SEA,A,0 1 2 0 1 1 1 1 0 1 0 0 1 1 0 1 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 1 0 1 1 1 0
+Chandler Stephenson,SEA,G,1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 0 0
+Chandler Stephenson,SEA,P,1 1 2 0 1 1 1 1 0 1 0 0 2 1 0 1 0 0 0 0 0 0 1 0 0 0 2 0 0 0 0 0 1 0 1 2 1 0
+Chandler Stephenson,SEA,SOG,2 1 1 0 0 0 1 0 1 1 0 1 1 0 2 2 1 0 2 0 1 1 1 2 0 0 2 0 0 0 0 1 0 1 0 2 1 0
 Charle-Edouard D'Astous,TB,A,0 0 0 0 0 0 1 1 1 1 0 1 1 0 2 0 1 1 0 0 0 0 0 0 0 0 0 1 0 0 1 0 1 0 0 0 0 0
 Charle-Edouard D'Astous,TB,G,0 1 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0
 Charle-Edouard D'Astous,TB,P,0 1 0 0 0 0 1 1 2 1 0 1 1 0 3 0 1 1 0 1 0 0 0 0 0 0 0 1 0 0 1 1 1 0 0 0 0 0
@@ -461,18 +461,18 @@ Charlie Coyle,CBJ,A,3 0 0 1 1 1 0 0 1 0 1 0 2 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 0 
 Charlie Coyle,CBJ,G,0 0 0 0 0 0 0 1 0 0 0 0 2 0 0 0 0 0 0 0 0 1 0 0 1 1 0 1 2 0 0 0 0 1 0 1 0 0 1
 Charlie Coyle,CBJ,P,3 0 0 1 1 1 0 1 1 0 1 0 4 0 0 0 0 0 0 1 0 1 0 0 1 1 0 1 3 0 1 0 0 1 0 2 0 1 1
 Charlie Coyle,CBJ,SOG,0 1 7 1 1 1 2 2 2 0 3 2 3 1 2 2 3 5 2 6 1 2 2 1 2 4 2 3 2 0 2 1 2 3 1 4 0 0 3
-Charlie McAvoy,BOS,A,0 0 1 0 4 0 0 0 2 0 0 1 0 0 0 0 3 0 0 1 1 0 1 1 1 0 1 0 1 0 1 0 1
-Charlie McAvoy,BOS,G,1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 1 0 0 0
-Charlie McAvoy,BOS,P,1 0 1 0 4 0 0 0 2 0 0 1 0 0 0 0 3 0 0 1 1 0 1 1 2 0 2 0 1 1 1 0 1
-Charlie McAvoy,BOS,SOG,3 2 2 0 1 1 0 5 3 1 1 3 0 0 4 0 0 1 1 3 3 0 1 2 2 0 2 0 3 3 1 3 1
-Chase Wouters,VAN,SOG,0 0 0 0 0 2 2 0 0 2 2 1 1
+Charlie McAvoy,BOS,A,0 0 1 0 4 0 0 0 2 0 0 1 0 0 0 0 3 0 0 1 1 0 1 1 1 0 1 0 1 0 1 0 1 0
+Charlie McAvoy,BOS,G,1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 1 0 0 0 0
+Charlie McAvoy,BOS,P,1 0 1 0 4 0 0 0 2 0 0 1 0 0 0 0 3 0 0 1 1 0 1 1 2 0 2 0 1 1 1 0 1 0
+Charlie McAvoy,BOS,SOG,3 2 2 0 1 1 0 5 3 1 1 3 0 0 4 0 0 1 1 3 3 0 1 2 2 0 2 0 3 3 1 3 1 0
+Chase Wouters,VAN,SOG,0 0 0 0 0 2 2 0 0 2 2 1 1 0
 Chris Kreider,MTL,A,0 1 2 0 0 0 0 0 0 0 0 0 1 1 1 0 0 0 0 1 0 0 1
 Chris Kreider,MTL,G,0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0
 Chris Kreider,MTL,P,0 2 2 0 0 0 0 0 0 0 0 0 1 2 1 0 1 0 0 1 0 0 1
 Chris Kreider,MTL,SOG,1 1 1 0 2 0 0 2 1 1 0 1 1 5 0 1 3 1 1 2 2 1 1
-Chris Tanev,TOR,A,0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1
-Chris Tanev,TOR,P,0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 1
-Chris Tanev,TOR,SOG,1 0 0 0 0 0 1 1 0 1 0 0 0 1 1 0 1 2
+Chris Tanev,TOR,A,0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0
+Chris Tanev,TOR,P,0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 1 0
+Chris Tanev,TOR,SOG,1 0 0 0 0 0 1 1 0 1 0 0 0 1 1 0 1 2 0
 Christian Dvorak,PHI,A,0 0 1 0 0 0 0 0 0 1 0 0 0 1 0 1 0 0 1 2 1 0 0 1 1 0 1 1 0 0 1 0 0 0 0 0 1 0 1 0 0
 Christian Dvorak,PHI,G,0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 1 1 1 1 0 1
 Christian Dvorak,PHI,P,0 0 1 0 0 0 1 1 0 1 0 0 0 1 0 2 0 0 1 2 1 0 0 2 1 1 1 1 0 0 1 0 0 0 0 1 2 1 2 0 1
@@ -485,9 +485,9 @@ Clayton Keller,UTA,A,2 2 1 1 0 1 1 0 0 1 1 1 0 1 2 3 1 1 1 0 2 1 1 0 0 1 0 0 0 0
 Clayton Keller,UTA,G,0 0 0 1 0 0 0 2 0 1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 0 0 2 0 0 0 0 0 0 0 0 0 0 0
 Clayton Keller,UTA,P,2 2 1 2 0 1 1 2 0 2 1 1 0 1 2 3 1 2 1 0 2 1 1 0 0 2 0 0 2 0 0 1 2 1 1 1 0 0 0 1
 Clayton Keller,UTA,SOG,4 2 2 3 4 2 0 4 1 1 2 1 3 3 4 5 1 6 4 2 2 4 0 0 0 4 2 5 3 1 0 3 2 2 1 1 2 2 1 3
-Cody Ceci,LA,A,1 0 0 0 0 0 0 0 0 0 0 0 2 0 0 1 0 0 0
-Cody Ceci,LA,P,1 0 0 0 0 0 0 0 0 0 0 0 2 0 0 1 0 0 0
-Cody Ceci,LA,SOG,1 2 0 0 3 0 0 2 1 1 0 0 0 1 1 1 0 0 2
+Cody Ceci,LA,A,1 0 0 0 0 0 0 0 0 0 0 0 2 0 0 1 0 0 0 0
+Cody Ceci,LA,P,1 0 0 0 0 0 0 0 0 0 0 0 2 0 0 1 0 0 0 0
+Cody Ceci,LA,SOG,1 2 0 0 3 0 0 2 1 1 0 0 0 1 1 1 0 0 2 0
 Cody Glass,NJ,A,0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 1 1 0 1 0 0 0 0 0 0 1 0 0 0 0
 Cody Glass,NJ,G,0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0
 Cody Glass,NJ,P,0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 1 1 1 1 0 1 0 0 0 0 1 0 1 0 0 0 0
@@ -496,10 +496,10 @@ Cole Caufield,MTL,A,0 0 0 0 0 1 0 0 1 0 2 0 0 0 0 0 1 1 0 1 0 0 1 0 0 0 1 0 0 0 
 Cole Caufield,MTL,G,0 2 0 0 0 1 0 2 1 0 0 0 2 0 2 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 1 0 0 0 1
 Cole Caufield,MTL,P,0 2 0 0 0 2 0 2 2 0 2 0 2 0 2 1 1 1 1 1 0 0 1 0 0 0 1 0 0 0 0 1 0 1 1 1 2 0 1 1 2
 Cole Caufield,MTL,SOG,3 3 1 6 6 5 0 5 3 4 0 3 3 2 4 6 3 2 4 4 2 1 6 3 1 2 1 1 2 0 3 3 1 1 2 3 1 1 1 3 7
-Cole Hutson,WSH,A,0 0 1 0 1 0 1 0 0 0 0 0 1 1 0 1 1 3 0 0 0 0 0 1 0 1 4 1 0 1 0 0 1 0 1 0
-Cole Hutson,WSH,G,1 0 0 0 0 0 0 0 1 0 0 2 0 0 0 1 0 0 0 0 0 1 2 0 1 1 0 1 2 0 1 0 0 0 0 0
-Cole Hutson,WSH,P,1 0 1 0 1 0 1 0 1 0 0 2 1 1 0 2 1 3 0 0 0 1 2 1 1 2 4 2 2 1 1 0 1 0 1 0
-Cole Hutson,WSH,SOG,3 1 3 2 5 0 3 2 3 0 1 2 1 1 2 3 3 3 3 3 3 4 4 2 2 3 1 4 3 2 4 1 3 5 0 2
+Cole Hutson,WSH,A,0 0 1 0 1 0 1 0 0 0 0 0 1 1 0 1 1 3 0 0 0 0 0 1 0 1 4 1 0 1 0 0 1 0 1 0 1
+Cole Hutson,WSH,G,1 0 0 0 0 0 0 0 1 0 0 2 0 0 0 1 0 0 0 0 0 1 2 0 1 1 0 1 2 0 1 0 0 0 0 0 0
+Cole Hutson,WSH,P,1 0 1 0 1 0 1 0 1 0 0 2 1 1 0 2 1 3 0 0 0 1 2 1 1 2 4 2 2 1 1 0 1 0 1 0 1
+Cole Hutson,WSH,SOG,3 1 3 2 5 0 3 2 3 0 1 2 1 1 2 3 3 3 3 3 3 4 4 2 2 3 1 4 3 2 4 1 3 5 0 2 3
 Cole Knuble,PHI,A,0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 2 0 0 3 0 0 0 0
 Cole Knuble,PHI,G,0 2 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0 0 0 1 0 0
 Cole Knuble,PHI,P,0 2 0 0 0 1 0 0 0 1 1 0 0 1 0 0 0 1 2 0 0 3 0 1 0 0
@@ -529,18 +529,18 @@ Collin Graf,SJ,A,0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 1 0 1 0 0 2
 Collin Graf,SJ,G,0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 Collin Graf,SJ,P,0 0 0 1 0 0 0 0 0 0 2 0 0 0 0 0 0 0 0 0 0 1 1 0 0 1 1 0 1 0 0 2 0 0 0 0 0 0 0 0 0
 Collin Graf,SJ,SOG,0 1 0 3 1 2 0 1 2 3 3 1 1 1 0 0 3 0 0 0 1 0 1 0 2 0 3 1 2 1 3 2 0 1 1 2 0 0 0 1 2
-Colton Dach,EDM,A,0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0
-Colton Dach,EDM,G,0 0 0 0 0 0 0 1 0 0 2 0 0 0 0 0 0 1 0 1 1 0 0 0 0 1 0 0 0 0 0 0 0 0
-Colton Dach,EDM,P,0 0 0 0 0 0 0 2 0 0 2 0 0 1 0 0 0 1 0 1 1 0 0 0 0 2 0 0 0 1 0 0 0 0
-Colton Dach,EDM,SOG,2 2 1 3 4 0 0 2 2 2 4 3 3 1 0 1 0 3 0 1 6 1 1 1 0 5 2 0 0 0 2 1 0 2
+Colton Dach,EDM,A,0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0
+Colton Dach,EDM,G,0 0 0 0 0 0 0 1 0 0 2 0 0 0 0 0 0 1 0 1 1 0 0 0 0 1 0 0 0 0 0 0 0 0 1
+Colton Dach,EDM,P,0 0 0 0 0 0 0 2 0 0 2 0 0 1 0 0 0 1 0 1 1 0 0 0 0 2 0 0 0 1 0 0 0 0 1
+Colton Dach,EDM,SOG,2 2 1 3 4 0 0 2 2 2 4 3 3 1 0 1 0 3 0 1 6 1 1 1 0 5 2 0 0 0 2 1 0 2 1
 Colton Parayko,STL,A,1 0 0 0 1 1 1 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 1 0 1 0 0 0
 Colton Parayko,STL,G,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 2 1 0 0 0 0 0 0 1 0 0 0
 Colton Parayko,STL,P,1 0 0 0 1 1 1 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 1 0 3 1 0 0 0 0 1 0 2 0 0 0
 Colton Parayko,STL,SOG,2 2 2 0 1 1 3 1 1 2 1 2 1 3 1 0 0 0 1 0 1 0 0 2 5 3 2 2 4 1 2 1 3 1 0 2 0 2 2
-Colton Sissons,TOR,A,0 0 0 0 0 0 0 1 0 1 1 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1
-Colton Sissons,TOR,G,0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 1 0 0 0 0 0 0 0 0
-Colton Sissons,TOR,P,0 1 0 0 0 0 0 1 1 1 1 0 0 0 0 0 0 1 0 2 0 0 0 1 0 1 0 0 0 0 0 0 0 1
-Colton Sissons,TOR,SOG,0 2 4 2 0 0 1 0 1 2 1 0 2 1 0 0 1 2 0 1 0 1 1 2 0 1 1 1 0 0 1 0 2 1
+Colton Sissons,TOR,A,0 0 0 0 0 0 0 1 0 1 1 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0
+Colton Sissons,TOR,G,0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0
+Colton Sissons,TOR,P,0 1 0 0 0 0 0 1 1 1 1 0 0 0 0 0 0 1 0 2 0 0 0 1 0 1 0 0 0 0 0 0 0 1 0
+Colton Sissons,TOR,SOG,0 2 4 2 0 0 1 0 1 2 1 0 2 1 0 0 1 2 0 1 0 1 1 2 0 1 1 1 0 0 1 0 2 1 3
 Connor Bedard,CHI,A,1 1 0 0 1 1 0 1 1 2 0 1 1 1 0
 Connor Bedard,CHI,G,0 1 0 1 0 0 1 1 0 0 0 1 0 1 1
 Connor Bedard,CHI,P,1 2 0 1 1 1 1 2 1 2 0 2 1 2 1
@@ -549,45 +549,45 @@ Connor Brown,NJ,A,1 0 0 0 0 0 1 0 0 0 0 1 2 0 0 1 0 0 1 1 0 0 0 2 0 0 0 1 0 0 0 
 Connor Brown,NJ,G,0 0 0 0 2 0 1 0 0 1 0 0 1 0 1 1 0 1 0 1 1 2 1 0 0 0 1 0 0 0 0 0 0
 Connor Brown,NJ,P,1 0 0 0 2 0 2 0 0 1 0 1 3 0 1 2 0 1 1 2 1 2 1 2 0 0 1 1 0 0 0 0 0
 Connor Brown,NJ,SOG,0 1 2 1 2 0 3 1 1 2 0 2 2 2 2 4 1 4 0 5 3 4 3 2 1 0 3 3 2 2 1 1 2
-Connor Clifton,BOS,A,0 0 1 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 1 0 0 0 0 0 0
-Connor Clifton,BOS,P,0 0 1 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 1 0 0 0 0 0 0
-Connor Clifton,BOS,SOG,2 2 0 1 0 1 2 2 4 1 1 0 0 0 1 0 1 0 1 3 0 2 1 1 0
+Connor Clifton,BOS,A,0 0 1 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 1 0 0 0 0 0 0 1
+Connor Clifton,BOS,P,0 0 1 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 1 0 0 0 0 0 0 1
+Connor Clifton,BOS,SOG,2 2 0 1 0 1 2 2 4 1 1 0 0 0 1 0 1 0 1 3 0 2 1 1 0 0
 Connor Dewar,PIT,A,0 0 0 0 0 0 1 0 0 0 2 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 2 0 0 2 0 0 0 0 1
 Connor Dewar,PIT,G,0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0
 Connor Dewar,PIT,P,0 0 0 0 0 1 1 0 0 0 2 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 1 0 2 0 0 2 0 0 0 0 1
 Connor Dewar,PIT,SOG,0 1 4 0 0 3 2 0 3 1 3 4 1 0 0 1 0 0 0 0 2 0 0 1 2 1 2 1 2 1 0 0 0 0 0 0 1 1 1
-Connor McDavid,EDM,A,2 4 1 2 1 3 1 3 3 3 2 1 2 1 1 1 3 3 0 1 1 2 1 0 2 1 0 0 1 1 2 2 0 1 1 0 1 1 1 2 1
-Connor McDavid,EDM,G,0 1 1 1 0 1 0 2 0 2 0 0 0 0 1 0 1 0 1 0 0 1 1 0 0 0 1 1 1 1 1 0 1 2 0 1 2 1 1 1 1
-Connor McDavid,EDM,P,2 5 2 3 1 4 1 5 3 5 2 1 2 1 2 1 4 3 1 1 1 3 2 0 2 1 1 1 2 2 3 2 1 3 1 1 3 2 2 3 2
-Connor McDavid,EDM,SOG,0 3 4 1 4 2 2 2 4 3 3 2 3 3 6 1 3 3 4 2 3 4 2 2 0 2 4 2 2 2 5 4 2 5 2 3 4 1 4 4 3
+Connor McDavid,EDM,A,2 4 1 2 1 3 1 3 3 3 2 1 2 1 1 1 3 3 0 1 1 2 1 0 2 1 0 0 1 1 2 2 0 1 1 0 1 1 1 2 1 2
+Connor McDavid,EDM,G,0 1 1 1 0 1 0 2 0 2 0 0 0 0 1 0 1 0 1 0 0 1 1 0 0 0 1 1 1 1 1 0 1 2 0 1 2 1 1 1 1 0
+Connor McDavid,EDM,P,2 5 2 3 1 4 1 5 3 5 2 1 2 1 2 1 4 3 1 1 1 3 2 0 2 1 1 1 2 2 3 2 1 3 1 1 3 2 2 3 2 2
+Connor McDavid,EDM,SOG,0 3 4 1 4 2 2 2 4 3 3 2 3 3 6 1 3 3 4 2 3 4 2 2 0 2 4 2 2 2 5 4 2 5 2 3 4 1 4 4 3 4
 Connor McMichael,STL,A,1 0 1 0 0 2 0 0 0 1 0 0 1 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 1 1 0 0 1 0 0 1
 Connor McMichael,STL,G,0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0
 Connor McMichael,STL,P,1 0 2 1 0 2 0 0 0 1 0 0 1 0 0 1 0 0 0 0 1 1 0 0 0 0 0 0 1 1 0 1 2 0 0 1
 Connor McMichael,STL,SOG,1 2 5 2 1 0 0 0 1 0 3 5 1 1 0 0 3 1 1 0 5 0 0 0 2 1 3 3 1 2 1 1 2 0 1 2
-Connor Murphy,EDM,A,0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0
-Connor Murphy,EDM,P,0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0
-Connor Murphy,EDM,SOG,2 1 0 0 0 0 1 2 0 0 3 2 3 2 0 0 1 3 1 1 1 0 0 0 0 2 1 2 3 2 1 1 3 1 1 1 1 0 0 0 0
+Connor Murphy,EDM,A,0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1
+Connor Murphy,EDM,P,0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1
+Connor Murphy,EDM,SOG,2 1 0 0 0 0 1 2 0 0 3 2 3 2 0 0 1 3 1 1 1 0 0 0 0 2 1 2 3 2 1 1 3 1 1 1 1 0 0 0 0 0
 Conor Garland,CBJ,A,0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 1 1 0 1 0
 Conor Garland,CBJ,P,0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 2 0 0 0 1 1 0 1 0
 Conor Garland,CBJ,SOG,0 0 0 1 2 2 1 1 2 2 0 2 1 1 3 1 1 2 0 0 2 4 3 0 2
 Conor Geekie,TB,G,0 1 0 0 0 0 0 0 0 0 1 1 1 0 0 0 0 0 0 0
 Conor Geekie,TB,P,0 1 0 0 0 0 0 0 0 0 1 1 1 0 0 0 0 1 0 0
 Conor Geekie,TB,SOG,0 2 2 3 1 0 0 1 1 1 3 2 1 1 1 3 0 2 1 2
-Conor Timmins,BUF,A,1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 1 0 0
-Conor Timmins,BUF,P,1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 1 0 0
-Conor Timmins,BUF,SOG,1 0 2 1 1 0 2 0 1 2 0 1 0 1 0 0 0 1 1 0 1 0 1 1
-Corey Perry,LA,G,0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1
-Corey Perry,LA,P,0 0 0 0 0 0 0 0 1 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1
-Corey Perry,LA,SOG,3 0 1 2 0 0 2 0 1 1 9 2 3 1 0 0 0 1 2 0 0 1 1 0 0 0 1
+Conor Timmins,BUF,A,1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0
+Conor Timmins,BUF,P,1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0
+Conor Timmins,BUF,SOG,1 0 2 1 1 0 2 0 1 2 0 1 0 1 0 0 0 1 1 0 1 0 1 1 1
+Corey Perry,LA,G,0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0
+Corey Perry,LA,P,0 0 0 0 0 0 0 0 1 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0
+Corey Perry,LA,SOG,3 0 1 2 0 0 2 0 1 1 9 2 3 1 0 0 0 1 2 0 0 1 1 0 0 0 1 2
 Cutter Gauthier,ANA,A,1 1 0 0 0 1 0 0 0 1 1 0 0 0 1 0 1 0 0 0 1 0 1 0 0 0 0 0 1 2 0 0 0 1 0 0 0 1 1 0
 Cutter Gauthier,ANA,G,0 2 0 0 0 0 0 0 0 0 0 2 3 3 1 1 3 1 1 1 3 0 0 1 1 0 1 0 1 0 0 1 1 1 1 0 0 2 1 0
 Cutter Gauthier,ANA,P,1 3 0 0 0 1 0 0 0 1 1 2 3 3 2 1 4 1 1 1 4 0 1 1 1 0 1 0 2 2 0 1 1 2 1 0 0 3 2 0
 Cutter Gauthier,ANA,SOG,5 4 7 1 0 4 5 2 2 4 4 10 5 6 3 4 6 7 3 5 8 3 1 4 2 5 4 3 7 2 2 3 3 3 8 2 6 4 4 6
 Daemon Hunt,NSH,SOG,0 1 0 0 1 0 0 2 0 0 2 2 2 1 1 0 2 2 0 0 1 1 1 0 1 0 1
-Dakota Joshua,TOR,A,0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0
-Dakota Joshua,TOR,G,0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0
-Dakota Joshua,TOR,P,0 0 1 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 1 0
-Dakota Joshua,TOR,SOG,5 0 0 1 0 1 0 1 1 0 2 1 0 0 1 0 0 0 0 0 0 1 2
+Dakota Joshua,TOR,A,0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0
+Dakota Joshua,TOR,G,0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0
+Dakota Joshua,TOR,P,0 0 1 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 1 0 0
+Dakota Joshua,TOR,SOG,5 0 0 1 0 1 0 1 1 0 2 1 0 0 1 0 0 0 0 0 0 1 2 1
 Dakota Mermis,TOR,A,0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0
 Dakota Mermis,TOR,P,0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0
 Dakota Mermis,TOR,SOG,0 1 0 2 3 0 0 1 0 1 1 1 0 0 0 2
@@ -614,17 +614,17 @@ Danton Heinen,CBJ,SOG,2 0 2 2 0 0 0 1 1 0
 Darnell Nurse,SJ,A,0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 1 1 1 1 0
 Darnell Nurse,SJ,P,0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 1 1 1 1 0
 Darnell Nurse,SJ,SOG,0 0 3 2 5 2 5 3 0 0 1 3 1 0 0 1 3 0 2 1 0 3 2 0 4 4 0 0 0 2 3 1 1 3 1 2 1 3 1 1 1 0
-Darren Raddysh,TOR,A,0 0 1 0 1 0 1 1 0 1 0 0 1 0 2 1 0 1 0 1 1 0 1 1 1 2 0 1 1 1 0 0 1 0 0 1 0 0 1 0 0
-Darren Raddysh,TOR,G,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0
-Darren Raddysh,TOR,P,0 0 1 0 1 0 1 1 0 1 0 0 1 0 2 1 0 1 0 2 1 0 1 1 1 2 0 2 1 1 0 0 1 0 0 1 1 0 1 0 0
-Darren Raddysh,TOR,SOG,3 4 2 2 1 0 3 3 3 5 1 2 0 3 1 2 6 1 2 2 2 1 3 5 5 7 2 2 2 4 2 3 1 2 2 2 6 2 3 3 2
+Darren Raddysh,TOR,A,0 0 1 0 1 0 1 1 0 1 0 0 1 0 2 1 0 1 0 1 1 0 1 1 1 2 0 1 1 1 0 0 1 0 0 1 0 0 1 0 0 0
+Darren Raddysh,TOR,G,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0
+Darren Raddysh,TOR,P,0 0 1 0 1 0 1 1 0 1 0 0 1 0 2 1 0 1 0 2 1 0 1 1 1 2 0 2 1 1 0 0 1 0 0 1 1 0 1 0 0 0
+Darren Raddysh,TOR,SOG,3 4 2 2 1 0 3 3 3 5 1 2 0 3 1 2 6 1 2 2 2 1 3 5 5 7 2 2 2 4 2 3 1 2 2 2 6 2 3 3 2 1
 David Jiricek,PHI,A,0 0 0 1 0 0 0 0 0 0 1 0 0
 David Jiricek,PHI,P,0 0 0 1 0 0 0 0 0 0 1 0 0
 David Jiricek,PHI,SOG,1 1 2 1 1 0 0 0 0 2 2 1 1
-David Pastrnak,BOS,A,0 2 0 0 2 1 1 1 1 0 2 0 1 0 0 1 2 2 0 1 0 1 2 1 0 1 0 1 1 0 1 2 0
-David Pastrnak,BOS,G,0 0 0 0 2 0 0 1 1 0 2 1 0 0 1 0 0 0 0 1 0 1 1 0 0 0 0 0 0 0 0 0 1
-David Pastrnak,BOS,P,0 2 0 0 4 1 1 2 2 0 4 1 1 0 1 1 2 2 0 2 0 2 3 1 0 1 0 1 1 0 1 2 1
-David Pastrnak,BOS,SOG,4 4 5 2 4 4 4 4 3 0 3 5 1 3 4 7 4 3 3 6 4 6 4 1 0 1 0 3 4 3 1 3 2
+David Pastrnak,BOS,A,0 2 0 0 2 1 1 1 1 0 2 0 1 0 0 1 2 2 0 1 0 1 2 1 0 1 0 1 1 0 1 2 0 0
+David Pastrnak,BOS,G,0 0 0 0 2 0 0 1 1 0 2 1 0 0 1 0 0 0 0 1 0 1 1 0 0 0 0 0 0 0 0 0 1 0
+David Pastrnak,BOS,P,0 2 0 0 4 1 1 2 2 0 4 1 1 0 1 1 2 2 0 2 0 2 3 1 0 1 0 1 1 0 1 2 1 0
+David Pastrnak,BOS,SOG,4 4 5 2 4 4 4 4 3 0 3 5 1 3 4 7 4 3 3 6 4 6 4 1 0 1 0 3 4 3 1 3 2 5
 David Perron,DAL,P,0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0
 David Perron,DAL,SOG,0 1 0 1 6 3 0 0 1 0 0 0 1 0 1 1 1 0 2 2 0 3
 David Reinbacher,MTL,A,0 0 0 0 1 0 0 0 1 1 1 0 0
@@ -666,9 +666,9 @@ Dmitri Simashev,UTA,SOG,2 0 0 0 2 2 1 0 2 1 1 3 1 0 1 1 1 0 1 1 0 3 1 0 1 2 1 1 
 Dmitri Voronkov,CBJ,A,1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 1 0 1 0 0 0
 Dmitri Voronkov,CBJ,P,1 0 0 0 0 1 0 0 0 0 1 0 1 0 0 0 0 1 0 1 0 0 0
 Dmitri Voronkov,CBJ,SOG,0 1 5 0 0 2 0 0 1 0 0 0 2 0 0 3 0 0 0 0 1 2 0
-Dmitry Kulikov,FLA,A,0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 1 1 0
-Dmitry Kulikov,FLA,P,0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 1 1 0
-Dmitry Kulikov,FLA,SOG,0 0 0 1 1 0 0 2 1 0 0 0 0 1 1 0 0 0 2 1 2 0 1 1 0 0 0 3 0 0 1 0 0 0 1 1 0 0
+Dmitry Kulikov,FLA,A,0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 1 1 0 0
+Dmitry Kulikov,FLA,P,0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 1 1 0 0
+Dmitry Kulikov,FLA,SOG,0 0 0 1 1 0 0 2 1 0 0 0 0 1 1 0 0 0 2 1 2 0 1 1 0 0 0 3 0 0 1 0 0 0 1 1 0 0 1
 Dmitry Orlov,SJ,A,0 0 0 0 0 2 0 0 0 0 1 0 0 1 0 0 2 1 0 1 0 3 0 0 3 0 0 1 0 0 0 0 1 0 1 0 1 0 0 2 0 1 0
 Dmitry Orlov,SJ,G,0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0
 Dmitry Orlov,SJ,P,0 0 0 0 0 2 0 1 0 0 1 1 0 1 0 0 2 1 0 1 0 4 0 0 3 0 0 1 0 0 0 0 1 0 1 0 1 0 0 2 0 2 0
@@ -684,17 +684,17 @@ Drake Batherson,OTT,A,0 0 1 0 0 0 1 0 0 1 1 1 1 2 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 
 Drake Batherson,OTT,G,0 1 1 0 1 0 0 0 1 0 0 3 0 1 1 0 0 0 0 1 0 1 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 2 0 0
 Drake Batherson,OTT,P,0 1 2 0 1 0 1 0 1 1 1 4 1 3 1 1 0 0 0 1 0 1 2 0 0 0 0 0 0 1 0 0 1 1 0 0 0 3 1 0
 Drake Batherson,OTT,SOG,2 2 2 3 3 2 1 2 4 1 3 3 1 3 4 1 2 1 1 6 1 2 1 1 2 1 2 2 2 3 2 2 1 2 0 3 2 4 4 1
-Drew Doughty,LA,A,1 0 0 0 0 0 0 0 0 2 3 0 1 0 0 0 0 0 0 1 0 2 1 0 0 0 0 0 0 0 0 0 0 1 0 0
-Drew Doughty,LA,G,0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
-Drew Doughty,LA,P,1 0 0 0 0 0 0 0 0 3 3 0 1 0 0 0 0 0 0 1 0 2 1 0 0 0 0 0 0 0 0 0 0 1 0 1
-Drew Doughty,LA,SOG,1 0 0 0 2 1 1 1 4 1 0 1 1 1 0 2 1 2 1 1 1 0 0 1 1 2 1 1 1 1 0 2 0 0 0 4
+Drew Doughty,LA,A,1 0 0 0 0 0 0 0 0 2 3 0 1 0 0 0 0 0 0 1 0 2 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0
+Drew Doughty,LA,G,0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0
+Drew Doughty,LA,P,1 0 0 0 0 0 0 0 0 3 3 0 1 0 0 0 0 0 0 1 0 2 1 0 0 0 0 0 0 0 0 0 0 1 0 1 0
+Drew Doughty,LA,SOG,1 0 0 0 2 1 1 1 4 1 0 1 1 1 0 2 1 2 1 1 1 0 0 1 1 2 1 1 1 1 0 2 0 0 0 4 0
 Drew Helleson,ANA,A,0 0 0 0 0 0 0 0 1 0 0 1 0 1 0 0 0 2 0 0 1 0 0 0 0 0 0 0 0 1 0 1 0
 Drew Helleson,ANA,P,0 0 0 0 0 0 0 0 1 0 0 1 0 1 0 0 0 2 0 0 1 1 0 0 0 0 0 0 0 1 0 1 0
 Drew Helleson,ANA,SOG,1 3 0 3 0 0 1 0 0 1 1 2 3 0 0 3 1 0 2 2 0 2 0 0 1 1 0 0 1 1 2 1 1
-Drew O'Connor,VAN,A,1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0
-Drew O'Connor,VAN,G,0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 1
-Drew O'Connor,VAN,P,1 0 1 0 0 0 1 0 0 0 0 0 0 0 1 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 0 0 0 1
-Drew O'Connor,VAN,SOG,3 0 2 3 0 0 0 2 0 0 2 1 0 1 4 0 2 1 5 1 1 3 0 1 1 0 1 1 2 2 1 3 2 2 6 3 3 2 1 3 1
+Drew O'Connor,VAN,A,1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0
+Drew O'Connor,VAN,G,0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 1 1
+Drew O'Connor,VAN,P,1 0 1 0 0 0 1 0 0 0 0 0 0 0 1 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 0 0 0 1 1
+Drew O'Connor,VAN,SOG,3 0 2 3 0 0 0 2 0 0 2 1 0 1 4 0 2 1 5 1 1 3 0 1 1 0 1 1 2 2 1 3 2 2 6 3 3 2 1 3 1 1
 Dylan Coghlan,VGK,A,0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 1 0 0 0 0 0
 Dylan Coghlan,VGK,P,0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 1 0 0 0 0 0
 Dylan Coghlan,VGK,SOG,0 3 3 0 2 1 2 2 2 2 0 2 1 4 1 2 1 1 4 0 1 2 2 1 1 1 1
@@ -721,22 +721,22 @@ Dylan Samberg,WPG,A,0 0 0 2 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 1 0 0 1 1 1 1 1 0 0 1 
 Dylan Samberg,WPG,G,0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0
 Dylan Samberg,WPG,P,0 0 0 2 0 0 0 0 0 1 0 0 2 0 0 1 0 0 0 2 0 0 1 1 1 1 1 0 0 2 0 0 1 0 0 0 2 0 0 1 0
 Dylan Samberg,WPG,SOG,1 0 1 2 4 0 0 0 3 1 0 1 3 0 1 1 1 0 1 2 3 0 1 2 2 0 0 2 1 1 0 1 1 2 1 5 1 1 2 2 1
-Dylan Strome,WSH,A,2 0 1 1 0 1 0 0 0 1 3 0 0 2 0 1 0 1 0 0 1 0 0 0 0 1 1 0 1 1 1 0 0 0 2 1
-Dylan Strome,WSH,G,0 0 0 0 0 0 0 1 0 2 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 2 0 0 0 0 0 1 0 0 0
-Dylan Strome,WSH,P,2 0 1 1 0 1 0 1 0 3 3 0 0 2 0 1 0 1 0 0 2 1 0 0 0 1 3 0 1 1 1 0 1 0 2 1
-Dylan Strome,WSH,SOG,2 1 1 4 2 1 1 3 4 5 2 0 0 3 3 0 2 6 1 1 4 1 1 1 0 2 3 2 1 2 1 0 2 3 4 1
-Easton Cowan,TOR,A,1 1 0 0 0 0 0 1 1 0 2 0 1 0 1 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 1 0 0 1 0 0 0 0 1 0 0
-Easton Cowan,TOR,G,0 1 0 0 1 1 0 0 0 0 1 1 0 1 0 0 0 0 0 1 0 0 1 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 2
-Easton Cowan,TOR,P,1 2 0 0 1 1 0 1 1 0 3 1 1 1 1 0 0 0 0 2 0 0 1 0 0 1 1 0 0 0 1 0 0 1 1 0 0 0 1 0 2
-Easton Cowan,TOR,SOG,1 3 0 3 4 2 2 2 2 2 2 4 1 1 3 1 2 1 1 4 1 1 3 1 2 1 2 2 1 3 0 3 1 0 1 1 2 1 0 3 3
+Dylan Strome,WSH,A,2 0 1 1 0 1 0 0 0 1 3 0 0 2 0 1 0 1 0 0 1 0 0 0 0 1 1 0 1 1 1 0 0 0 2 1 0
+Dylan Strome,WSH,G,0 0 0 0 0 0 0 1 0 2 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 2 0 0 0 0 0 1 0 0 0 0
+Dylan Strome,WSH,P,2 0 1 1 0 1 0 1 0 3 3 0 0 2 0 1 0 1 0 0 2 1 0 0 0 1 3 0 1 1 1 0 1 0 2 1 0
+Dylan Strome,WSH,SOG,2 1 1 4 2 1 1 3 4 5 2 0 0 3 3 0 2 6 1 1 4 1 1 1 0 2 3 2 1 2 1 0 2 3 4 1 1
+Easton Cowan,TOR,A,1 1 0 0 0 0 0 1 1 0 2 0 1 0 1 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 1 0 0 1 0 0 0 0 1 0 0 0
+Easton Cowan,TOR,G,0 1 0 0 1 1 0 0 0 0 1 1 0 1 0 0 0 0 0 1 0 0 1 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 2 0
+Easton Cowan,TOR,P,1 2 0 0 1 1 0 1 1 0 3 1 1 1 1 0 0 0 0 2 0 0 1 0 0 1 1 0 0 0 1 0 0 1 1 0 0 0 1 0 2 0
+Easton Cowan,TOR,SOG,1 3 0 3 4 2 2 2 2 2 2 4 1 1 3 1 2 1 1 4 1 1 3 1 2 1 2 2 1 3 0 3 1 0 1 1 2 1 0 3 3 2
 Eeli Tolvanen,NYR,A,0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0
 Eeli Tolvanen,NYR,G,0 1 1 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 Eeli Tolvanen,NYR,P,0 1 1 1 0 0 1 0 0 0 0 0 0 0 0 2 0 0 0 0 0 0 0 0 0 0 0 1 0 0
 Eeli Tolvanen,NYR,SOG,2 1 1 2 0 2 2 1 0 2 1 0 1 0 2 1 1 1 0 3 1 0 0 2 3 1 0 3 2 0
-Eetu Luostarinen,FLA,A,0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0
-Eetu Luostarinen,FLA,G,0 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 2 0 0 0 0 0 0 0 0
-Eetu Luostarinen,FLA,P,0 2 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 1 0 0 0 0 1 1 1 0 0 0 0 2 0 0 0 1 0 0 0 0
-Eetu Luostarinen,FLA,SOG,1 3 0 2 2 2 1 0 2 1 1 1 1 1 1 0 1 0 1 1 0 0 1 3 1 1 0 1 0 1 5 1 0 1 1 1 0 1 0
+Eetu Luostarinen,FLA,A,0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0
+Eetu Luostarinen,FLA,G,0 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 2 0 0 0 0 0 0 0 0 0
+Eetu Luostarinen,FLA,P,0 2 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 1 0 0 0 0 1 1 1 0 0 0 0 2 0 0 0 1 0 0 0 0 0
+Eetu Luostarinen,FLA,SOG,1 3 0 2 2 2 1 0 2 1 1 1 1 1 1 0 1 0 1 1 0 0 1 3 1 1 0 1 0 1 5 1 0 1 1 1 0 1 0 3
 Egor Chinakhov,PIT,A,0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 1 0
 Egor Chinakhov,PIT,G,1 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0
 Egor Chinakhov,PIT,P,1 1 0 0 0 0 0 1 1 0 0 0 1 0 0 1 0 1 0
@@ -745,10 +745,10 @@ Elias Lindholm,BOS,A,1 0 0 0 1 1 0 1 0 0 0 2 1 0 0 1 0 0 2 0 0 0 1 0 0 0
 Elias Lindholm,BOS,G,0 1 0 0 0 0 0 1 1 0 1 0 0 0 1 0 1 1 0 0 0 0 4 0 0 0
 Elias Lindholm,BOS,P,1 1 0 0 1 1 0 2 1 0 1 2 1 0 1 1 1 1 2 0 0 0 5 0 0 0
 Elias Lindholm,BOS,SOG,0 5 2 2 0 1 0 1 3 3 3 2 1 1 2 0 3 4 2 1 1 2 6 3 4 0
-Elias N. Pettersson,VAN,A,0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0
-Elias N. Pettersson,VAN,G,0 0 1 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0
-Elias N. Pettersson,VAN,P,0 0 1 0 0 0 1 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0
-Elias N. Pettersson,VAN,SOG,2 0 1 0 3 0 2 0 2 1 1 0 1 0 0 3 1 0 0 1 3 0 2 3 0 1 2 0 1 0 0 0 0 2 2 1 1 1 1 0
+Elias N. Pettersson,VAN,A,0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0
+Elias N. Pettersson,VAN,G,0 0 1 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0
+Elias N. Pettersson,VAN,P,0 0 1 0 0 0 1 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0
+Elias N. Pettersson,VAN,SOG,2 0 1 0 3 0 2 0 2 1 1 0 1 0 0 3 1 0 0 1 3 0 2 3 0 1 2 0 1 0 0 0 0 2 2 1 1 1 1 0 1
 Elias Pettersson,VAN,A,0 2 1 1 2 0 0 1 0 0 1 0 1 2 1 0 2 0 1 1 0 1 0 0 1 0 0
 Elias Pettersson,VAN,G,1 1 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 1 1 0 0 0 1 0
 Elias Pettersson,VAN,P,1 3 1 1 2 0 0 1 0 1 1 1 1 2 1 0 2 0 1 1 1 2 0 0 1 1 0
@@ -762,10 +762,10 @@ Elmer Soderblom,PIT,P,0 0 0 0 0 1 1 1 1 0
 Elmer Soderblom,PIT,SOG,0 0 0 1 1 3 0 5 1 1
 Emil Andrae,CBJ,A,1 0 0 0 1
 Emil Andrae,CBJ,P,1 0 0 0 1
-Emil Heineman,NYI,A,0 0 0 0 0 0 0 0 1 1 1 0 1 0 1 1 0 0 0 0 0 0 0 0 0 1 0 1 0 0 1 0 1 0 0 0 0 0 0
-Emil Heineman,NYI,G,1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0
-Emil Heineman,NYI,P,1 0 0 1 0 0 0 0 1 1 1 0 1 0 1 1 0 0 0 0 1 0 0 0 0 1 0 1 1 0 1 0 1 0 1 0 0 0 0
-Emil Heineman,NYI,SOG,1 1 0 1 2 3 1 0 0 6 0 4 2 0 1 2 2 1 1 1 1 0 0 0 2 0 1 2 1 3 1 4 5 2 4 2 0 1 3
+Emil Heineman,NYI,A,0 0 0 0 0 0 0 0 1 1 1 0 1 0 1 1 0 0 0 0 0 0 0 0 0 1 0 1 0 0 1 0 1 0 0 0 0 0 0 0
+Emil Heineman,NYI,G,1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 1
+Emil Heineman,NYI,P,1 0 0 1 0 0 0 0 1 1 1 0 1 0 1 1 0 0 0 0 1 0 0 0 0 1 0 1 1 0 1 0 1 0 1 0 0 0 0 1
+Emil Heineman,NYI,SOG,1 1 0 1 2 3 1 0 0 6 0 4 2 0 1 2 2 1 1 1 1 0 0 0 2 0 1 2 1 3 1 4 5 2 4 2 0 1 3 1
 Emil Lilleberg,TB,SOG,1 0 1 0 0 0 0 0 0 1 0 1 0
 Emmitt Finnie,DET,A,0 0 0 0 0 1 0 1 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 1 0 0 0 1 0 0 0 1
 Emmitt Finnie,DET,G,0 1 0 0 0 1 0 1 0 1 0 1 0 1 1 0 0 0 0 0 0 0 1 2 0 0 1 0 0 0 0 0 1 0 0 0 0 0 1 0
@@ -782,14 +782,14 @@ Erik Cernak,TB,A,0 0 0 1 0 0 0 0 0 0 1 0 1 2 0 2 0 0 1 1 0 0 2 0 0 1 0 0 0 0 0
 Erik Cernak,TB,P,0 0 0 1 0 0 0 0 0 0 1 0 1 2 0 2 0 0 1 1 0 0 2 0 0 1 0 0 0 0 0
 Erik Cernak,TB,SOG,1 4 1 1 1 1 3 1 0 1 1 0 0 3 0 2 0 0 2 1 0 2 3 1 3 1 0 0 1 1 2
 Erik Gudbranson,CBJ,SOG,0 0 0 0 1 4 0 1 0 0 2 0 0 2 0 0 0 1 0 1 0 1 0 1 0 0 1
-Erik Gustafsson,LA,A,1 0 0 0 0 0 0 1 0 0 0 2 1 1 1 0 0 0 1 1 1 1 1 1
-Erik Gustafsson,LA,G,0 0 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0
-Erik Gustafsson,LA,P,1 0 0 0 1 0 0 1 0 0 0 2 1 2 1 0 0 0 1 1 1 1 1 1
-Erik Gustafsson,LA,SOG,2 0 2 0 2 0 0 1 0 0 1 0 3 2 0 3 0 1 4 5 0 0 0 1
-Erik Haula,LA,A,1 0 1 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 1 0 0 1 0 0 0 0 0 0 0 1 2 0 1
-Erik Haula,LA,G,0 1 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 1 0 0 0 0 0
-Erik Haula,LA,P,1 1 1 0 0 0 1 0 0 0 0 1 0 2 0 0 0 0 0 1 0 1 1 1 0 1 0 0 0 0 0 1 0 1 2 0 1
-Erik Haula,LA,SOG,3 2 3 2 4 1 1 1 1 0 0 4 2 2 0 1 0 1 0 2 0 0 2 2 1 1 4 4 2 0 1 5 1 4 1 3 0
+Erik Gustafsson,LA,A,1 0 0 0 0 0 0 1 0 0 0 2 1 1 1 0 0 0 1 1 1 1 1 1 0
+Erik Gustafsson,LA,G,0 0 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0
+Erik Gustafsson,LA,P,1 0 0 0 1 0 0 1 0 0 0 2 1 2 1 0 0 0 1 1 1 1 1 1 0
+Erik Gustafsson,LA,SOG,2 0 2 0 2 0 0 1 0 0 1 0 3 2 0 3 0 1 4 5 0 0 0 1 0
+Erik Haula,LA,A,1 0 1 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 1 0 0 1 0 0 0 0 0 0 0 1 2 0 1 0
+Erik Haula,LA,G,0 1 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 1 0 0 0 0 0 0
+Erik Haula,LA,P,1 1 1 0 0 0 1 0 0 0 0 1 0 2 0 0 0 0 0 1 0 1 1 1 0 1 0 0 0 0 0 1 0 1 2 0 1 0
+Erik Haula,LA,SOG,3 2 3 2 4 1 1 1 1 0 0 4 2 2 0 1 0 1 0 2 0 0 2 2 1 1 4 4 2 0 1 5 1 4 1 3 0 1
 Erik Karlsson,PIT,A,1 2 1 0 1 0 2 1 1 1 0 1 0 2 0 0 1 1 1 0 0 0 0 1 1 1 0 1 1 2 0 0 1 1 0 1 1 0 0
 Erik Karlsson,PIT,G,0 0 0 0 0 0 0 0 0 1 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 2 0 0 0
 Erik Karlsson,PIT,P,1 2 1 0 1 0 2 1 1 2 0 1 1 3 0 0 1 1 1 0 0 0 0 1 1 1 0 1 1 2 0 0 1 2 0 3 1 0 0
@@ -803,10 +803,10 @@ Ethan Del Mastro,CHI,SOG,0 1 2 1 2 1 0 1 0 1 2 0 0 0 0 0 0 0 1 1 0 0 0 0 0 1 1
 Ethen Frank,WSH,G,0 0 1 0 1 0 0 0 0 0
 Ethen Frank,WSH,P,0 0 1 0 2 0 0 0 0 0
 Ethen Frank,WSH,SOG,1 1 3 1 5 1 2 1 0 2
-Evan Bouchard,EDM,A,2 2 0 1 1 2 1 1 1 1 2 0 1 1 2 1 1 1 0 1 0 2 1 0 1 1 2 1 2 1 2 1 0 1 1 1 2 0 1 1 1
-Evan Bouchard,EDM,G,3 1 0 2 0 0 0 0 1 0 0 0 0 0 1 1 1 0 0 1 1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 0 0 1
-Evan Bouchard,EDM,P,5 3 0 3 1 2 1 1 2 1 2 0 1 1 3 2 2 1 0 2 1 2 1 0 1 1 2 1 3 1 2 1 0 1 1 1 2 1 1 1 2
-Evan Bouchard,EDM,SOG,6 4 2 4 1 1 6 3 3 0 3 2 4 3 2 1 3 1 1 2 2 1 4 4 1 1 3 2 4 1 0 2 3 4 4 5 1 4 3 5 5
+Evan Bouchard,EDM,A,2 2 0 1 1 2 1 1 1 1 2 0 1 1 2 1 1 1 0 1 0 2 1 0 1 1 2 1 2 1 2 1 0 1 1 1 2 0 1 1 1 1
+Evan Bouchard,EDM,G,3 1 0 2 0 0 0 0 1 0 0 0 0 0 1 1 1 0 0 1 1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 0 0 1 1
+Evan Bouchard,EDM,P,5 3 0 3 1 2 1 1 2 1 2 0 1 1 3 2 2 1 0 2 1 2 1 0 1 1 2 1 3 1 2 1 0 1 1 1 2 1 1 1 2 2
+Evan Bouchard,EDM,SOG,6 4 2 4 1 1 6 3 3 0 3 2 4 3 2 1 3 1 1 2 2 1 4 4 1 1 3 2 4 1 0 2 3 4 4 5 1 4 3 5 5 5
 Evan Rodrigues,NJ,A,0 0 0 0 0 1 1 0 0 0 1 0 0 0 0 1 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0
 Evan Rodrigues,NJ,G,0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 1 0 0 1 2 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 Evan Rodrigues,NJ,P,0 0 0 0 0 2 2 0 0 0 1 0 0 0 0 1 1 0 0 2 2 0 2 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0
@@ -835,10 +835,10 @@ Filip Forsberg,NSH,SOG,2 1 2 3 1 7 6 2 0 1 3 4 3 2 0 3 3 3 2 1 7 3 3 3 3 2 1 2 5
 Filip Hallander,EDM,G,1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0
 Filip Hallander,EDM,P,3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0
 Filip Hallander,EDM,SOG,3 0 1 0 1 1 0 2 1 0 0 1 3 0 1 5 0
-Filip Hronek,VAN,A,2 2 0 1 0 0 0 1 0 0 0 1 1 1 1 1 0 0 1 0 0 1 0 1 1 1 0 0 1 0 1 2 0 1 0 0 0 0 0 0 0
-Filip Hronek,VAN,G,0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0
-Filip Hronek,VAN,P,2 2 0 1 0 0 0 1 0 0 0 1 1 2 1 1 0 0 1 0 0 1 0 1 1 1 0 1 1 0 1 2 1 1 0 0 0 0 0 0 0
-Filip Hronek,VAN,SOG,2 1 1 1 1 2 1 1 1 0 0 0 1 2 3 2 1 1 1 0 1 1 4 2 2 0 2 3 7 1 1 1 2 4 1 0 2 0 0 2 1
+Filip Hronek,VAN,A,2 2 0 1 0 0 0 1 0 0 0 1 1 1 1 1 0 0 1 0 0 1 0 1 1 1 0 0 1 0 1 2 0 1 0 0 0 0 0 0 0 0
+Filip Hronek,VAN,G,0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0
+Filip Hronek,VAN,P,2 2 0 1 0 0 0 1 0 0 0 1 1 2 1 1 0 0 1 0 0 1 0 1 1 1 0 1 1 0 1 2 1 1 0 0 0 0 0 0 0 0
+Filip Hronek,VAN,SOG,2 1 1 1 1 2 1 1 1 0 0 0 1 2 3 2 1 1 1 0 1 1 4 2 2 0 2 3 7 1 1 1 2 4 1 0 2 0 0 2 1 0
 Florian Xhekaj,MTL,A,0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0
 Florian Xhekaj,MTL,G,0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0
 Florian Xhekaj,MTL,P,0 0 0 1 0 1 1 0 0 0 0 0 0 0 0 0 1 0 0
@@ -851,17 +851,17 @@ Frank Vatrano,ANA,A,0 0 0 0 1 0 0 0 0 0 0 1 0 1 1 1 0 0
 Frank Vatrano,ANA,G,0 1 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0
 Frank Vatrano,ANA,P,0 1 0 0 1 1 0 0 0 0 0 1 1 1 1 1 0 0
 Frank Vatrano,ANA,SOG,0 1 1 1 2 1 1 2 0 1 0 0 5 0 0 3 0 0
-Fraser Minten,BOS,A,1 0 0 0 0 2 0 0 1 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 2 0 1 0 0 0 0 0 0 0 0 0
-Fraser Minten,BOS,G,1 0 0 0 0 1 2 0 0 0 0 1 0 0 0 0 1 0 0 1 0 0 1 1 0 0 0 1 0 1 0 0 0 0 0 0 0 1 1
-Fraser Minten,BOS,P,2 0 0 0 0 3 2 0 1 0 0 2 0 0 0 0 1 1 0 1 0 0 1 1 0 0 0 3 0 2 0 0 0 0 0 0 0 1 1
-Fraser Minten,BOS,SOG,3 1 3 1 4 3 4 2 2 3 1 4 1 0 0 1 1 1 1 3 4 1 1 2 3 1 2 3 1 1 1 0 1 1 1 0 2 1 1
-Frederic Brunet,BOS,A,0 1 0 0 0 0 1 1 0 0 1 0 0 0 2 1 0 0 0 0 0 1 1 0
-Frederic Brunet,BOS,P,0 1 0 0 1 0 1 1 0 0 1 0 0 0 2 1 0 0 0 0 0 1 1 0
-Frederic Brunet,BOS,SOG,1 2 2 0 2 0 1 0 0 0 0 1 2 0 1 2 0 2 2 1 3 1 0 0
-Frederick Gaudreau,SEA,A,0 0 0 0 0 1 0 1 0 0 0 0 1 0 0 0 0 0 1 0 0 0 1 1 0 0 1 0 0 0 0 2 0 0 1 0 0
-Frederick Gaudreau,SEA,G,1 0 0 0 2 1 0 0 1 0 1 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-Frederick Gaudreau,SEA,P,1 0 0 0 2 2 0 1 1 0 1 0 1 1 0 0 1 0 1 0 0 0 1 1 0 0 1 0 0 0 0 2 0 0 1 0 0
-Frederick Gaudreau,SEA,SOG,2 3 0 0 2 2 1 0 1 1 1 1 0 2 2 0 3 0 0 0 0 2 0 2 0 2 1 0 0 1 0 1 2 3 3 0 1
+Fraser Minten,BOS,A,1 0 0 0 0 2 0 0 1 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 2 0 1 0 0 0 0 0 0 0 0 0 0
+Fraser Minten,BOS,G,1 0 0 0 0 1 2 0 0 0 0 1 0 0 0 0 1 0 0 1 0 0 1 1 0 0 0 1 0 1 0 0 0 0 0 0 0 1 1 0
+Fraser Minten,BOS,P,2 0 0 0 0 3 2 0 1 0 0 2 0 0 0 0 1 1 0 1 0 0 1 1 0 0 0 3 0 2 0 0 0 0 0 0 0 1 1 0
+Fraser Minten,BOS,SOG,3 1 3 1 4 3 4 2 2 3 1 4 1 0 0 1 1 1 1 3 4 1 1 2 3 1 2 3 1 1 1 0 1 1 1 0 2 1 1 3
+Frederic Brunet,BOS,A,0 1 0 0 0 0 1 1 0 0 1 0 0 0 2 1 0 0 0 0 0 1 1 0 0
+Frederic Brunet,BOS,P,0 1 0 0 1 0 1 1 0 0 1 0 0 0 2 1 0 0 0 0 0 1 1 0 0
+Frederic Brunet,BOS,SOG,1 2 2 0 2 0 1 0 0 0 0 1 2 0 1 2 0 2 2 1 3 1 0 0 0
+Frederick Gaudreau,SEA,A,0 0 0 0 0 1 0 1 0 0 0 0 1 0 0 0 0 0 1 0 0 0 1 1 0 0 1 0 0 0 0 2 0 0 1 0 0 0
+Frederick Gaudreau,SEA,G,1 0 0 0 2 1 0 0 1 0 1 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Frederick Gaudreau,SEA,P,1 0 0 0 2 2 0 1 1 0 1 0 1 1 0 0 1 0 1 0 0 0 1 1 0 0 1 0 0 0 0 2 0 0 1 0 0 0
+Frederick Gaudreau,SEA,SOG,2 3 0 0 2 2 1 0 1 1 1 1 0 2 2 0 3 0 0 0 0 2 0 2 0 2 1 0 0 1 0 1 2 3 3 0 1 2
 Gabe Perreault,NYR,A,0 0 1 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 1 0 0
 Gabe Perreault,NYR,G,0 1 0 1 0 0 1 0 0 0 1 0 0 0 0 0 1 1 0 0 1 0 0 0 1 0 0 0
 Gabe Perreault,NYR,P,0 1 1 1 1 0 2 0 0 0 1 0 0 0 0 0 1 1 0 0 2 0 0 0 2 1 0 0
@@ -878,21 +878,21 @@ Gage Goncalves,TB,A,0 0 0 0 0 0 0 0 1 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 
 Gage Goncalves,TB,G,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 1 1 0 0 0 0 0 0 0
 Gage Goncalves,TB,P,0 0 0 0 0 0 0 0 1 0 1 0 1 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 3 1 0 0 0 0 0 0 0
 Gage Goncalves,TB,SOG,0 0 2 0 0 1 2 0 3 2 1 1 0 1 0 1 1 1 0 2 1 1 3 1 3 1 3 2 2 2 1 0 1 3 1 1 0
-Garnet Hathaway,FLA,A,0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0
-Garnet Hathaway,FLA,P,0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0
-Garnet Hathaway,FLA,SOG,0 0 1 0 0 1 1 0 0 1 0 0 0 0 0 0 0 2 0 0 0 0 0 0 0 1 0 0 1 1 1 1 1
+Garnet Hathaway,FLA,A,0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0
+Garnet Hathaway,FLA,P,0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0
+Garnet Hathaway,FLA,SOG,0 0 1 0 0 1 1 0 0 1 0 0 0 0 0 0 0 2 0 0 0 0 0 0 0 1 0 0 1 1 1 1 1 0
 Gavin Brindley,COL,SOG,1 2 0 0 1 0 1
-Gavin McKenna,TOR,A,0 0 0 1 1 1 0 0 0 0 0 1 1 0 1 0 0 0 0 1 0 0 1 0 0 0 1 1 0 1 1 0 0 0 0 0 0 0 1
-Gavin McKenna,TOR,G,0 0 0 1 0 0 1 0 0 1 0 0 0 0 2 0 0 1 0 0 0 0 0 0 0 1 0 0 1 0 0 1 0 0 0 0 0 0 1
-Gavin McKenna,TOR,P,0 0 0 2 1 1 1 0 0 1 0 1 1 0 3 0 0 1 0 1 0 0 1 0 0 1 1 1 1 1 1 1 0 0 0 0 0 0 2
-Gavin McKenna,TOR,SOG,1 1 1 4 1 2 2 1 4 1 2 1 1 1 3 3 2 4 0 1 0 0 2 2 1 3 0 0 1 3 1 1 0 1 1 0 1 1 1
+Gavin McKenna,TOR,A,0 0 0 1 1 1 0 0 0 0 0 1 1 0 1 0 0 0 0 1 0 0 1 0 0 0 1 1 0 1 1 0 0 0 0 0 0 0 1 1
+Gavin McKenna,TOR,G,0 0 0 1 0 0 1 0 0 1 0 0 0 0 2 0 0 1 0 0 0 0 0 0 0 1 0 0 1 0 0 1 0 0 0 0 0 0 1 0
+Gavin McKenna,TOR,P,0 0 0 2 1 1 1 0 0 1 0 1 1 0 3 0 0 1 0 1 0 0 1 0 0 1 1 1 1 1 1 1 0 0 0 0 0 0 2 1
+Gavin McKenna,TOR,SOG,1 1 1 4 1 2 2 1 4 1 2 1 1 1 3 3 2 4 0 1 0 0 2 2 1 3 0 0 1 3 1 1 0 1 1 0 1 1 1 0
 Glenn Gawdin,NYR,P,0 2 0 0 0 0 0 1 0 0
 Glenn Gawdin,NYR,SOG,0 2 1 1 3 3 0 1 0 5
 Guillaume Brisebois,VAN,SOG,2 1 2 1 1 0
-Gustav Forsling,FLA,A,0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 2 0 0 1 0 0 0
-Gustav Forsling,FLA,G,1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0
-Gustav Forsling,FLA,P,1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 3 0 0 1 1 0 0
-Gustav Forsling,FLA,SOG,2 0 2 1 2 0 2 1 1 2 2 1 2 1 1 1 1 2 2 3 0 1 4 0 2 2 1 4 1 2 2 2 2 0 0 3 3 4
+Gustav Forsling,FLA,A,0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 2 0 0 1 0 0 0 1
+Gustav Forsling,FLA,G,1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0
+Gustav Forsling,FLA,P,1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 3 0 0 1 1 0 0 1
+Gustav Forsling,FLA,SOG,2 0 2 1 2 0 2 1 1 2 2 1 2 1 1 1 1 2 2 3 0 1 4 0 2 2 1 4 1 2 2 2 2 0 0 3 3 4 3
 Hampus Lindholm,BOS,A,1 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0
 Hampus Lindholm,BOS,P,1 1 0 0 1 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0
 Hampus Lindholm,BOS,SOG,0 2 0 2 1 0 3 0 1 0 1 4 1 3 1 2 1 0 2 1 0 1 1 4 0 2 2 1 0 3 0
@@ -907,7 +907,7 @@ Hendrix Lapierre,PIT,A,1 1 0 0 0 0 1 1 0 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0
 Hendrix Lapierre,PIT,G,1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0 1 0 0
 Hendrix Lapierre,PIT,P,2 1 0 0 0 0 2 1 0 0 0 1 0 0 0 0 1 0 0 0 2 0 0 0 1 0 0 0 1 0 0
 Hendrix Lapierre,PIT,SOG,1 0 0 1 1 0 1 4 2 0 1 0 1 0 2 0 3 1 2 1 4 1 0 1 1 0 1 0 3 1 0
-Henri Jokiharju,BOS,SOG,0 0 1 1 0
+Henri Jokiharju,BOS,SOG,0 0 1 1 0 0
 Henry Thrun,WPG,SOG,0 0 0 0 0 1 2 0 0 1 1 0 0 0 1 0 0
 Hunter McDonald,PHI,SOG,0 0 1 1 1
 Ian Cole,CHI,A,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0
@@ -924,10 +924,10 @@ Ilya Mikheyev,TB,A,1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0
 Ilya Mikheyev,TB,G,0 0 1 0 0 0 1 0 0 0 0 0 0 0 2 0 0 0 0 0 0 1 0 0 0 0 0 0 2 0 0 0 0 0 0 0 0 0 0 0
 Ilya Mikheyev,TB,P,1 0 2 0 0 0 1 0 0 0 0 0 0 0 2 0 1 0 0 0 0 1 0 0 0 0 0 0 2 1 0 2 1 0 1 0 0 0 0 0
 Ilya Mikheyev,TB,SOG,0 2 1 2 0 0 3 2 2 1 2 0 1 3 3 1 0 0 3 1 1 3 1 3 0 0 3 2 3 0 2 3 1 1 4 1 2 0 0 1
-Ilya Protas,WSH,A,1 0 0 0 1 0 2 0 0 0 0 0 0 1 0 0 0 0 0 1 1 0 0 0 1 1 1 1 0 0 0 0 1 0 1 0
-Ilya Protas,WSH,G,0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 1 0 0 1 0 0 0 1 0 1
-Ilya Protas,WSH,P,1 0 0 0 1 0 2 1 0 0 0 0 0 1 0 0 0 1 0 1 1 0 0 1 1 1 2 1 0 1 0 0 1 1 1 1
-Ilya Protas,WSH,SOG,0 0 1 0 1 3 0 3 0 1 0 1 1 0 1 0 2 2 1 2 1 0 0 1 0 2 2 2 2 3 0 1 1 1 5 4
+Ilya Protas,WSH,A,1 0 0 0 1 0 2 0 0 0 0 0 0 1 0 0 0 0 0 1 1 0 0 0 1 1 1 1 0 0 0 0 1 0 1 0 2
+Ilya Protas,WSH,G,0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 1 0 0 1 0 0 0 1 0 1 0
+Ilya Protas,WSH,P,1 0 0 0 1 0 2 1 0 0 0 0 0 1 0 0 0 1 0 1 1 0 0 1 1 1 2 1 0 1 0 0 1 1 1 1 2
+Ilya Protas,WSH,SOG,0 0 1 0 1 3 0 3 0 1 0 1 1 0 1 0 2 2 1 2 1 0 0 1 0 2 2 2 2 3 0 1 1 1 5 4 2
 Isaac Howard,EDM,A,0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0
 Isaac Howard,EDM,P,0 1 0 0 1 0 0 0 0 0 1 0 0 0 0 0
 Isaac Howard,EDM,SOG,1 3 1 0 0 1 1 0 2 0 1 2 0 1 3 1
@@ -943,11 +943,13 @@ Ivan Barbashev,VGK,G,0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 2 0 0 0 0 1 0 0 0 0 0
 Ivan Barbashev,VGK,P,2 0 0 1 1 0 0 0 3 0 1 1 0 1 1 0 0 0 2 2 1 0 0 0 1 0 0 1 1 0 0 1 1 1 1 0 1 0 1 0 1
 Ivan Barbashev,VGK,SOG,1 1 0 2 4 0 1 1 4 0 2 0 0 1 3 1 1 2 0 2 2 0 0 3 1 1 2 0 0 1 3 4 1 1 0 3 2 1 3 0 0
 Ivan Demidov,MTL,SOG,1 3 4 4 0
-Ivan Ivan,BOS,SOG,1 0 1 2 0 0 1
-Ivan Miroshnichenko,WSH,A,0 0 0 0 1 1 0 0 0 0 1 0 0
-Ivan Miroshnichenko,WSH,G,1 0 0 0 1 0 0 0 0 0 0 0 0
-Ivan Miroshnichenko,WSH,P,1 0 0 0 2 1 0 0 0 0 1 0 0
-Ivan Miroshnichenko,WSH,SOG,1 0 0 2 1 3 2 4 1 0 1 2 0
+Ivan Ivan,BOS,A,0 0 0 0 1 0 0 1
+Ivan Ivan,BOS,P,0 0 0 0 1 0 0 1
+Ivan Ivan,BOS,SOG,1 0 1 2 0 0 1 1
+Ivan Miroshnichenko,WSH,A,0 0 0 0 1 1 0 0 0 0 1 0 0 0
+Ivan Miroshnichenko,WSH,G,1 0 0 0 1 0 0 0 0 0 0 0 0 0
+Ivan Miroshnichenko,WSH,P,1 0 0 0 2 1 0 0 0 0 1 0 0 0
+Ivan Miroshnichenko,WSH,SOG,1 0 0 2 1 3 2 4 1 0 1 2 0 0
 Ivan Provorov,CBJ,A,0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 1 0 0 0 0 0 1 0 0 0
 Ivan Provorov,CBJ,G,0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1
 Ivan Provorov,CBJ,P,0 1 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 1 1 0 0 0 0 0 2 0 0 1
@@ -967,10 +969,10 @@ J.T. Miller,NYR,SOG,2 1 2 1 3 0 1 1 0 1 2 1 1 6 2 4 3 2 3 2 2 2 2 4 1 5 1 2 3 1 
 JJ Moser,TB,A,0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 1
 JJ Moser,TB,P,0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 1
 JJ Moser,TB,SOG,0 0 3 0 1 1 2 0 1 2 2 1 2 0 2 0 1 0 1 0 3 1 1 2 1 0 1 1 1 1 0 0 2 0 0 1 1 1 0 4
-JJ Peterka,BOS,A,0 0 0 0 0 2 1 0 0 0 0 2 0 0 2 0 2 0 0 0 0 0 0 0 1 1 0 3 0 1 1 0 0 1 0 0 0 0 1
-JJ Peterka,BOS,G,1 1 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 1 0 0 0 1 0 0 0 1 1 0 0 1 0 0 1 0 1 0 1 0 0
-JJ Peterka,BOS,P,1 1 0 0 0 2 1 0 1 0 1 2 0 0 2 0 2 1 0 0 0 1 0 0 1 2 1 3 0 2 1 0 1 1 1 0 1 0 1
-JJ Peterka,BOS,SOG,1 5 2 0 0 2 1 2 2 1 3 2 2 3 4 0 1 7 2 5 0 2 0 0 5 5 2 1 3 2 2 2 4 2 3 3 2 4 2
+JJ Peterka,BOS,A,0 0 0 0 0 2 1 0 0 0 0 2 0 0 2 0 2 0 0 0 0 0 0 0 1 1 0 3 0 1 1 0 0 1 0 0 0 0 1 0
+JJ Peterka,BOS,G,1 1 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 1 0 0 0 1 0 0 0 1 1 0 0 1 0 0 1 0 1 0 1 0 0 0
+JJ Peterka,BOS,P,1 1 0 0 0 2 1 0 1 0 1 2 0 0 2 0 2 1 0 0 0 1 0 0 1 2 1 3 0 2 1 0 1 1 1 0 1 0 1 0
+JJ Peterka,BOS,SOG,1 5 2 0 0 2 1 2 2 1 3 2 2 3 4 0 1 7 2 5 0 2 0 0 5 5 2 1 3 2 2 2 4 2 3 3 2 4 2 3
 Jaccob Slavin,CAR,A,0 0 0 2 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 1 0 0
 Jaccob Slavin,CAR,G,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 1 0 0 0 0 0 0
 Jaccob Slavin,CAR,P,0 0 0 2 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 2 1 0 0 1 0 0 0 1 0 0 0 1 0 0
@@ -995,10 +997,10 @@ Jack Quinn,BUF,A,0 0 0 0 0 2 0 2 0 1 0 0 0 1 0 1 0 1 2 0 0 1 0 0 0 1 0 0 2 0 0 0
 Jack Quinn,BUF,G,1 1 0 0 0 0 0 2 1 0 1 0 1 1 0 1 0 0 0 0 0 2 1 1 1 0 0 0 0 2 0 0 1 0 1 0 0 0 0
 Jack Quinn,BUF,P,1 1 0 0 0 2 0 4 1 1 1 0 1 2 0 2 0 1 2 0 0 3 1 1 1 1 0 0 2 2 0 0 1 1 1 1 0 0 0
 Jack Quinn,BUF,SOG,4 5 2 1 2 1 3 4 2 4 3 3 4 2 1 3 2 6 0 4 5 3 2 3 4 4 5 2 0 5 7 3 1 2 4 3 0 1 0
-Jack Roslovic,TOR,A,0 1 0 1 0 0 0 1 0 0 2 1 1 1 1 1 0 0 1 0 0 1 1 1 0 0 0 0 0 0 0 1 0 0 0 0 0 0
-Jack Roslovic,TOR,G,0 0 0 1 1 0 1 0 0 0 1 0 1 0 1 0 2 0 1 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0
-Jack Roslovic,TOR,P,0 1 0 2 1 0 1 1 0 0 3 1 2 1 2 1 2 0 2 0 0 1 1 1 0 1 0 0 0 0 1 1 0 0 0 1 0 0
-Jack Roslovic,TOR,SOG,2 2 2 4 3 5 2 5 5 0 2 3 1 1 1 1 4 3 5 3 2 3 2 0 1 4 0 5 0 1 4 0 3 2 1 2 1 2
+Jack Roslovic,TOR,A,0 1 0 1 0 0 0 1 0 0 2 1 1 1 1 1 0 0 1 0 0 1 1 1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0
+Jack Roslovic,TOR,G,0 0 0 1 1 0 1 0 0 0 1 0 1 0 1 0 2 0 1 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 1
+Jack Roslovic,TOR,P,0 1 0 2 1 0 1 1 0 0 3 1 2 1 2 1 2 0 2 0 0 1 1 1 0 1 0 0 0 0 1 1 0 0 0 1 0 0 1
+Jack Roslovic,TOR,SOG,2 2 2 4 3 5 2 5 5 0 2 3 1 1 1 1 4 3 5 3 2 3 2 0 1 4 0 5 0 1 4 0 3 2 1 2 1 2 5
 Jack St. Ivany,WSH,A,0 0 0 0 2 2 0 0 0 0 1 0 0 0 1 0 0 0 0 1 0 0
 Jack St. Ivany,WSH,P,0 0 0 0 2 2 0 0 1 0 1 0 0 0 1 0 0 0 0 1 0 0
 Jack St. Ivany,WSH,SOG,0 0 1 0 1 0 3 0 2 2 0 1 1 0 1 0 1 0 1 0 1 0
@@ -1013,13 +1015,13 @@ Jackson LaCombe,ANA,A,1 1 1 1 0 0 1 0 1 1 1 3 2 1 2 1 1 3 0 0 0 3 0 0 1 1 1 0 1 
 Jackson LaCombe,ANA,G,0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1
 Jackson LaCombe,ANA,P,1 1 1 1 1 0 1 0 1 1 1 3 2 1 2 1 1 3 0 0 0 3 0 0 1 1 1 0 1 2 1 0 2 0 2 1 1 1 0 0 1
 Jackson LaCombe,ANA,SOG,2 0 0 1 1 0 1 1 0 0 0 1 1 2 0 0 2 1 2 0 0 2 3 1 1 1 2 0 1 0 1 0 2 0 1 0 0 0 0 0 3
-Jacob Melanson,SEA,A,0 0 1 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0
-Jacob Melanson,SEA,G,0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 1 0 0 0
-Jacob Melanson,SEA,P,0 0 1 0 0 0 0 0 0 0 1 1 2 0 0 0 1 0 0 0
-Jacob Melanson,SEA,SOG,1 1 0 0 0 3 2 0 0 0 1 3 1 3 5 2 4 2 0 3
-Jacob Quillan,VAN,A,0 0 1 0 1 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0
-Jacob Quillan,VAN,P,0 0 1 0 1 1 0 0 0 0 0 0 0 0 0 0 1 1 0 0
-Jacob Quillan,VAN,SOG,1 1 0 0 1 1 0 0 1 1 0 0 2 0 0 1 1 3 0 0
+Jacob Melanson,SEA,A,0 0 1 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0
+Jacob Melanson,SEA,G,0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 1 0 0 0 0
+Jacob Melanson,SEA,P,0 0 1 0 0 0 0 0 0 0 1 1 2 0 0 0 1 0 0 0 0
+Jacob Melanson,SEA,SOG,1 1 0 0 0 3 2 0 0 0 1 3 1 3 5 2 4 2 0 3 2
+Jacob Quillan,VAN,A,0 0 1 0 1 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0
+Jacob Quillan,VAN,P,0 0 1 0 1 1 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0
+Jacob Quillan,VAN,SOG,1 1 0 0 1 1 0 0 1 1 0 0 2 0 0 1 1 3 0 0 0
 Jacob Trouba,SJ,A,0 1 0 1 0 0 0 0 0 1 1 2 0 0 1 1 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 1 0 0 0 1 0 0 0
 Jacob Trouba,SJ,G,0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 1 0 0
 Jacob Trouba,SJ,P,0 1 0 1 0 1 0 0 0 1 2 2 0 0 1 1 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 2 0 0 0 2 1 0 0
@@ -1028,9 +1030,9 @@ Jaden Schwartz,COL,A,2 0 1 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0
 Jaden Schwartz,COL,G,0 0 1 2 0 0 0 0 0 0 0 0 1 0 2 0 1 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0
 Jaden Schwartz,COL,P,2 0 2 2 0 0 0 0 0 0 1 0 2 0 2 0 1 0 1 0 0 1 0 0 0 1 1 0 0 0 0 0 0 1 1 0 0 0
 Jaden Schwartz,COL,SOG,1 4 2 2 0 1 3 1 3 0 0 2 3 2 4 3 1 0 0 3 1 2 2 1 3 2 4 1 0 0 3 1 0 3 2 1 2 3
-Jagger Firkus,SEA,A,0 1 1 0 0 0 1 0 2 0 0 0 0
-Jagger Firkus,SEA,P,0 1 1 0 0 1 1 0 2 0 0 0 0
-Jagger Firkus,SEA,SOG,0 1 0 1 1 3 0 1 1 1 2 1 3
+Jagger Firkus,SEA,A,0 1 1 0 0 0 1 0 2 0 0 0 0 0
+Jagger Firkus,SEA,P,0 1 1 0 0 1 1 0 2 0 0 0 0 0
+Jagger Firkus,SEA,SOG,0 1 0 1 1 3 0 1 1 1 2 1 3 0
 Jake Christiansen,CBJ,A,0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 1 0 1 0 1 0 1 0 0 0 0
 Jake Christiansen,CBJ,G,0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 Jake Christiansen,CBJ,P,0 0 0 0 0 0 1 0 1 1 0 1 0 0 0 0 0 0 0 0 1 0 1 0 1 0 1 0 0 0 0
@@ -1047,9 +1049,9 @@ Jake Guentzel,TB,A,0 2 0 1 0 0 1 1 0 0 0 1 0 0 1 1 0 4 1 0 0 1 1 1 0 1 1 0 1 0 0
 Jake Guentzel,TB,G,0 1 0 0 2 0 0 1 0 2 1 0 1 0 0 2 0 0 1 0 2 0 0 0 2 0 0 0 0 0 0 1 0 1 1 0 1 0 0
 Jake Guentzel,TB,P,0 3 0 1 2 0 1 2 0 2 1 1 1 0 1 3 0 4 2 0 2 1 1 1 2 1 1 0 1 0 0 2 0 1 1 0 1 1 0
 Jake Guentzel,TB,SOG,3 2 5 1 4 1 2 2 0 7 2 6 3 0 1 7 1 1 3 3 4 1 1 2 2 3 2 3 3 7 0 1 2 5 3 1 3 2 0
-Jake McCabe,TOR,A,0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 1 0 0 0 0 0 0 0 0 0 2 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0
-Jake McCabe,TOR,P,0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 1 0 0 0 0 0 0 0 0 1 2 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0
-Jake McCabe,TOR,SOG,1 1 1 1 1 1 0 0 1 1 0 5 3 0 1 0 0 1 1 1 2 2 2 0 3 1 1 0 1 0 1 2 1 1 1 0 1 2 0 0 0
+Jake McCabe,TOR,A,0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 1 0 0 0 0 0 0 0 0 0 2 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0
+Jake McCabe,TOR,P,0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 1 0 0 0 0 0 0 0 0 1 2 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0
+Jake McCabe,TOR,SOG,1 1 1 1 1 1 0 0 1 1 0 5 3 0 1 0 0 1 1 1 2 2 2 0 3 1 1 0 1 0 1 2 1 1 1 0 1 2 0 0 0 0
 Jake Middleton,CGY,A,0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 2 1 0 0 0 0 0 0 1
 Jake Middleton,CGY,G,0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 1 1 0
 Jake Middleton,CGY,P,0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 0 1 2 1 0 0 0 0 1 1 1
@@ -1062,20 +1064,20 @@ Jake Sanderson,OTT,A,0 2 0 2 0 1 2 2 0 0 0 0 0 0 1 2 0 2 1 0 0 0 0 0 0 0 0 0 0 1
 Jake Sanderson,OTT,G,0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0
 Jake Sanderson,OTT,P,0 2 0 3 0 1 2 2 0 0 0 0 0 0 1 2 0 2 1 0 0 0 1 0 1 0 0 0 0 1 0 0
 Jake Sanderson,OTT,SOG,0 4 2 2 4 1 0 1 1 1 5 2 5 2 0 0 2 0 0 4 1 2 3 0 5 2 4 1 3 1 2 1
-Jake Walman,EDM,SOG,1 1 2 1 0 1 0 4 0 2 0 4 0 4 0 3 2 1 2 1
-Jakob Chychrun,WSH,A,1 1 0 0 0 0 0 1 1 2 1 1 0 1 0 1 0 1 0 0 1 1 0 0 0
-Jakob Chychrun,WSH,G,1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 1
-Jakob Chychrun,WSH,P,2 1 0 0 0 0 0 1 1 2 1 1 0 2 0 1 0 1 0 0 2 1 0 0 1
-Jakob Chychrun,WSH,SOG,3 2 1 3 8 2 2 1 5 4 1 5 4 5 2 2 4 2 4 2 3 2 4 1 1
+Jake Walman,EDM,SOG,1 1 2 1 0 1 0 4 0 2 0 4 0 4 0 3 2 1 2 1 0
+Jakob Chychrun,WSH,A,1 1 0 0 0 0 0 1 1 2 1 1 0 1 0 1 0 1 0 0 1 1 0 0 0 0
+Jakob Chychrun,WSH,G,1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 1 0
+Jakob Chychrun,WSH,P,2 1 0 0 0 0 0 1 1 2 1 1 0 2 0 1 0 1 0 0 2 1 0 0 1 0
+Jakob Chychrun,WSH,SOG,3 2 1 3 8 2 2 1 5 4 1 5 4 5 2 2 4 2 4 2 3 2 4 1 1 3
 Jakob Pelletier,TB,SOG,2 0 1 0 2 0 1
 Jalen Chatfield,CAR,A,0 0 0 1 0 0 1 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 1 0 0 1 0
 Jalen Chatfield,CAR,G,0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0
 Jalen Chatfield,CAR,P,0 0 0 1 0 0 1 0 0 1 0 0 0 0 1 0 0 2 0 0 0 0 1 0 0 0 0 0 1 0 0 0 1 0 1 0 0 2 0
 Jalen Chatfield,CAR,SOG,0 0 2 3 1 3 0 2 4 3 0 0 1 1 1 0 2 1 0 1 2 1 1 1 1 3 2 2 2 0 2 1 0 1 1 2 0 1 0
-James Hagens,BOS,A,0 0 0 0 1 1 0 2 0 0 0 1 0 0 1 0 0 0 0 1 1 0 1 0 0 1 0 0 0 0 1
-James Hagens,BOS,G,0 1 0 1 0 0 0 0 0 1 0 1 0 1 0 1 0 1 0 1 0 0 0 0 0 0 0 0 0 1 0
-James Hagens,BOS,P,0 1 0 1 1 1 0 2 0 1 0 2 0 1 1 1 0 1 0 2 1 0 1 0 0 1 0 0 0 1 1
-James Hagens,BOS,SOG,1 1 3 2 0 4 0 2 2 2 4 3 1 2 0 3 4 3 1 3 3 1 2 1 1 2 0 3 0 2 1
+James Hagens,BOS,A,0 0 0 0 1 1 0 2 0 0 0 1 0 0 1 0 0 0 0 1 1 0 1 0 0 1 0 0 0 0 1 0
+James Hagens,BOS,G,0 1 0 1 0 0 0 0 0 1 0 1 0 1 0 1 0 1 0 1 0 0 0 0 0 0 0 0 0 1 0 0
+James Hagens,BOS,P,0 1 0 1 1 1 0 2 0 1 0 2 0 1 1 1 0 1 0 2 1 0 1 0 0 1 0 0 0 1 1 0
+James Hagens,BOS,SOG,1 1 3 2 0 4 0 2 2 2 4 3 1 2 0 3 4 3 1 3 3 1 2 1 1 2 0 3 0 2 1 2
 Jamie Benn,DAL,A,0 0 1 0 0 0 0 0 0 0 1 0 0 1 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 1 1 0 0 0
 Jamie Benn,DAL,G,0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 1 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 2 1 0 0
 Jamie Benn,DAL,P,0 0 2 0 0 0 0 0 0 0 1 0 1 1 1 0 1 0 1 0 0 0 0 0 0 2 1 0 0 1 0 0 0 1 3 1 0 0
@@ -1084,16 +1086,16 @@ Jamie Drysdale,PHI,A,0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 3 1 1 1 0 0 1 0 1 2 0 0 1 0 1
 Jamie Drysdale,PHI,G,0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 Jamie Drysdale,PHI,P,0 0 0 0 0 0 0 0 0 0 0 1 1 1 0 3 1 1 1 0 0 1 0 2 3 0 0 1 0 1 1 0 0 1 1 0 1 1 0 0 0
 Jamie Drysdale,PHI,SOG,0 1 0 0 3 2 1 2 0 2 4 1 2 2 1 0 0 1 4 0 1 1 2 2 1 0 0 2 2 2 2 1 2 1 1 2 1 1 2 1 4
-Jamie Oleksiak,VAN,A,1 1 0 0 0 0 1 0 0 0 0 0 0 0 1 0 1 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0
-Jamie Oleksiak,VAN,G,0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-Jamie Oleksiak,VAN,P,1 2 0 0 0 0 1 0 0 0 0 1 0 0 1 0 1 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0
-Jamie Oleksiak,VAN,SOG,0 1 0 0 1 0 1 2 0 2 0 1 0 1 2 0 1 0 2 1 0 0 2 0 0 0 0 1 1 0 0 3 2 2 1 1 0 0 0
+Jamie Oleksiak,VAN,A,1 1 0 0 0 0 1 0 0 0 0 0 0 0 1 0 1 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0
+Jamie Oleksiak,VAN,G,0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Jamie Oleksiak,VAN,P,1 2 0 0 0 0 1 0 0 0 0 1 0 0 1 0 1 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0
+Jamie Oleksiak,VAN,SOG,0 1 0 0 1 0 1 2 0 2 0 1 0 1 2 0 1 0 2 1 0 0 2 0 0 0 0 1 1 0 0 3 2 2 1 1 0 0 0 0
 Jani Nyman,SEA,SOG,1 2 1 1 1 2
 Jansen Harkins,TB,SOG,1 0 2 0 0 0
-Jared McCann,SEA,A,3 0 1 0 1 0 0 0 0 0 0 0 0 1 0
-Jared McCann,SEA,G,0 0 0 1 0 1 0 1 0 0 0 0 1 0 1
-Jared McCann,SEA,P,3 0 1 1 1 1 0 1 0 0 0 0 1 1 1
-Jared McCann,SEA,SOG,4 2 2 7 0 2 4 3 2 1 1 2 2 4 4
+Jared McCann,SEA,A,3 0 1 0 1 0 0 0 0 0 0 0 0 1 0 0
+Jared McCann,SEA,G,0 0 0 1 0 1 0 1 0 0 0 0 1 0 1 0
+Jared McCann,SEA,P,3 0 1 1 1 1 0 1 0 0 0 0 1 1 1 0
+Jared McCann,SEA,SOG,4 2 2 7 0 2 4 3 2 1 1 2 2 4 4 3
 Jared Spurgeon,MIN,A,1 0 1 1 1 0 0 0 0 0 0 0 0 2 1 0 1 0 0 0 0 0 0 0 2 0 0 0 0 0 0 0
 Jared Spurgeon,MIN,G,0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 Jared Spurgeon,MIN,P,1 1 1 1 1 0 0 0 0 0 0 0 0 2 1 1 1 0 0 0 0 0 0 0 2 0 0 0 0 0 0 0
@@ -1102,26 +1104,26 @@ Jaroslav Chmelar,NYR,A,0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0
 Jaroslav Chmelar,NYR,G,0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 Jaroslav Chmelar,NYR,P,0 0 0 0 0 0 0 0 0 1 1 0 1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0
 Jaroslav Chmelar,NYR,SOG,1 1 0 0 0 1 0 2 0 1 2 0 1 1 0 0 4 0 4 0 0 0 2 0 2 0 2 2 0 0 0 2
-Jason Dickinson,EDM,A,0 0 1 1 0 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 1 0 0 0 0 0 1 0 0 0
-Jason Dickinson,EDM,G,0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-Jason Dickinson,EDM,P,0 0 1 1 1 0 0 0 1 0 0 0 0 1 0 0 1 0 0 0 0 1 0 0 0 0 0 1 0 0 0
-Jason Dickinson,EDM,SOG,1 0 1 2 1 0 0 0 3 0 2 0 1 0 1 0 3 2 1 1 0 1 0 2 2 0 1 0 0 2 0
+Jason Dickinson,EDM,A,0 0 1 1 0 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0
+Jason Dickinson,EDM,G,0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Jason Dickinson,EDM,P,0 0 1 1 1 0 0 0 1 0 0 0 0 1 0 0 1 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0
+Jason Dickinson,EDM,SOG,1 0 1 2 1 0 0 0 3 0 2 0 1 0 1 0 3 2 1 1 0 1 0 2 2 0 1 0 0 2 0 0
 Jason Robertson,DAL,A,0 0 1 0 1 1 0 1 2 2 0 0 0 1 1 0 0 1 0 1 2 2 0 0 1 2 0 1 2 0 1 1 0 1 1 0
 Jason Robertson,DAL,G,0 0 1 1 0 0 0 1 0 0 2 0 0 0 3 0 1 0 0 1 0 0 0 0 2 2 0 1 0 1 1 0 1 0 0 1
 Jason Robertson,DAL,P,0 0 2 1 1 1 0 2 2 2 2 0 0 1 4 0 1 1 0 2 2 2 0 0 3 4 0 2 2 1 2 1 1 1 1 1
 Jason Robertson,DAL,SOG,2 1 4 4 3 2 3 7 3 4 3 3 4 1 5 3 3 2 5 3 3 4 1 1 6 5 4 5 3 2 4 5 3 5 6 2
-Jason Zucker,BUF,A,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 1 1 0 0 0 1 0 0
-Jason Zucker,BUF,G,1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0
-Jason Zucker,BUF,P,1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 1 1 1 0 0 0 1 2 0
-Jason Zucker,BUF,SOG,3 0 6 0 1 1 3 0 2 1 1 0 0 2 2 3 0 1 1 0 1 1 1 1 5 1
+Jason Zucker,BUF,A,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 1 1 0 0 0 1 0 0 0
+Jason Zucker,BUF,G,1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 0
+Jason Zucker,BUF,P,1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 1 1 1 0 0 0 1 2 0 0
+Jason Zucker,BUF,SOG,3 0 6 0 1 1 3 0 2 1 1 0 0 2 2 3 0 1 1 0 1 1 1 1 5 1 0
 Jayden Struble,NSH,A,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0
 Jayden Struble,NSH,G,0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1
 Jayden Struble,NSH,P,0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 2 0 0 0 2 1 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 1
 Jayden Struble,NSH,SOG,0 0 0 0 0 0 0 1 2 0 0 0 1 0 0 0 1 1 2 0 1 4 0 0 1 1 1 0 0 1 1 0 1 0 4 1 0 1 2
-Jean-Gabriel Pageau,NYI,A,0 1 0 1 0 0 0 1 1 0 0 1 1 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 1
-Jean-Gabriel Pageau,NYI,G,0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0
-Jean-Gabriel Pageau,NYI,P,0 1 0 1 1 0 0 1 1 0 0 1 1 0 0 1 0 0 0 0 1 0 0 0 1 0 0 0 1 0 1 0 1 0 0 1
-Jean-Gabriel Pageau,NYI,SOG,1 2 0 0 1 2 2 1 1 2 2 1 1 0 3 0 3 1 0 0 3 0 1 2 2 1 2 1 3 2 1 4 3 0 0 2
+Jean-Gabriel Pageau,NYI,A,0 1 0 1 0 0 0 1 1 0 0 1 1 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 1 0
+Jean-Gabriel Pageau,NYI,G,0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 1
+Jean-Gabriel Pageau,NYI,P,0 1 0 1 1 0 0 1 1 0 0 1 1 0 0 1 0 0 0 0 1 0 0 0 1 0 0 0 1 0 1 0 1 0 0 1 1
+Jean-Gabriel Pageau,NYI,SOG,1 2 0 0 1 2 2 1 1 2 2 1 1 0 3 0 3 1 0 0 3 0 1 2 2 1 2 1 3 2 1 4 3 0 0 2 5
 Jeff Malott,ANA,A,0 0 0 2 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0
 Jeff Malott,ANA,G,1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0
 Jeff Malott,ANA,P,1 0 0 2 0 0 0 0 0 0 2 0 0 0 0 1 0 0 0 1 0 0 0 0 1 0 0 0 0 1 1 0 0 0 0
@@ -1149,17 +1151,17 @@ Jimmy Snuggerud,STL,A,1 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 1 0 0 1 0 0 1 1 1 0 0 0 
 Jimmy Snuggerud,STL,G,1 0 0 0 2 0 0 1 1 1 0 0 1 1 0 0 1 1 0 0 0 2 1 1 0 2 0 2 0 1 1 0 0 0 1 0 0 0
 Jimmy Snuggerud,STL,P,2 0 0 0 2 0 0 1 1 2 0 0 1 2 0 0 1 2 0 0 1 2 1 2 1 3 0 2 0 3 1 0 0 0 3 0 0 1
 Jimmy Snuggerud,STL,SOG,4 1 3 1 3 2 3 3 2 1 1 3 2 1 2 2 5 3 0 1 3 4 2 1 3 5 1 3 2 2 1 3 2 3 7 3 2 4
-Jiri Kulich,BUF,A,0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 1 1 0 0 1 1 0 0 0 1 0 0 0 0
-Jiri Kulich,BUF,G,0 1 0 0 0 0 0 0 0 0 0 0 1 0 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0
-Jiri Kulich,BUF,P,0 1 1 0 0 0 1 0 0 0 0 0 1 0 1 2 2 1 0 1 1 0 0 0 1 0 0 0 0
-Jiri Kulich,BUF,SOG,1 1 2 0 2 2 0 1 4 1 1 1 1 0 6 2 5 2 2 3 1 4 1 3 0 0 3 0 1
-Joel Armia,LA,A,0 0 0 0 0 0 1 0 0 1 0 0 1 0 0 0 1 0 0 1 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0
-Joel Armia,LA,G,1 0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0
-Joel Armia,LA,P,1 0 0 0 0 0 1 0 0 1 0 1 1 1 0 0 1 1 0 1 0 1 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0
-Joel Armia,LA,SOG,2 2 0 0 2 2 2 0 1 2 2 3 2 1 1 0 0 3 2 1 1 0 2 1 2 1 3 1 0 2 4 2 1 2 1 0 3
-Joel Edmundson,LA,A,0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 1
-Joel Edmundson,LA,P,0 0 0 0 0 0 0 0 0 2 0 0 0 0 0 0 0 1 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 1
-Joel Edmundson,LA,SOG,1 1 2 0 3 5 0 0 0 2 0 0 0 1 0 1 0 0 2 2 0 0 0 0 1 0 2 0 0 1 0 0 1 1 1 2 3
+Jiri Kulich,BUF,A,0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 1 1 0 0 1 1 0 0 0 1 0 0 0 0 0
+Jiri Kulich,BUF,G,0 1 0 0 0 0 0 0 0 0 0 0 1 0 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 1
+Jiri Kulich,BUF,P,0 1 1 0 0 0 1 0 0 0 0 0 1 0 1 2 2 1 0 1 1 0 0 0 1 0 0 0 0 1
+Jiri Kulich,BUF,SOG,1 1 2 0 2 2 0 1 4 1 1 1 1 0 6 2 5 2 2 3 1 4 1 3 0 0 3 0 1 4
+Joel Armia,LA,A,0 0 0 0 0 0 1 0 0 1 0 0 1 0 0 0 1 0 0 1 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0
+Joel Armia,LA,G,1 0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1
+Joel Armia,LA,P,1 0 0 0 0 0 1 0 0 1 0 1 1 1 0 0 1 1 0 1 0 1 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 1
+Joel Armia,LA,SOG,2 2 0 0 2 2 2 0 1 2 2 3 2 1 1 0 0 3 2 1 1 0 2 1 2 1 3 1 0 2 4 2 1 2 1 0 3 3
+Joel Edmundson,LA,A,0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0
+Joel Edmundson,LA,P,0 0 0 0 0 0 0 0 0 2 0 0 0 0 0 0 0 1 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0
+Joel Edmundson,LA,SOG,1 1 2 0 3 5 0 0 0 2 0 0 0 1 0 1 0 0 2 2 0 0 0 0 1 0 2 0 0 1 0 0 1 1 1 2 3 1
 Joel Eriksson Ek,MIN,A,0 1 0 0 1 0 0 2 1 0 0 1 1 0 0 2 0 1 1 0 0 0 3 1 0 1 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0
 Joel Eriksson Ek,MIN,G,0 0 0 0 0 1 0 0 0 1 0 1 0 1 1 0 1 0 0 0 0 0 1 1 0 2 0 2 0 0 0 0 0 0 1 0 1 0 0 0 0
 Joel Eriksson Ek,MIN,P,0 1 0 0 1 1 0 2 1 1 0 2 1 1 1 2 1 1 1 0 0 0 4 2 0 3 0 2 0 0 0 0 0 1 1 0 1 0 1 0 0
@@ -1182,10 +1184,10 @@ John Marino,UTA,A,0 1 0 0 0 1 0 1 0 0 0 0 0 0 0 1 0 0
 John Marino,UTA,G,0 0 0 0 0 1 0 0 1 0 0 0 0 0 2 0 0 0
 John Marino,UTA,P,0 1 0 0 0 2 0 1 1 0 0 0 0 0 2 1 0 0
 John Marino,UTA,SOG,1 0 1 0 1 2 1 0 2 2 0 0 0 0 3 1 0 1
-John Tavares,TOR,A,1 0 1 0 0 1 2 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 1 2 0 0 1 0 0 0 0
-John Tavares,TOR,G,0 0 0 1 0 1 0 0 0 0 0 0 1 1 0 0 0 1 0 0 0 0 1 0 1 0 0 0 1 0 0
-John Tavares,TOR,P,1 0 1 1 0 2 2 0 0 0 0 0 1 1 1 0 0 2 0 0 0 0 2 2 1 0 1 0 1 0 0
-John Tavares,TOR,SOG,4 1 3 6 0 3 0 4 0 1 3 2 5 2 1 4 2 1 2 0 2 3 3 0 1 3 4 1 3 1 3
+John Tavares,TOR,A,1 0 1 0 0 1 2 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 1 2 0 0 1 0 0 0 0 0
+John Tavares,TOR,G,0 0 0 1 0 1 0 0 0 0 0 0 1 1 0 0 0 1 0 0 0 0 1 0 1 0 0 0 1 0 0 1
+John Tavares,TOR,P,1 0 1 1 0 2 2 0 0 0 0 0 1 1 1 0 0 2 0 0 0 0 2 2 1 0 1 0 1 0 0 1
+John Tavares,TOR,SOG,4 1 3 6 0 3 0 4 0 1 3 2 5 2 1 4 2 1 2 0 2 3 3 0 1 3 4 1 3 1 3 3
 Johnathan Kovacevic,NJ,A,0 0 0 0 0 0 1 0 0 0 0 0 1 1
 Johnathan Kovacevic,NJ,P,0 0 0 0 0 0 1 0 0 0 0 0 1 1
 Johnathan Kovacevic,NJ,SOG,0 2 0 2 1 0 1 2 0 1 1 0 0 0
@@ -1201,10 +1203,10 @@ Jonatan Berggren,STL,A,0 0 0 1 0 1 0 0 0 1 0 0 0 0 0 0 0 1 0 0 1 0 1 1 0 0 0 0 1
 Jonatan Berggren,STL,G,0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 1 0 2 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0
 Jonatan Berggren,STL,P,0 0 0 1 1 1 1 0 0 1 0 0 0 0 0 0 0 2 0 2 1 0 1 1 0 0 0 0 1 0 0 1 1 0 1 0 0 1
 Jonatan Berggren,STL,SOG,0 3 0 0 2 1 2 2 2 2 2 3 0 0 2 5 2 2 1 3 1 1 0 1 0 0 1 0 2 2 0 2 2 2 0 2 0 0
-Jonathan Aspirot,BOS,A,0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0
-Jonathan Aspirot,BOS,G,0 0 0 0 0 0 0 0 0 1 0 1 0 0 1 0
-Jonathan Aspirot,BOS,P,0 0 0 0 0 0 0 0 1 1 0 1 0 0 2 0
-Jonathan Aspirot,BOS,SOG,0 3 1 0 2 2 1 0 0 2 0 1 1 1 2 3
+Jonathan Aspirot,BOS,A,0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0
+Jonathan Aspirot,BOS,G,0 0 0 0 0 0 0 0 0 1 0 1 0 0 1 0 0
+Jonathan Aspirot,BOS,P,0 0 0 0 0 0 0 0 1 1 0 1 0 0 2 0 0
+Jonathan Aspirot,BOS,SOG,0 3 1 0 2 2 1 0 0 2 0 1 1 1 2 3 3
 Jonathan Castagna,CGY,A,1 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0
 Jonathan Castagna,CGY,G,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1
 Jonathan Castagna,CGY,P,1 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0 0 2 0 1 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 1
@@ -1212,25 +1214,25 @@ Jonathan Castagna,CGY,SOG,0 1 2 0 2 0 0 1 0 2 1 0 0 1 0 0 1 2 3 0 2 0 3 3 0 1 3 
 Jonathan Huberdeau,CGY,A,0 1 1 0 0 2
 Jonathan Huberdeau,CGY,P,0 1 1 0 0 2
 Jonathan Huberdeau,CGY,SOG,1 1 3 0 2 1
-Jonathan Lekkerimaki,VAN,A,0 1 0 0 1 0 1 0 0 1 0 1 0 1 0 1 0 1 0 0 0 1 2 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0
-Jonathan Lekkerimaki,VAN,G,1 0 0 1 0 0 0 0 0 0 1 1 0 2 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 2 1 0 0 0 0 0 0 1 0 0
-Jonathan Lekkerimaki,VAN,P,1 1 0 1 1 0 1 0 0 1 1 2 0 3 0 1 0 1 0 1 0 1 2 0 0 0 0 1 0 0 3 1 0 0 0 0 0 0 1 0 0
-Jonathan Lekkerimaki,VAN,SOG,1 1 1 1 3 0 3 1 2 0 3 2 1 4 1 4 2 2 2 2 1 1 1 2 1 2 1 1 1 3 2 2 2 1 1 1 1 1 3 3 0
+Jonathan Lekkerimaki,VAN,A,0 1 0 0 1 0 1 0 0 1 0 1 0 1 0 1 0 1 0 0 0 1 2 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0
+Jonathan Lekkerimaki,VAN,G,1 0 0 1 0 0 0 0 0 0 1 1 0 2 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 2 1 0 0 0 0 0 0 1 0 0 0
+Jonathan Lekkerimaki,VAN,P,1 1 0 1 1 0 1 0 0 1 1 2 0 3 0 1 0 1 0 1 0 1 2 0 0 0 0 1 0 0 3 1 0 0 0 0 0 0 1 0 0 0
+Jonathan Lekkerimaki,VAN,SOG,1 1 1 1 3 0 3 1 2 0 3 2 1 4 1 4 2 2 2 2 1 1 1 2 1 2 1 1 1 3 2 2 2 1 1 1 1 1 3 3 0 1
 Jonathan Marchessault,NSH,A,0 0 0 0 0 0 1 0 0 0 1 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0
 Jonathan Marchessault,NSH,G,0 0 0 0 1 0 0 1 0 0 0 0 0 0 1 1 0 0 0 0 2 0 1 1 1 0 1 0 0 0 0 0 0
 Jonathan Marchessault,NSH,P,0 0 0 0 1 0 1 1 0 0 1 1 0 0 1 2 0 0 0 0 2 0 1 1 1 0 1 0 0 0 0 1 0
 Jonathan Marchessault,NSH,SOG,0 3 2 0 3 2 2 4 3 0 2 1 5 4 3 5 2 0 2 1 7 1 5 4 4 0 2 3 1 0 4 3 5
-Jordan Eberle,SEA,A,0 1 0 1 0 0 1 1 0 0 1 0 1 0 0 0 0 1 0 0 1 0 0 0 0 0 1 0 1 0 1 2 0 1 1 0 0
-Jordan Eberle,SEA,G,1 0 1 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 1 0 0 1 1 0 1 1 0 0 0 0 0 2 0 2 0 1 1
-Jordan Eberle,SEA,P,1 1 1 1 0 1 1 1 0 0 2 0 1 0 0 1 0 1 1 0 1 1 1 0 1 1 1 0 1 0 1 4 0 3 1 1 1
-Jordan Eberle,SEA,SOG,4 1 2 0 1 6 3 1 1 4 5 2 1 2 1 2 0 2 3 1 1 2 3 3 1 3 1 1 1 0 0 2 2 6 2 2 4
+Jordan Eberle,SEA,A,0 1 0 1 0 0 1 1 0 0 1 0 1 0 0 0 0 1 0 0 1 0 0 0 0 0 1 0 1 0 1 2 0 1 1 0 0 1
+Jordan Eberle,SEA,G,1 0 1 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 1 0 0 1 1 0 1 1 0 0 0 0 0 2 0 2 0 1 1 0
+Jordan Eberle,SEA,P,1 1 1 1 0 1 1 1 0 0 2 0 1 0 0 1 0 1 1 0 1 1 1 0 1 1 1 0 1 0 1 4 0 3 1 1 1 1
+Jordan Eberle,SEA,SOG,4 1 2 0 1 6 3 1 1 4 5 2 1 2 1 2 0 2 3 1 1 2 3 3 1 3 1 1 1 0 0 2 2 6 2 2 4 3
 Jordan Greenway,CHI,A,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 1 0 0
 Jordan Greenway,CHI,P,1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 1 0 0
 Jordan Greenway,CHI,SOG,5 1 2 1 2 2 0 0 1 2 0 1 0 0 1 1 1 1 1 1 0 0 3 1 1 0 2 1 1 2
-Jordan Kyrou,WSH,A,0 0 1 0 0 0 1 1 1 2 0 1 0 2 0 0 0 0 0 0 0 0 1 0
-Jordan Kyrou,WSH,G,0 0 0 0 1 0 1 0 0 0 2 0 0 1 0 0 0 0 0 0 0 1 0 0
-Jordan Kyrou,WSH,P,0 0 1 0 1 0 2 1 1 2 2 1 0 3 0 0 0 0 0 0 0 1 1 0
-Jordan Kyrou,WSH,SOG,2 1 1 0 1 1 3 1 2 3 3 4 0 1 1 0 1 1 1 5 0 3 1 2
+Jordan Kyrou,WSH,A,0 0 1 0 0 0 1 1 1 2 0 1 0 2 0 0 0 0 0 0 0 0 1 0 0
+Jordan Kyrou,WSH,G,0 0 0 0 1 0 1 0 0 0 2 0 0 1 0 0 0 0 0 0 0 1 0 0 0
+Jordan Kyrou,WSH,P,0 0 1 0 1 0 2 1 1 2 2 1 0 3 0 0 0 0 0 0 0 1 1 0 0
+Jordan Kyrou,WSH,SOG,2 1 1 0 1 1 3 1 2 3 3 4 0 1 1 0 1 1 1 5 0 3 1 2 1
 Jordan Martinook,CAR,A,0 0 0 0 0 1 1 0 0 0 0 2 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0 0 0 0 0 1 0 0 0 1 0 1
 Jordan Martinook,CAR,G,0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 2 0 0 0 0 1 0 0 0 0 1 1 0 0 0 0 0 0 1 0 0
 Jordan Martinook,CAR,P,0 0 0 0 0 2 1 0 0 0 0 2 1 0 1 0 0 1 2 0 0 0 1 1 0 0 1 0 1 1 0 0 1 0 0 0 2 0 1
@@ -1247,10 +1249,10 @@ Josh Anderson,MTL,A,1 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 
 Josh Anderson,MTL,G,1 0 0 0 0 1 2 0 0 0 0 0 0 2 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0
 Josh Anderson,MTL,P,2 0 0 1 0 1 2 0 0 0 0 0 0 3 1 0 0 2 0 0 0 0 0 0 0 0 0 0 0 0 1 0
 Josh Anderson,MTL,SOG,3 3 0 4 0 2 3 2 2 3 3 2 1 2 2 1 0 1 1 1 3 3 2 1 0 2 3 1 2 1 2 1
-Josh Doan,BUF,A,0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 1 1 0 0 0 1 0 0 0 0 1 0 1 1 1
-Josh Doan,BUF,G,0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 2 1 2 0
-Josh Doan,BUF,P,0 0 0 0 0 1 0 0 1 0 1 0 0 0 0 1 0 1 0 0 1 1 0 0 1 1 1 0 0 1 0 0 0 0 1 2 2 3 1
-Josh Doan,BUF,SOG,3 1 0 1 2 3 2 0 1 2 1 1 3 3 3 4 2 1 1 1 1 2 1 1 1 2 5 2 0 4 2 2 2 6 6 5 3 5 1
+Josh Doan,BUF,A,0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 1 1 0 0 0 1 0 0 0 0 1 0 1 1 1 0
+Josh Doan,BUF,G,0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 2 1 2 0 0
+Josh Doan,BUF,P,0 0 0 0 0 1 0 0 1 0 1 0 0 0 0 1 0 1 0 0 1 1 0 0 1 1 1 0 0 1 0 0 0 0 1 2 2 3 1 0
+Josh Doan,BUF,SOG,3 1 0 1 2 3 2 0 1 2 1 1 3 3 3 4 2 1 1 1 1 2 1 1 1 2 5 2 0 4 2 2 2 6 6 5 3 5 1 1
 Josh Manson,COL,A,1 1 0 0 0 1 0 0 0 0 0 0 0 0
 Josh Manson,COL,P,1 2 0 0 0 1 0 0 0 0 0 0 0 0
 Josh Manson,COL,SOG,1 2 0 2 1 1 1 1 1 2 0 0 0 0
@@ -1262,9 +1264,9 @@ Josh Norris,BUF,A,0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 1 
 Josh Norris,BUF,G,0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 2 0 0 0 0 0 0 0 0 1 1 1 0 1 0 0 0 1 0 0 0 0
 Josh Norris,BUF,P,0 1 0 0 0 0 1 0 1 0 0 0 0 0 0 2 0 1 1 0 0 0 0 0 1 1 1 0 1 0 1 1 2 0 1 0 0
 Josh Norris,BUF,SOG,1 1 0 3 0 2 1 0 4 0 1 2 0 0 1 3 2 1 2 0 0 0 0 0 1 1 2 2 1 0 0 2 2 0 0 1 1
-Joshua Mahura,SEA,A,0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 1 0 0
-Joshua Mahura,SEA,P,0 1 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 1 0 0
-Joshua Mahura,SEA,SOG,0 0 1 1 1 1 0 1 1 1 0 0 0 1 3 1 0 1 1 1 1 0 0 2 0 1 0 1 0 0 2 1 1
+Joshua Mahura,SEA,A,0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 1 0 0 0
+Joshua Mahura,SEA,P,0 1 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 1 0 0 0
+Joshua Mahura,SEA,SOG,0 0 1 1 1 1 0 1 1 1 0 0 0 1 3 1 0 1 1 1 1 0 0 2 0 1 0 1 0 0 2 1 1 0
 Judd Caulfield,ANA,A,0 0 0 1 0 1 0 0 0 0 1 1 0 1 0 0 0 0 1 1 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0
 Judd Caulfield,ANA,G,0 0 0 1 0 0 0 0 1 0 0 2 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 1 0 0 1 0 0 1
 Judd Caulfield,ANA,P,0 0 0 2 0 1 0 0 1 0 1 3 0 1 0 0 0 0 1 1 0 0 0 1 0 0 0 1 1 0 0 1 1 0 0 1 0 0 1
@@ -1277,10 +1279,12 @@ Justin Barron,STL,A,0 1 0 0 0 0 3 0 0 1 1 0 1 0 0 0 0 2 0 1 1 0 0 0 0 0 0 0 0 0 
 Justin Barron,STL,G,0 0 0 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0
 Justin Barron,STL,P,0 1 0 0 0 0 4 0 0 1 2 0 1 0 1 0 0 2 1 1 1 0 0 0 0 0 1 0 1 0 1 0 1 1 0 0 0 0
 Justin Barron,STL,SOG,1 2 0 2 3 2 4 0 0 1 1 3 2 1 2 1 1 0 2 0 3 0 1 3 2 0 3 0 3 4 2 2 1 1 1 1 0 0
-Justin Brazeau,EDM,SOG,1 4 0 1 1 0 1 1 1 0 0 1 0 2
-Justin Danforth,BUF,A,0 0 0 0 0 0 0 0 1 1 0 0
-Justin Danforth,BUF,P,0 0 0 0 0 0 0 0 1 1 0 0
-Justin Danforth,BUF,SOG,0 1 0 0 0 0 0 2 1 0 1 0
+Justin Brazeau,EDM,G,0 1 0 0 0 0 0 0 0 0 0 0 0 0 1
+Justin Brazeau,EDM,P,0 1 0 0 0 0 0 0 0 0 0 0 0 0 1
+Justin Brazeau,EDM,SOG,1 4 0 1 1 0 1 1 1 0 0 1 0 2 3
+Justin Danforth,BUF,A,0 0 0 0 0 0 0 0 1 1 0 0 0
+Justin Danforth,BUF,P,0 0 0 0 0 0 0 0 1 1 0 0 0
+Justin Danforth,BUF,SOG,0 1 0 0 0 0 0 2 1 0 1 0 1
 Justin Faulk,DET,A,0 0 1 0 0 1 1 0 0 0 0 0 0 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 1 0 0 0 0
 Justin Faulk,DET,G,0 0 1 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 1 0 0 0 1
 Justin Faulk,DET,P,0 0 2 0 0 1 1 1 0 0 0 0 0 1 2 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 0 2 0 0 0 1
@@ -1292,10 +1296,10 @@ Justin Hryckowian,DAL,A,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 1 1 
 Justin Hryckowian,DAL,G,0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0
 Justin Hryckowian,DAL,P,0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 1 0 0 0 0 0 0 1 1 1 2 1 3 0 0 0 0 1 0 1
 Justin Hryckowian,DAL,SOG,1 1 0 0 1 3 2 1 0 2 2 1 1 0 1 0 0 3 2 0 1 0 1 0 5 0 4 0 2 0 2 1 2 1 1 1 2 1
-Justin Sourdif,WSH,A,0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 1 1 1 0 0 0 0 0 0 1
-Justin Sourdif,WSH,G,0 1 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0
-Justin Sourdif,WSH,P,0 1 0 0 0 0 0 1 0 0 1 1 0 0 0 0 0 0 0 1 1 0 0 0 1 2 1 0 0 0 0 1 0 1
-Justin Sourdif,WSH,SOG,0 1 0 2 0 1 2 2 1 0 2 2 1 1 0 1 0 1 0 1 2 4 3 1 1 2 3 2 1 2 2 2 3 1
+Justin Sourdif,WSH,A,0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 1 1 1 0 0 0 0 0 0 1 0
+Justin Sourdif,WSH,G,0 1 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0
+Justin Sourdif,WSH,P,0 1 0 0 0 0 0 1 0 0 1 1 0 0 0 0 0 0 0 1 1 0 0 0 1 2 1 0 0 0 0 1 0 1 0
+Justin Sourdif,WSH,SOG,0 1 0 2 0 1 2 2 1 0 2 2 1 1 0 1 0 1 0 1 2 4 3 1 1 2 3 2 1 2 2 2 3 1 0
 Juuso Valimaki,CAR,G,0 1 0 0 0 1 0 0 1 0
 Juuso Valimaki,CAR,P,1 1 0 0 0 1 0 0 1 0
 Juuso Valimaki,CAR,SOG,1 1 2 1 0 2 1 0 4 0
@@ -1303,10 +1307,10 @@ K'Andre Miller,CAR,A,0 1 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 1 1 2 0 0 0 0 0 0 1 1 0 0
 K'Andre Miller,CAR,G,0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 1
 K'Andre Miller,CAR,P,0 1 0 0 1 1 0 0 0 0 1 0 0 0 0 0 0 1 1 2 0 0 0 0 0 0 1 1 0 0 0 1 0 0 0 2 2 1
 K'Andre Miller,CAR,SOG,0 0 0 3 1 4 1 3 2 2 2 0 1 0 3 1 3 2 1 1 1 1 3 3 0 1 2 1 5 3 4 2 2 1 4 0 1 3
-Kaapo Kakko,SEA,A,1 0 0 2 1 0 0 0 2 0 1 1 0 1 1 0 0 0 0 1 0 0 0 0 0 1 0 0 0 1 0 2 0 2 1 0 0
-Kaapo Kakko,SEA,G,1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 2 0 0 0 0 0 0 0 0 0 1 0 0 0 1
-Kaapo Kakko,SEA,P,2 0 0 2 1 1 0 0 2 0 1 1 0 1 1 1 0 0 0 1 1 0 2 0 0 1 0 0 0 1 0 2 1 2 1 0 1
-Kaapo Kakko,SEA,SOG,1 0 0 2 1 1 1 1 1 0 2 1 0 0 2 2 1 0 3 3 3 1 2 2 1 1 0 2 0 0 2 0 4 0 1 2 1
+Kaapo Kakko,SEA,A,1 0 0 2 1 0 0 0 2 0 1 1 0 1 1 0 0 0 0 1 0 0 0 0 0 1 0 0 0 1 0 2 0 2 1 0 0 0
+Kaapo Kakko,SEA,G,1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 2 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0
+Kaapo Kakko,SEA,P,2 0 0 2 1 1 0 0 2 0 1 1 0 1 1 1 0 0 0 1 1 0 2 0 0 1 0 0 0 1 0 2 1 2 1 0 1 0
+Kaapo Kakko,SEA,SOG,1 0 0 2 1 1 1 1 1 0 2 1 0 0 2 2 1 0 3 3 3 1 2 2 1 1 0 2 0 0 2 0 4 0 1 2 1 1
 Kaedan Korczak,PIT,A,2 1 0 1 0 0 0 0 0 1 0 0 1 0 2 2 0 0 0 0 0 1 0 1 1 0 0 1 1 0 0 0 0 0 0 0 0 0 0
 Kaedan Korczak,PIT,P,2 1 0 1 0 0 0 0 0 1 0 0 1 0 2 2 0 0 0 0 0 1 0 1 1 0 0 1 1 0 0 0 0 0 0 0 0 0 0
 Kaedan Korczak,PIT,SOG,3 1 0 1 1 1 1 1 1 0 0 2 1 1 1 0 2 1 0 2 2 0 1 2 1 1 1 1 2 3 0 3 1 1 1 4 1 0 2
@@ -1318,10 +1322,10 @@ Kailer Yamamoto,UTA,A,1 1 1 0 0 1 0 0 0 0 0 3 1 1 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 
 Kailer Yamamoto,UTA,G,1 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 Kailer Yamamoto,UTA,P,2 1 1 0 1 1 1 0 0 0 0 3 1 1 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0
 Kailer Yamamoto,UTA,SOG,2 2 4 2 2 4 4 0 1 0 1 2 4 2 1 1 0 0 0 0 1 1 3 2 0 0 0 2 2 2
-Kasperi Kapanen,EDM,A,0 1 0 0 0 0 0 0 0 0 0 1 0 1 0 2 0 0 0 0 0 0 2 0 0 1 1 0 0 0 0 0 1 0 0 0 1 0 0 0 0
-Kasperi Kapanen,EDM,G,0 1 0 1 0 0 0 1 0 0 0 0 1 0 0 0 1 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0
-Kasperi Kapanen,EDM,P,0 2 0 1 0 0 0 1 0 0 0 1 1 1 0 2 1 0 0 0 0 0 3 0 0 2 1 0 0 0 0 0 1 0 0 0 1 0 1 0 0
-Kasperi Kapanen,EDM,SOG,3 1 1 3 1 0 1 2 0 3 1 1 2 2 2 0 3 2 0 1 0 0 1 2 0 1 0 4 0 1 4 3 1 2 2 2 4 2 1 1 0
+Kasperi Kapanen,EDM,A,0 1 0 0 0 0 0 0 0 0 0 1 0 1 0 2 0 0 0 0 0 0 2 0 0 1 1 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0
+Kasperi Kapanen,EDM,G,0 1 0 1 0 0 0 1 0 0 0 0 1 0 0 0 1 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0
+Kasperi Kapanen,EDM,P,0 2 0 1 0 0 0 1 0 0 0 1 1 1 0 2 1 0 0 0 0 0 3 0 0 2 1 0 0 0 0 0 1 0 0 0 1 0 1 0 0 0
+Kasperi Kapanen,EDM,SOG,3 1 1 3 1 0 1 2 0 3 1 1 2 2 2 0 3 2 0 1 0 0 1 2 0 1 0 4 0 1 4 3 1 2 2 2 4 2 1 1 0 3
 Keegan Kolesar,DET,A,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1
 Keegan Kolesar,DET,G,0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0
 Keegan Kolesar,DET,P,0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 2 0 0 0 0 1
@@ -1332,10 +1336,10 @@ Kent Johnson,CBJ,P,1 1 0 1 1 1 0 0 2 3 1 1 1 1 2 0 1 1 1 2 1 0 1 0 1 2 0 1 0 0 0
 Kent Johnson,CBJ,SOG,1 5 2 3 3 4 2 0 0 2 2 1 1 3 5 0 4 5 2 1 3 2 3 1 2 2 2 1 1 2 2 3 4 0 1 1 4 3 2
 Kevin Bahl,CGY,P,0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0
 Kevin Bahl,CGY,SOG,1 0 0 1 4 0 0 3 0 1 0 0 0 1 0 1
-Kevin Fiala,LA,A,1 0 0 0 1 0 2 0 0 0 1 0 0 0 0 0 0 0 0 0
-Kevin Fiala,LA,G,0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 1 0 1 2 0
-Kevin Fiala,LA,P,1 0 0 0 1 0 2 1 0 1 1 0 0 0 0 1 0 1 2 0
-Kevin Fiala,LA,SOG,0 2 1 1 2 1 0 4 1 2 4 3 2 4 3 3 1 3 5 0
+Kevin Fiala,LA,A,1 0 0 0 1 0 2 0 0 0 1 0 0 0 0 0 0 0 0 0 0
+Kevin Fiala,LA,G,0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 1 0 1 2 0 0
+Kevin Fiala,LA,P,1 0 0 0 1 0 2 1 0 1 1 0 0 0 0 1 0 1 2 0 0
+Kevin Fiala,LA,SOG,0 2 1 1 2 1 0 4 1 2 4 3 2 4 3 3 1 3 5 0 1
 Kevin Korchinski,CHI,SOG,2 0 0 1 2 0 2 1 0
 Kevin Stenlund,UTA,A,1 0 0 0 0 0 1 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0
 Kevin Stenlund,UTA,G,0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0
@@ -1353,15 +1357,17 @@ Kirill Kaprizov,MIN,A,0 0 0 1 1 1 0 2 0 1 0 1 1 1 1 0 1 3 1 0 3 2 3 2 2 3 0 0 0 
 Kirill Kaprizov,MIN,G,1 2 0 0 3 0 2 1 1 1 0 1 1 1 0 1 0 1 0 1 0 0 0 1 0 1 0 0 0 1 0 0 0 1 2 0 0 0
 Kirill Kaprizov,MIN,P,1 2 0 1 4 1 2 3 1 2 0 2 2 2 1 1 1 4 1 1 3 2 3 3 2 4 0 0 0 1 1 0 0 1 2 1 1 2
 Kirill Kaprizov,MIN,SOG,3 3 3 0 4 4 3 6 5 3 4 4 2 4 3 2 1 2 5 1 5 3 3 1 1 2 3 0 1 5 0 1 0 3 4 1 1 2
-Kirill Kudryavtsev,VAN,SOG,2 1 0 1 1 0 1 3 2 0 0 1
-Kirill Marchenko,TOR,A,1 0 0 1 1 1 1 0 0 1 0 0 2 0 0 1 0 0 0 0 2 0 0 0 0 0 0 1 1
-Kirill Marchenko,TOR,G,0 0 1 0 0 0 0 3 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0
-Kirill Marchenko,TOR,P,1 0 1 1 1 1 1 3 0 1 1 1 2 0 0 1 0 0 0 0 2 0 0 1 0 0 0 1 1
-Kirill Marchenko,TOR,SOG,4 3 2 3 3 0 2 3 5 2 2 4 1 1 1 2 4 3 2 2 2 2 0 2 2 2 0 3 2
-Konsta Helenius,BUF,A,0 0 0 0 0 0 0 1 0 0 1 1 1 0 0 0 0 0 2 0 0 0 0 0
-Konsta Helenius,BUF,G,1 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 1 0 0 0 0 0 0
-Konsta Helenius,BUF,P,1 0 0 0 0 0 0 1 0 0 1 1 1 1 1 0 0 1 2 0 0 0 0 0
-Konsta Helenius,BUF,SOG,2 3 0 1 1 0 4 0 0 1 0 2 0 1 1 0 1 4 1 2 1 0 1 1
+Kirill Kudryavtsev,VAN,A,0 0 0 0 0 0 0 1 0 0 0 0 1
+Kirill Kudryavtsev,VAN,P,0 0 0 0 0 0 0 1 0 0 0 0 1
+Kirill Kudryavtsev,VAN,SOG,2 1 0 1 1 0 1 3 2 0 0 1 1
+Kirill Marchenko,TOR,A,1 0 0 1 1 1 1 0 0 1 0 0 2 0 0 1 0 0 0 0 2 0 0 0 0 0 0 1 1 1
+Kirill Marchenko,TOR,G,0 0 1 0 0 0 0 3 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0
+Kirill Marchenko,TOR,P,1 0 1 1 1 1 1 3 0 1 1 1 2 0 0 1 0 0 0 0 2 0 0 1 0 0 0 1 1 1
+Kirill Marchenko,TOR,SOG,4 3 2 3 3 0 2 3 5 2 2 4 1 1 1 2 4 3 2 2 2 2 0 2 2 2 0 3 2 3
+Konsta Helenius,BUF,A,0 0 0 0 0 0 0 1 0 0 1 1 1 0 0 0 0 0 2 0 0 0 0 0 0
+Konsta Helenius,BUF,G,1 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 1 0 0 0 0 0 0 0
+Konsta Helenius,BUF,P,1 0 0 0 0 0 0 1 0 0 1 1 1 1 1 0 0 1 2 0 0 0 0 0 0
+Konsta Helenius,BUF,SOG,2 3 0 1 1 0 4 0 0 1 0 2 0 1 1 0 1 4 1 2 1 0 1 1 4
 Kris Letang,PIT,A,1 2 0 0 0 0 0 0 1 0 1 1 0 0 0 0 2 0 1 0 1 0 0 0 0 0 0 0 1 0 1 0 0 0 0 1 0 1 0
 Kris Letang,PIT,G,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0
 Kris Letang,PIT,P,1 2 0 0 0 0 0 0 1 0 1 1 0 0 0 0 2 1 1 0 1 0 0 0 1 1 0 0 1 0 1 0 0 0 0 1 0 1 0
@@ -1374,9 +1380,9 @@ Kyle Connor,WPG,A,1 1 0 0 0 1 0 0 0 0 0 0 1 0 0 0 2 0 0 2 1 0 1 1 2 2 1 0 0 0 1 
 Kyle Connor,WPG,G,1 2 0 2 1 1 1 0 0 1 0 0 1 1 0 2 0 0 2 1 1 0 1 1 0 1 2 0 0 0 0 0 1 2 0 0 1 0 1 0 0
 Kyle Connor,WPG,P,2 3 0 2 1 2 1 0 0 1 0 0 2 1 0 2 2 0 2 3 2 0 2 2 2 3 3 0 0 0 1 0 1 3 1 0 1 1 1 1 0
 Kyle Connor,WPG,SOG,9 5 6 4 3 3 5 2 4 3 5 3 4 2 2 8 2 4 7 4 4 8 2 2 2 2 9 3 4 2 2 4 2 6 5 3 5 2 4 4 3
-Kyle MacLean,NYI,G,0 0 0 0 0 0 0 0 0 1 0 1
-Kyle MacLean,NYI,P,0 0 0 0 0 0 0 0 0 1 0 1
-Kyle MacLean,NYI,SOG,1 0 0 0 0 0 1 0 0 1 0 2
+Kyle MacLean,NYI,G,0 0 0 0 0 0 0 0 0 1 0 1 0
+Kyle MacLean,NYI,P,0 0 0 0 0 0 0 0 0 1 0 1 0
+Kyle MacLean,NYI,SOG,1 0 0 0 0 0 1 0 0 1 0 2 0
 Kyle Palmieri,NYI,A,0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 0 1 2 0 0 0 0
 Kyle Palmieri,NYI,G,0 0 0 0 0 2 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0
 Kyle Palmieri,NYI,P,0 0 0 0 0 2 0 1 0 0 1 0 0 0 0 1 0 1 2 0 1 0 0
@@ -1385,10 +1391,10 @@ Lane Hutson,MTL,A,0 3 1 0 0 1 1 0 1 0 0 0 1 2 1 2 1 1 0 0 1 3 0 0 0 0 0 0 1 1 0 
 Lane Hutson,MTL,G,0 0 0 0 0 1 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1
 Lane Hutson,MTL,P,0 3 1 0 0 2 2 0 1 0 1 0 1 2 1 2 1 1 0 0 1 3 2 0 0 0 0 0 1 1 0 1 2 3 0 1 1 2 2 1 1
 Lane Hutson,MTL,SOG,0 3 2 4 2 2 3 3 2 0 1 1 1 1 1 3 2 6 2 3 1 0 3 1 5 2 2 4 2 2 1 3 4 1 1 1 1 1 2 4 4
-Lars Eller,FLA,A,0 1 1 1 0 0 1 0 1 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0
-Lars Eller,FLA,G,0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0
-Lars Eller,FLA,P,0 1 1 1 0 0 1 0 1 0 0 1 0 1 1 0 0 0 1 1 0 0 0 0 0 0 0 1 0 0 0 1 1 0 0 0 0
-Lars Eller,FLA,SOG,1 2 2 0 1 0 0 2 0 1 0 2 0 2 3 1 1 1 3 1 1 1 1 0 1 2 2 1 0 1 0 2 1 2 2 0 4
+Lars Eller,FLA,A,0 1 1 1 0 0 1 0 1 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0
+Lars Eller,FLA,G,0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0
+Lars Eller,FLA,P,0 1 1 1 0 0 1 0 1 0 0 1 0 1 1 0 0 0 1 1 0 0 0 0 0 0 0 1 0 0 0 1 1 0 0 0 0 0
+Lars Eller,FLA,SOG,1 2 2 0 1 0 0 2 0 1 0 2 0 2 3 1 1 1 3 1 1 1 1 0 1 2 2 1 0 1 0 2 1 2 2 0 4 2
 Lawson Crouse,UTA,A,1 0 0 0 0 0 0 1 0 1 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 Lawson Crouse,UTA,G,0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 1 1 0 0 0 0 0 0 2 0 0 0 0 0 0 0
 Lawson Crouse,UTA,P,1 0 0 1 0 0 0 1 0 1 0 0 0 1 0 0 0 0 2 0 0 0 0 0 1 1 1 0 0 0 0 0 0 2 0 0 0 0 0 0 0
@@ -1401,22 +1407,22 @@ Leo Carlsson,ANA,A,1 3 2 0 1 0 0 0 2 0 1 1 3 3 0 2 1 0 0 1 0 1 0 0 1 0 0 0 1 1 1
 Leo Carlsson,ANA,G,1 0 0 0 0 1 0 0 0 0 1 1 0 0 1 0 1 0 0 0 0 0 0 1 0 0 0 0 0 2 0 1 0 1 1 0
 Leo Carlsson,ANA,P,2 3 2 0 1 1 0 0 2 0 2 2 3 3 1 2 2 0 0 1 0 1 0 1 1 0 0 0 1 3 1 1 1 1 3 0
 Leo Carlsson,ANA,SOG,1 0 0 1 2 2 1 2 2 1 2 1 5 2 2 3 1 3 2 1 3 2 1 1 0 4 0 2 0 8 2 2 5 2 2 2
-Leon Draisaitl,EDM,A,1 1 0 4 0 1 0 1 0 3 0 1 0 2 2 0 1 1 0 1 1 1 2 0 1 0 0 0 1 0 1 2 1 1 0 1 2 2 1 3 2
-Leon Draisaitl,EDM,G,0 2 1 0 0 1 1 1 2 2 2 0 0 0 0 1 1 2 2 0 0 2 1 0 1 1 0 1 1 1 1 1 0 1 0 0 2 0 1 0 0
-Leon Draisaitl,EDM,P,1 3 1 4 0 2 1 2 2 5 2 1 0 2 2 1 2 3 2 1 1 3 3 0 2 1 0 1 2 1 2 3 1 2 0 1 4 2 2 3 2
-Leon Draisaitl,EDM,SOG,5 5 6 2 3 3 3 1 4 4 7 3 2 2 3 4 6 7 4 4 4 3 2 5 4 2 1 4 2 4 5 3 2 5 3 0 6 5 2 4 4
+Leon Draisaitl,EDM,A,1 1 0 4 0 1 0 1 0 3 0 1 0 2 2 0 1 1 0 1 1 1 2 0 1 0 0 0 1 0 1 2 1 1 0 1 2 2 1 3 2 1
+Leon Draisaitl,EDM,G,0 2 1 0 0 1 1 1 2 2 2 0 0 0 0 1 1 2 2 0 0 2 1 0 1 1 0 1 1 1 1 1 0 1 0 0 2 0 1 0 0 0
+Leon Draisaitl,EDM,P,1 3 1 4 0 2 1 2 2 5 2 1 0 2 2 1 2 3 2 1 1 3 3 0 2 1 0 1 2 1 2 3 1 2 0 1 4 2 2 3 2 1
+Leon Draisaitl,EDM,SOG,5 5 6 2 3 3 3 1 4 4 7 3 2 2 3 4 6 7 4 4 4 3 2 5 4 2 1 4 2 4 5 3 2 5 3 0 6 5 2 4 4 4
 Liam O'Brien,UTA,SOG,1 0 1 2 1 0 0 0 1 1 0 1 0 0 3 0 1 0
-Liam Ohgren,VAN,A,1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 1 0 1 0 0 0 1 0 2 0 0
-Liam Ohgren,VAN,G,0 0 1 0 0 0 0 0 1 0 0 0 1 1 0 1 1 0 0 0 0 0 0 0 0 0 0 1 0 1 1 0 0 0 0 0 0 0 0 1
-Liam Ohgren,VAN,P,1 1 2 0 0 0 0 0 1 0 0 0 1 1 0 1 1 0 0 0 1 0 0 0 0 0 1 1 0 2 1 1 0 0 0 1 0 2 0 1
-Liam Ohgren,VAN,SOG,1 1 3 2 1 1 0 2 1 1 0 1 1 3 3 1 3 0 1 2 1 0 3 5 3 3 2 5 0 4 2 2 1 2 1 1 2 1 4 3
+Liam Ohgren,VAN,A,1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 1 0 1 0 0 0 1 0 2 0 0 0
+Liam Ohgren,VAN,G,0 0 1 0 0 0 0 0 1 0 0 0 1 1 0 1 1 0 0 0 0 0 0 0 0 0 0 1 0 1 1 0 0 0 0 0 0 0 0 1 1
+Liam Ohgren,VAN,P,1 1 2 0 0 0 0 0 1 0 0 0 1 1 0 1 1 0 0 0 1 0 0 0 0 0 1 1 0 2 1 1 0 0 0 1 0 2 0 1 1
+Liam Ohgren,VAN,SOG,1 1 3 2 1 1 0 2 1 1 0 1 1 3 3 1 3 0 1 2 1 0 3 5 3 3 2 5 0 4 2 2 1 2 1 1 2 1 4 3 4
 Lian Bichsel,DAL,A,0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 2 0 0
 Lian Bichsel,DAL,P,0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 2 0 0
 Lian Bichsel,DAL,SOG,0 0 0 0 1 1 1 0 2 1 0 0 1 0 0 2 1 0 2 2 0 1
-Linus Karlsson,VAN,A,1 0 2 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 1
-Linus Karlsson,VAN,G,0 0 0 0 0 1 0 0 0 1 1 0 0 0 0 0 1 0 0 0 0 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0
-Linus Karlsson,VAN,P,1 0 2 1 0 1 0 0 1 1 1 0 0 1 0 0 1 0 0 0 0 2 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 1 0 1
-Linus Karlsson,VAN,SOG,2 1 2 2 2 2 3 2 0 3 2 0 1 6 0 0 1 1 3 0 3 7 1 0 0 2 4 2 0 2 2 1 0 4 2 3 1 2 2 2 0
+Linus Karlsson,VAN,A,1 0 2 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 1 1
+Linus Karlsson,VAN,G,0 0 0 0 0 1 0 0 0 1 1 0 0 0 0 0 1 0 0 0 0 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0
+Linus Karlsson,VAN,P,1 0 2 1 0 1 0 0 1 1 1 0 0 1 0 0 1 0 0 0 0 2 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 1 0 1 1
+Linus Karlsson,VAN,SOG,2 1 2 2 2 2 3 2 0 3 2 0 1 6 0 0 1 1 3 0 3 7 1 0 0 2 4 2 0 2 2 1 0 4 2 3 1 2 2 2 0 0
 Logan Cooley,UTA,A,1 2 0 1 0 1 1 1 0 1 0 0 0 0 1 0 1 0 1 1 1 1 1 1 0 0 0 0 2 1 1 0 0 1 0 1
 Logan Cooley,UTA,G,0 0 0 0 0 0 0 1 0 0 2 0 1 3 1 0 3 0 0 0 1 0 1 0 2 0 1 0 1 0 0 0 1 0 0 1
 Logan Cooley,UTA,P,1 2 0 1 0 1 1 2 0 1 2 0 1 3 2 0 4 0 1 1 2 1 2 1 2 0 1 0 3 1 1 0 1 1 0 2
@@ -1433,12 +1439,12 @@ Logan Stankoven,CAR,A,0 0 0 0 0 1 0 0 1 0 1 0 0 0 0 2 1 0 1 2 0 1 2 1 0 0 0 0 0 
 Logan Stankoven,CAR,G,0 1 0 0 3 0 0 0 0 0 2 1 1 0 1 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 1 0 0
 Logan Stankoven,CAR,P,0 1 0 0 3 1 0 0 1 0 3 1 1 0 1 3 1 1 1 2 0 1 2 1 0 0 0 0 0 0 2 4 0 0 0 1 2 0
 Logan Stankoven,CAR,SOG,0 4 4 1 5 2 3 0 5 3 5 5 5 1 3 3 3 3 0 1 3 1 3 7 0 4 5 5 7 1 1 2 2 4 1 3 1 1
-Logan Stanley,NYI,A,0 2 0 2 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 2 0 0 0 0 1 0 0
-Logan Stanley,NYI,P,0 2 0 2 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 2 0 0 0 0 1 0 0
-Logan Stanley,NYI,SOG,0 1 1 0 2 0 0 1 1 0 1 0 0 0 0 0 0 1 3 1 1 2 4 0 0 1 1 3 2 0 2 1 4 0 1 3
-Louis Crevier,BUF,A,0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0
-Louis Crevier,BUF,P,0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0
-Louis Crevier,BUF,SOG,1 1 2 0 1 2 1 1 0 0 2 1 0 0 2 2 0 0 1 0 0 0 2 1 2 3 0 1
+Logan Stanley,NYI,A,0 2 0 2 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 2 0 0 0 0 1 0 0 0
+Logan Stanley,NYI,P,0 2 0 2 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 2 0 0 0 0 1 0 0 0
+Logan Stanley,NYI,SOG,0 1 1 0 2 0 0 1 1 0 1 0 0 0 0 0 0 1 3 1 1 2 4 0 0 1 1 3 2 0 2 1 4 0 1 3 1
+Louis Crevier,BUF,A,0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0
+Louis Crevier,BUF,P,0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0
+Louis Crevier,BUF,SOG,1 1 2 0 1 2 1 1 0 0 2 1 0 0 2 2 0 0 1 0 0 0 2 1 2 3 0 1 0
 Luca Cagnoni,SJ,A,1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 1 0 0 1 1 0
 Luca Cagnoni,SJ,G,1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0
 Luca Cagnoni,SJ,P,2 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 1 1 0 0 1 1 0
@@ -1463,26 +1469,26 @@ Luke Hughes,NJ,A,0 0 0 1 0 0 0 0 0 0 0 1 0 0 1 1 1 0 0 0 3 0 0 0 0 0 1 0 0 0 1 2
 Luke Hughes,NJ,G,1 0 0 0 0 0 2 0 0 0 0 1 0 1 0 1 0 0 0 0 0 0 1 0 0 2 0 0 0 0 2 1 1 0 0 1 0 0 0 0
 Luke Hughes,NJ,P,1 0 0 1 0 0 2 0 0 0 0 2 0 1 1 2 1 0 0 0 3 0 1 0 0 2 1 0 0 0 3 3 2 0 0 2 0 1 0 0
 Luke Hughes,NJ,SOG,5 3 3 1 4 1 5 2 4 2 2 2 0 2 1 2 1 3 0 3 2 1 5 1 1 2 1 2 2 3 3 4 4 3 2 7 4 1 1 2
-Luke Schenn,VAN,A,0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0
-Luke Schenn,VAN,G,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0
-Luke Schenn,VAN,P,0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 1 1 0 0 0 0
-Luke Schenn,VAN,SOG,2 0 0 0 1 0 2 0 1 0 0 0 1 1 1 1 0 0 1 0 1 2 1 4 2 2 1 0 2
+Luke Schenn,VAN,A,0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0
+Luke Schenn,VAN,G,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0
+Luke Schenn,VAN,P,0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 1 1 0 0 0 0 0
+Luke Schenn,VAN,SOG,2 0 0 0 1 0 2 0 1 0 0 0 1 1 1 1 0 0 1 0 1 2 1 4 2 2 1 0 2 2
 MacKenzie Weegar,UTA,A,0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 1 0 0 0 0 1 0 0 0 3 0 0 0 0 1 0 1 1 0 0 0 0 0 1
 MacKenzie Weegar,UTA,G,0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 MacKenzie Weegar,UTA,P,0 0 0 1 0 0 1 0 0 0 1 1 0 0 0 0 0 1 0 0 0 0 1 0 0 0 3 0 0 0 0 1 0 1 1 0 0 0 0 0 1
 MacKenzie Weegar,UTA,SOG,2 1 0 3 2 2 3 0 1 3 6 1 2 1 0 3 1 2 0 4 0 3 0 1 5 0 4 2 0 1 0 1 2 2 1 2 0 1 4 3 0
-Mackie Samoskevich,SEA,A,0 0 0 0 0 1 0 0 0 0 0 2 1 1 0 1 0 1 1 1 0 1 0 0 0 0 1 1 0
-Mackie Samoskevich,SEA,G,0 2 0 1 0 0 0 0 1 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0
-Mackie Samoskevich,SEA,P,0 2 0 1 0 1 0 0 1 1 0 2 2 1 0 1 0 1 1 1 0 1 0 0 1 0 1 1 0
-Mackie Samoskevich,SEA,SOG,0 3 3 2 1 2 0 1 2 3 2 0 4 4 0 0 1 4 4 2 3 1 1 0 1 0 2 0 1
+Mackie Samoskevich,SEA,A,0 0 0 0 0 1 0 0 0 0 0 2 1 1 0 1 0 1 1 1 0 1 0 0 0 0 1 1 0 0
+Mackie Samoskevich,SEA,G,0 2 0 1 0 0 0 0 1 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0
+Mackie Samoskevich,SEA,P,0 2 0 1 0 1 0 0 1 1 0 2 2 1 0 1 0 1 1 1 0 1 0 0 1 0 1 1 0 0
+Mackie Samoskevich,SEA,SOG,0 3 3 2 1 2 0 1 2 3 2 0 4 4 0 0 1 4 4 2 3 1 1 0 1 0 2 0 1 3
 Macklin Celebrini,SJ,A,3 2 0 1 0 2 0 1 0 1 0 1 0 0 0 0 3 0 1 1 2 0 1 2 0 1 1 0 1 0 2 3 1 3 2 1 1 1 1 1 1
 Macklin Celebrini,SJ,G,0 0 1 1 0 1 0 2 0 0 0 0 0 0 1 1 0 0 1 0 1 0 1 0 0 1 1 1 1 1 0 0 0 0 0 0 0 1 0 1 0
 Macklin Celebrini,SJ,P,3 2 1 2 0 3 0 3 0 1 0 1 0 0 1 1 3 0 2 1 3 0 2 2 0 2 2 1 2 1 2 3 1 3 2 1 1 2 1 2 1
 Macklin Celebrini,SJ,SOG,7 2 2 5 3 7 5 6 2 1 4 6 2 2 5 6 6 6 2 4 5 5 3 1 2 4 6 5 2 3 0 5 2 2 3 3 3 2 4 5 2
-Marat Khusnutdinov,BOS,A,1 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1
-Marat Khusnutdinov,BOS,G,0 0 0 0 0 1 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 1 0 0 0 0 1
-Marat Khusnutdinov,BOS,P,1 0 0 0 0 1 1 0 2 0 0 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 1 1 1 0 0 0 0 2
-Marat Khusnutdinov,BOS,SOG,0 0 1 0 1 3 1 2 2 0 0 2 0 1 1 1 1 2 0 3 0 1 2 1 0 3 1 0 2 4 2 3 3 1 1 0 1 0 1
+Marat Khusnutdinov,BOS,A,1 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0
+Marat Khusnutdinov,BOS,G,0 0 0 0 0 1 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 1 0 0 0 0 1 0
+Marat Khusnutdinov,BOS,P,1 0 0 0 0 1 1 0 2 0 0 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 1 1 1 0 0 0 0 2 0
+Marat Khusnutdinov,BOS,SOG,0 0 1 0 1 3 1 2 2 0 0 2 0 1 1 1 1 2 0 3 0 1 2 1 0 3 1 0 2 4 2 3 3 1 1 0 1 0 1 1
 Marc Gatcomb,VGK,A,1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 1 0 0 0 0 0 0 0 0 0
 Marc Gatcomb,VGK,P,1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 1 0 0 0 0 0 0 0 0 0
 Marc Gatcomb,VGK,SOG,3 1 1 3 1 5 0 1 1 3 1 2 1 2 0 0 0 1 0 1 2 1 0 2 0 1 1 4 2 0 2 1 1 2 1 0 0 1
@@ -1490,10 +1496,10 @@ Marco Kasper,DET,A,0 0 0 0 0 1 1 0 0 0 0 1 0 1 1 0 0 0 0 0 0 0 0
 Marco Kasper,DET,G,0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 0 2 0
 Marco Kasper,DET,P,0 0 1 0 0 1 1 0 0 0 0 1 0 1 1 0 1 0 0 1 0 2 0
 Marco Kasper,DET,SOG,4 1 2 1 4 1 1 2 2 3 2 2 4 1 0 1 2 1 0 2 1 3 1
-Marco Rossi,VAN,A,0 1 0 0 0 0 0 0 0 1 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 1 0 0 2 2 0 0 1 0 0 1 1 0
-Marco Rossi,VAN,G,1 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 1 0 1 0 0 0 1 0 0 0 1 0 0
-Marco Rossi,VAN,P,1 3 0 0 0 0 0 0 0 1 0 0 0 0 1 1 0 0 0 0 0 0 2 0 0 0 2 0 1 2 2 0 1 1 0 0 2 1 0
-Marco Rossi,VAN,SOG,1 4 1 1 3 2 1 2 1 0 0 2 0 4 1 7 1 1 3 0 1 1 3 1 3 2 3 0 3 0 2 0 1 5 0 2 2 0 0
+Marco Rossi,VAN,A,0 1 0 0 0 0 0 0 0 1 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 1 0 0 2 2 0 0 1 0 0 1 1 0 1
+Marco Rossi,VAN,G,1 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 1 0 1 0 0 0 1 0 0 0 1 0 0 0
+Marco Rossi,VAN,P,1 3 0 0 0 0 0 0 0 1 0 0 0 0 1 1 0 0 0 0 0 0 2 0 0 0 2 0 1 2 2 0 1 1 0 0 2 1 0 1
+Marco Rossi,VAN,SOG,1 4 1 1 3 2 1 2 1 0 0 2 0 4 1 7 1 1 3 0 1 1 3 1 3 2 3 0 3 0 2 0 1 5 0 2 2 0 0 2
 Marcus Foligno,MIN,A,0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 2 0 0 0 0 0 0 0
 Marcus Foligno,MIN,G,0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1
 Marcus Foligno,MIN,P,0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 2 0 0 0 0 1 0 1
@@ -1509,10 +1515,10 @@ Mark Jankowski,CAR,A,0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0
 Mark Jankowski,CAR,G,0 0 0 1 1 1 1 1 1 0 1 1 0 0 0 0 2 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0
 Mark Jankowski,CAR,P,0 0 0 2 1 1 1 1 1 0 1 1 0 0 0 0 2 0 1 0 0 0 2 0 0 0 0 0 0 0 0 0 0 1 0
 Mark Jankowski,CAR,SOG,0 0 0 2 2 3 2 2 4 0 2 3 4 1 3 2 6 1 2 0 2 2 3 1 1 0 0 1 2 0 1 0 1 2 2
-Mark Kastelic,BOS,A,0 1 1 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 0
-Mark Kastelic,BOS,G,1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0
-Mark Kastelic,BOS,P,1 1 1 0 1 0 1 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 2 0 1 0 0 0 0 0 0 0 0 1 0
-Mark Kastelic,BOS,SOG,1 1 1 0 1 2 1 0 1 1 4 2 2 1 1 0 1 2 3 3 0 0 1 0 0 0 3 1 1 0 1 2 1 1 2 1 1 0 1
+Mark Kastelic,BOS,A,0 1 1 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 0 0
+Mark Kastelic,BOS,G,1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0
+Mark Kastelic,BOS,P,1 1 1 0 1 0 1 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 2 0 1 0 0 0 0 0 0 0 0 1 0 0
+Mark Kastelic,BOS,SOG,1 1 1 0 1 2 1 0 1 1 4 2 2 1 1 0 1 2 3 3 0 0 1 0 0 0 3 1 1 0 1 2 1 1 2 1 1 0 1 2
 Mark Scheifele,WPG,A,0 0 0 2 1 2 1 0 0 0 0 0 3 1 0 2 1 1 1 1 3 0 3 0 1 1 1 0 1 0 0 1 1 0 0 0 0 1 1 0 0
 Mark Scheifele,WPG,G,0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 1 1 0 2 1 0 0 1 0 1 0 0 0 0 1 0 1 1 1 0 0 0 0 0 0
 Mark Scheifele,WPG,P,0 0 0 2 1 3 1 1 0 0 0 0 3 1 0 2 2 2 1 3 4 0 3 1 1 2 1 0 1 0 1 1 2 1 1 0 0 1 1 0 0
@@ -1521,9 +1527,9 @@ Mark Stone,VGK,A,0 0 1 1 0 2 0 1 0 2 0 0 0 1 0 0 1 0 0 1 0 0 0 1 1 0 0 2 1 1 1 0
 Mark Stone,VGK,G,1 0 0 1 1 0 0 0 3 1 1 0 0 0 1 1 0 0 0 0 0 1 0 0 0 0 0 1 0 1 0 0 1 0 0 1 1
 Mark Stone,VGK,P,1 0 1 2 1 2 0 1 3 3 1 0 0 1 1 1 1 0 0 1 0 1 0 1 1 0 0 3 1 2 1 0 1 0 0 2 1
 Mark Stone,VGK,SOG,1 0 3 4 5 1 2 0 3 1 2 3 1 3 1 2 3 0 2 0 1 3 0 0 2 1 3 1 3 2 1 3 2 0 0 1 3
-Martin Fehervary,WSH,A,0 0 0 0 0 0 0 1 0 1 0 1 0 1 0 0 0 0 0 0 0 1 0 1 0 0 0 0 2 0 0 0 0 1 0 0
-Martin Fehervary,WSH,P,0 0 0 0 0 0 0 1 0 1 0 1 0 1 0 0 0 0 0 0 0 1 0 1 0 0 0 0 2 0 0 0 0 1 0 0
-Martin Fehervary,WSH,SOG,1 0 0 0 0 0 0 1 0 2 1 1 0 0 0 0 0 2 0 0 1 0 0 3 1 0 0 0 1 2 0 1 0 0 0 0
+Martin Fehervary,WSH,A,0 0 0 0 0 0 0 1 0 1 0 1 0 1 0 0 0 0 0 0 0 1 0 1 0 0 0 0 2 0 0 0 0 1 0 0 1
+Martin Fehervary,WSH,P,0 0 0 0 0 0 0 1 0 1 0 1 0 1 0 0 0 0 0 0 0 1 0 1 0 0 0 0 2 0 0 0 0 1 0 0 1
+Martin Fehervary,WSH,SOG,1 0 0 0 0 0 0 1 0 2 1 1 0 0 0 0 0 2 0 0 1 0 0 3 1 0 0 0 1 2 0 1 0 0 0 0 4
 Martin Necas,COL,A,1 1 0 0 1 0 0 3 0 0 2 2 0 1 0 0 1 2 0 0 0 0 2 2 1 0 0 0 0 2 0 0 1 1
 Martin Necas,COL,G,0 2 0 0 0 2 0 0 1 0 1 0 0 1 0 0 0 2 1 0 0 0 0 1 0 0 1 0 0 0 0 0 0 1
 Martin Necas,COL,P,1 3 0 0 1 2 0 3 1 0 3 2 0 2 0 0 1 4 1 0 0 0 2 3 1 0 1 0 0 2 0 0 1 2
@@ -1533,10 +1539,10 @@ Martin Pospisil,CGY,G,0 0 0 0 0 1 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 
 Martin Pospisil,CGY,P,0 0 0 0 0 1 1 0 0 0 2 0 1 1 0 0 0 1 0 1 0 2 0 0 0 1 0 1 0 1 0 0 1 1 0 0 1
 Martin Pospisil,CGY,SOG,2 2 1 2 2 4 1 1 0 1 2 3 1 2 0 1 0 3 0 1 1 5 0 1 0 0 3 1 2 1 2 1 1 4 1 2 1
 Mason Appleton,DET,SOG,1 0 1 1 2 3 0 0
-Mason Lohrei,BOS,A,1 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 1 1 1 1 1 0 0 0 0 1 0 0 0 0 0 0
-Mason Lohrei,BOS,G,0 0 0 0 1 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0
-Mason Lohrei,BOS,P,1 1 0 0 1 1 1 0 0 0 0 0 0 0 1 0 0 0 0 0 2 0 1 1 1 1 2 0 0 0 0 1 0 0 0 0 0 0
-Mason Lohrei,BOS,SOG,0 0 0 2 2 1 1 0 3 0 2 1 0 1 1 2 0 1 0 2 0 0 4 3 2 1 2 2 1 1 0 2 2 0 1 0 1 1
+Mason Lohrei,BOS,A,1 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 1 1 1 1 1 0 0 0 0 1 0 0 0 0 0 0 0
+Mason Lohrei,BOS,G,0 0 0 0 1 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0
+Mason Lohrei,BOS,P,1 1 0 0 1 1 1 0 0 0 0 0 0 0 1 0 0 0 0 0 2 0 1 1 1 1 2 0 0 0 0 1 0 0 0 0 0 0 0
+Mason Lohrei,BOS,SOG,0 0 0 2 2 1 1 0 3 0 2 1 0 1 1 2 0 1 0 2 0 0 4 3 2 1 2 2 1 1 0 2 2 0 1 0 1 1 2
 Mason Marchment,SJ,A,0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 1 0 0 1 1 1 0 1 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0
 Mason Marchment,SJ,G,1 0 0 0 0 0 1 0 1 0 0 0 0 1 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 1 2 0 0 0 0 0 0 0 1 0
 Mason Marchment,SJ,P,1 0 0 0 0 0 1 0 1 0 0 1 0 2 0 0 0 0 1 0 1 1 1 2 0 1 0 0 1 0 1 2 0 0 0 1 0 0 0 1 0
@@ -1545,26 +1551,26 @@ Mason McTavish,STL,A,0 0 0 1 1 1 0 1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 0 0 0 0 0 1
 Mason McTavish,STL,G,1 0 1 0 0 2 1 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 1 0 0 2 0 0 0 0 1
 Mason McTavish,STL,P,1 0 1 1 1 3 1 1 0 1 0 0 0 0 0 2 0 0 0 0 0 0 1 1 1 0 0 0 0 1 0 0 1 0 0 2 1 1 0 0 1
 Mason McTavish,STL,SOG,3 3 2 5 4 6 4 2 0 2 0 5 5 1 1 4 0 1 4 1 0 1 1 0 3 1 1 3 2 3 0 4 2 0 1 3 3 1 4 1 3
-Mathew Barzal,NYI,A,1 2 0 0 0 0 0 1 0 0 1 0 1 0 1 0 0 2 0 1 0
-Mathew Barzal,NYI,G,0 0 0 0 1 0 0 0 1 0 1 0 0 0 0 0 1 0 0 0 0
-Mathew Barzal,NYI,P,1 2 0 0 1 0 0 1 1 0 2 0 1 0 1 0 1 2 0 1 0
-Mathew Barzal,NYI,SOG,4 2 4 1 2 3 2 3 3 0 2 2 5 4 0 2 1 3 1 3 2
-Mathieu Joseph,EDM,A,0 1 0 0 1 0 1 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 1 1 0 0 0 0 0 1 0 0 0 0 0 1 0 0
-Mathieu Joseph,EDM,G,0 0 0 0 0 0 0 1 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 1 0 0 0 0 1 0 0 0
-Mathieu Joseph,EDM,P,0 1 0 0 1 0 1 1 1 0 0 0 1 1 0 0 0 1 0 0 0 0 0 0 1 1 1 0 0 0 0 1 2 0 0 0 0 1 1 0 0
-Mathieu Joseph,EDM,SOG,0 2 1 0 1 3 0 2 1 1 0 0 2 1 0 0 0 1 1 0 2 0 1 1 1 1 0 0 1 0 1 1 3 0 1 0 0 2 1 0 0
+Mathew Barzal,NYI,A,1 2 0 0 0 0 0 1 0 0 1 0 1 0 1 0 0 2 0 1 0 0
+Mathew Barzal,NYI,G,0 0 0 0 1 0 0 0 1 0 1 0 0 0 0 0 1 0 0 0 0 0
+Mathew Barzal,NYI,P,1 2 0 0 1 0 0 1 1 0 2 0 1 0 1 0 1 2 0 1 0 0
+Mathew Barzal,NYI,SOG,4 2 4 1 2 3 2 3 3 0 2 2 5 4 0 2 1 3 1 3 2 0
+Mathieu Joseph,EDM,A,0 1 0 0 1 0 1 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 1 1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0
+Mathieu Joseph,EDM,G,0 0 0 0 0 0 0 1 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 1 0 0 0 0 1 0 0 0 0
+Mathieu Joseph,EDM,P,0 1 0 0 1 0 1 1 1 0 0 0 1 1 0 0 0 1 0 0 0 0 0 0 1 1 1 0 0 0 0 1 2 0 0 0 0 1 1 0 0 0
+Mathieu Joseph,EDM,SOG,0 2 1 0 1 3 0 2 1 1 0 0 2 1 0 0 0 1 1 0 2 0 1 1 1 1 0 0 1 0 1 1 3 0 1 0 0 2 1 0 0 0
 Mathieu Olivier,CBJ,A,0 0 0 0 0 0 0 0 0 1 0 0 2 0 0 0 0 0 0 0 0 0
 Mathieu Olivier,CBJ,G,1 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0
 Mathieu Olivier,CBJ,P,1 0 1 0 0 0 0 0 0 1 0 0 3 0 0 0 0 0 0 0 0 0
 Mathieu Olivier,CBJ,SOG,3 1 5 0 0 3 0 2 1 1 3 1 2 4 3 2 1 1 0 1 2 0
-Matias Maccelli,NYI,A,0 0 1 1 1 1 0 0 1 2 1 0 1 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0
-Matias Maccelli,NYI,G,0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 0 0 0 1 0
-Matias Maccelli,NYI,P,0 0 1 1 1 2 1 0 1 2 1 0 1 0 0 0 1 0 1 1 0 0 0 0 1 0 0 0 1 0
-Matias Maccelli,NYI,SOG,1 2 1 2 0 5 2 0 1 2 2 1 0 3 1 2 4 0 2 1 0 1 0 2 2 1 1 1 4 1
-Mats Zuccarello,LA,A,0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 1 1 0 1
-Mats Zuccarello,LA,G,0 0 0 0 0 0 0 0 1 1 0 1 0 2 0 0 0 0 0 0 0 0 0 0 1 0 0 0
-Mats Zuccarello,LA,P,0 1 0 0 0 0 0 0 1 1 0 1 0 2 0 0 1 0 1 0 0 0 0 0 2 1 0 1
-Mats Zuccarello,LA,SOG,0 1 0 3 0 0 1 1 5 2 2 3 0 2 2 0 0 1 0 1 0 2 2 2 1 2 2 0
+Matias Maccelli,NYI,A,0 0 1 1 1 1 0 0 1 2 1 0 1 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0
+Matias Maccelli,NYI,G,0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 0 0 0 1 0 0
+Matias Maccelli,NYI,P,0 0 1 1 1 2 1 0 1 2 1 0 1 0 0 0 1 0 1 1 0 0 0 0 1 0 0 0 1 0 0
+Matias Maccelli,NYI,SOG,1 2 1 2 0 5 2 0 1 2 2 1 0 3 1 2 4 0 2 1 0 1 0 2 2 1 1 1 4 1 0
+Mats Zuccarello,LA,A,0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 1 1 0 1 0
+Mats Zuccarello,LA,G,0 0 0 0 0 0 0 0 1 1 0 1 0 2 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0
+Mats Zuccarello,LA,P,0 1 0 0 0 0 0 0 1 1 0 1 0 2 0 0 1 0 1 0 0 0 0 0 2 1 0 1 0
+Mats Zuccarello,LA,SOG,0 1 0 3 0 0 1 1 5 2 2 3 0 2 2 0 0 1 0 1 0 2 2 2 1 2 2 0 2
 Matt Boldy,MIN,A,0 0 0 0 1 0 0 1 0 2 0 1 1 1 0 1 1 1 0 1 0 0 1 2 1 3 0 1 0 1 0 1 0 1 0 1 1 2 0 0 1
 Matt Boldy,MIN,G,0 0 0 0 1 1 0 3 0 0 0 0 0 0 1 0 1 0 0 0 3 0 2 1 1 0 0 0 0 1 1 0 0 0 0 0 1 0 0 1 1
 Matt Boldy,MIN,P,0 0 0 0 2 1 0 4 0 2 0 1 1 1 1 1 2 1 0 1 3 0 3 3 2 3 0 1 0 2 1 1 0 1 0 1 2 2 0 1 2
@@ -1577,11 +1583,11 @@ Matt Kiersted,MIN,A,0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 1 2
 Matt Kiersted,MIN,P,0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 1 0 0 1 2
 Matt Kiersted,MIN,SOG,0 3 0 5 0 0 0 0 0 2 2 0 0 3 1 0 3 0 0 0 1 2 3 1 2 2 0
 Matt Rempe,NYR,SOG,1 0 1 0 1 1 0 0 1 1 0 1 0 0 0 0 0 0
-Matt Roy,WSH,A,0 0 0 0 1 0 0 0 0 0 0 0 1 0 1 1 0 1 1 0 1 0 0 0 0 0 1 0 0 1
-Matt Roy,WSH,G,0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0
-Matt Roy,WSH,P,0 0 0 0 1 0 0 0 0 1 0 0 1 0 1 2 0 1 1 0 1 0 1 0 0 0 1 0 0 1
-Matt Roy,WSH,SOG,0 0 2 0 1 2 0 2 1 3 1 2 1 4 1 2 1 3 1 3 1 0 3 0 1 2 1 1 1 1
-Matt Savoie,EDM,SOG,1 0 0 1 2
+Matt Roy,WSH,A,0 0 0 0 1 0 0 0 0 0 0 0 1 0 1 1 0 1 1 0 1 0 0 0 0 0 1 0 0 1 0
+Matt Roy,WSH,G,0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0
+Matt Roy,WSH,P,0 0 0 0 1 0 0 0 0 1 0 0 1 0 1 2 0 1 1 0 1 0 1 0 0 0 1 0 0 1 0
+Matt Roy,WSH,SOG,0 0 2 0 1 2 0 2 1 3 1 2 1 4 1 2 1 3 1 3 1 0 3 0 1 2 1 1 1 1 2
+Matt Savoie,EDM,SOG,1 0 0 1 2 0
 Matthew Kessel,NYI,A,1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 2 1 0 0 0 1 0 0 0 0 0 0 1
 Matthew Kessel,NYI,P,1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 2 1 0 0 0 1 0 1 0 0 0 0 1
 Matthew Kessel,NYI,SOG,1 1 0 1 3 2 0 1 0 0 1 0 1 1 1 1 1 0 0 2 0 0 3 2 0 0 2 1
@@ -1589,35 +1595,35 @@ Matthew Knies,CBJ,A,1 1 0 0 0 0 0 0 0 1 0 0 0 1 1 0 0 0 0 2 1 0 0 0 1 0 0 1 0 0 
 Matthew Knies,CBJ,G,2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 1 1 0 0 0 1 1 0 0 0 1 0 0 1 0 0 1 0 2 0
 Matthew Knies,CBJ,P,3 1 0 0 0 0 0 0 0 1 0 0 0 1 1 0 1 1 0 3 2 0 0 0 2 1 0 1 0 1 1 0 1 0 1 1 3 2 0
 Matthew Knies,CBJ,SOG,4 1 3 0 1 2 1 3 2 1 1 0 0 1 1 2 3 3 2 4 5 2 3 0 2 2 1 1 2 5 0 0 3 1 2 1 1 3 2
-Matthew Poitras,BOS,A,0 1 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 1
-Matthew Poitras,BOS,G,0 1 0 1 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 1 0 0 0 0 0 1
-Matthew Poitras,BOS,P,0 2 0 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 0 0 1 0 0 0 0 1 2
-Matthew Poitras,BOS,SOG,0 2 1 3 2 0 2 2 1 0 1 0 1 2 1 5 0 0 0 3 1 1 1 3 0 0 2 1 2 0 2 1 2
+Matthew Poitras,BOS,A,0 1 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 1 0
+Matthew Poitras,BOS,G,0 1 0 1 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 1 0 0 0 0 0 1 0
+Matthew Poitras,BOS,P,0 2 0 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 0 0 1 0 0 0 0 1 2 0
+Matthew Poitras,BOS,SOG,0 2 1 3 2 0 2 2 1 0 1 0 1 2 1 5 0 0 0 3 1 1 1 3 0 0 2 1 2 0 2 1 2 0
 Matthew Robertson,NYR,SOG,0 1 0 1 0 0 1 1 3 2 0 0 2 0 0 0
-Matthew Schaefer,NYI,A,0 2 0 1 1 2 0 1 1 0 0 1 1 0 1 0 1 0 3 0 0 2 0 0 0 0 0 0 0 0 0 0 2 1 2 0 0 1 0
-Matthew Schaefer,NYI,G,0 0 0 0 0 0 0 0 0 1 1 0 2 0 0 1 0 1 0 3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 2 0 0
-Matthew Schaefer,NYI,P,0 2 0 1 1 2 0 1 1 1 1 1 3 0 1 1 1 1 3 3 0 2 0 0 0 0 0 0 0 0 0 0 2 1 2 2 2 1 0
-Matthew Schaefer,NYI,SOG,3 2 2 4 8 4 3 5 1 9 1 2 6 2 2 3 5 3 0 9 4 2 1 5 1 2 2 0 6 5 3 5 3 4 5 4 7 3 5
-Matthew Tkachuk,FLA,A,0 0 1 0 0 1 5 1 3 1 0 0 4 0 1 1 3 1 1 1 1 0 0 0 1 2 0 1 1 0 2 0 0 1 1 3 0
-Matthew Tkachuk,FLA,G,0 1 0 1 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 2 0 0 0 0 0 0 0 1 0 0 1 1 0 0
-Matthew Tkachuk,FLA,P,0 1 1 1 1 1 5 1 3 1 0 1 4 0 1 1 3 1 1 1 1 1 2 0 1 2 0 1 1 0 3 0 0 2 2 3 0
-Matthew Tkachuk,FLA,SOG,2 2 1 2 4 2 1 1 4 3 1 3 1 2 1 3 3 5 0 0 3 3 4 7 2 3 0 2 2 2 3 4 0 3 5 4 3
-Matthew Wood,SEA,A,0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 1 1 1 0 0 0 0 0 1 2 0 0 0 0 0 0 0 0 0
-Matthew Wood,SEA,G,0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 0 1 0 1 1 0 0 1 0 0
-Matthew Wood,SEA,P,0 0 1 1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 1 1 1 0 0 1 0 0 2 2 1 0 1 1 0 0 1 0 0
-Matthew Wood,SEA,SOG,0 3 1 1 4 0 3 0 1 3 3 0 0 1 1 1 0 1 2 3 3 2 0 1 1 1 1 1 3 0 2 2 1 2 1 1 0
-Mattias Ekholm,EDM,A,0 0 0 1 0 0 0 1 0 0 0 1 0 1 1 0 1 1 0 0 1 0 0 0 0 1 1 1 0 1 1 0 0 0 0 0 1 0 0
-Mattias Ekholm,EDM,G,0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0
-Mattias Ekholm,EDM,P,0 0 0 1 1 0 0 1 0 0 1 1 0 1 1 1 1 1 0 0 1 0 0 0 0 1 1 1 0 2 1 0 0 0 0 0 1 0 0
-Mattias Ekholm,EDM,SOG,2 0 0 1 2 0 2 1 1 0 3 0 1 3 1 1 2 2 0 0 2 2 1 1 1 1 3 3 3 2 3 3 3 4 2 3 1 1 0
+Matthew Schaefer,NYI,A,0 2 0 1 1 2 0 1 1 0 0 1 1 0 1 0 1 0 3 0 0 2 0 0 0 0 0 0 0 0 0 0 2 1 2 0 0 1 0 1
+Matthew Schaefer,NYI,G,0 0 0 0 0 0 0 0 0 1 1 0 2 0 0 1 0 1 0 3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 2 0 0 0
+Matthew Schaefer,NYI,P,0 2 0 1 1 2 0 1 1 1 1 1 3 0 1 1 1 1 3 3 0 2 0 0 0 0 0 0 0 0 0 0 2 1 2 2 2 1 0 1
+Matthew Schaefer,NYI,SOG,3 2 2 4 8 4 3 5 1 9 1 2 6 2 2 3 5 3 0 9 4 2 1 5 1 2 2 0 6 5 3 5 3 4 5 4 7 3 5 4
+Matthew Tkachuk,FLA,A,0 0 1 0 0 1 5 1 3 1 0 0 4 0 1 1 3 1 1 1 1 0 0 0 1 2 0 1 1 0 2 0 0 1 1 3 0 0
+Matthew Tkachuk,FLA,G,0 1 0 1 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 2 0 0 0 0 0 0 0 1 0 0 1 1 0 0 1
+Matthew Tkachuk,FLA,P,0 1 1 1 1 1 5 1 3 1 0 1 4 0 1 1 3 1 1 1 1 1 2 0 1 2 0 1 1 0 3 0 0 2 2 3 0 1
+Matthew Tkachuk,FLA,SOG,2 2 1 2 4 2 1 1 4 3 1 3 1 2 1 3 3 5 0 0 3 3 4 7 2 3 0 2 2 2 3 4 0 3 5 4 3 2
+Matthew Wood,SEA,A,0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 1 1 1 0 0 0 0 0 1 2 0 0 0 0 0 0 0 0 0 0
+Matthew Wood,SEA,G,0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 0 1 0 1 1 0 0 1 0 0 1
+Matthew Wood,SEA,P,0 0 1 1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 1 1 1 0 0 1 0 0 2 2 1 0 1 1 0 0 1 0 0 1
+Matthew Wood,SEA,SOG,0 3 1 1 4 0 3 0 1 3 3 0 0 1 1 1 0 1 2 3 3 2 0 1 1 1 1 1 3 0 2 2 1 2 1 1 0 3
+Mattias Ekholm,EDM,A,0 0 0 1 0 0 0 1 0 0 0 1 0 1 1 0 1 1 0 0 1 0 0 0 0 1 1 1 0 1 1 0 0 0 0 0 1 0 0 0
+Mattias Ekholm,EDM,G,0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0
+Mattias Ekholm,EDM,P,0 0 0 1 1 0 0 1 0 0 1 1 0 1 1 1 1 1 0 0 1 0 0 0 0 1 1 1 0 2 1 0 0 0 0 0 1 0 0 0
+Mattias Ekholm,EDM,SOG,2 0 0 1 2 0 2 1 1 0 3 0 1 3 1 1 2 2 0 0 2 2 1 1 1 1 3 3 3 2 3 3 3 4 2 3 1 1 0 3
 Mattias Samuelsson,BUF,A,0 1 0 0 0 0 2 1 1 0 0 0 1 1 0 0 1 1 0 0 0 0 1 0 0 1 0 0
 Mattias Samuelsson,BUF,G,1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 2
 Mattias Samuelsson,BUF,P,1 1 0 0 0 0 2 2 1 0 0 0 1 1 0 0 1 1 0 0 1 0 1 0 0 1 0 2
 Mattias Samuelsson,BUF,SOG,1 1 2 1 1 2 0 3 2 0 1 3 3 1 0 1 4 0 0 2 2 0 0 0 4 4 1 4
-Matty Beniers,SEA,A,1 0 1 0 0 0 0 0 0 0 0 0 2 0 0 1 0 0 1 0 0 1 2 0 1 1 0 0 0 0 0 2 1 2 0 0 1
-Matty Beniers,SEA,G,1 0 0 0 0 0 0 1 0 0 1 0 0 0 1 0 0 1 1 1 0 0 0 0 0 0 0 1 1 0 0 2 0 1 1 0 0
-Matty Beniers,SEA,P,2 0 1 0 0 0 0 1 0 0 1 0 2 0 1 1 0 1 2 1 0 1 2 0 1 1 0 1 1 0 0 4 1 3 1 0 1
-Matty Beniers,SEA,SOG,1 1 0 0 2 1 3 2 0 2 1 0 0 1 1 2 1 2 7 3 1 6 5 2 5 1 3 2 2 0 1 2 3 2 2 3 1
+Matty Beniers,SEA,A,1 0 1 0 0 0 0 0 0 0 0 0 2 0 0 1 0 0 1 0 0 1 2 0 1 1 0 0 0 0 0 2 1 2 0 0 1 0
+Matty Beniers,SEA,G,1 0 0 0 0 0 0 1 0 0 1 0 0 0 1 0 0 1 1 1 0 0 0 0 0 0 0 1 1 0 0 2 0 1 1 0 0 0
+Matty Beniers,SEA,P,2 0 1 0 0 0 0 1 0 0 1 0 2 0 1 1 0 1 2 1 0 1 2 0 1 1 0 1 1 0 0 4 1 3 1 0 1 0
+Matty Beniers,SEA,SOG,1 1 0 0 2 1 3 2 0 2 1 0 0 1 1 2 1 2 7 3 1 6 5 2 5 1 3 2 2 0 1 2 3 2 2 3 1 2
 Matvei Gridin,CGY,A,0 0 1 0 0 0 1 0 0 1 1 0 1 0 0 0 0 1 0 0 1 0 0 1 0 0 0 0 0 0 1 2 0 0 1 1 0 0 1 2
 Matvei Gridin,CGY,G,0 0 0 0 0 0 0 1 0 1 2 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 1
 Matvei Gridin,CGY,P,0 0 1 0 0 0 1 1 0 2 3 0 2 0 0 0 0 1 0 1 1 0 0 1 0 0 0 0 0 0 1 2 0 0 1 1 1 1 1 3
@@ -1729,14 +1735,14 @@ Morgan Frost,CGY,A,0 0 0 0 0 0 1 1 1 1 0 0 1 0 0 1 2 0 0 0 0 0 1 0 0 1 0 0 0 0 0
 Morgan Frost,CGY,G,0 0 1 0 1 0 0 1 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0
 Morgan Frost,CGY,P,0 0 1 0 1 0 1 2 1 1 0 0 2 0 0 1 2 0 0 1 0 0 1 0 0 1 0 0 0 0 0 1 0 0 0 0 1 1 1
 Morgan Frost,CGY,SOG,2 3 3 1 1 2 2 3 4 0 2 1 1 1 1 2 1 1 0 1 0 0 2 1 1 1 3 1 2 2 3 1 3 1 3 1 0 0 2
-Morgan Geekie,BOS,A,0 1 0 0 2 0 2 1 1 0 0 1 0 0 0 0 1 0 0 1 0 2 3 0 0 1 1 1 0 1 1 0 0 0 1 0 0 1 0
-Morgan Geekie,BOS,G,0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 1 1 1 0 0 0 0 0 1 0 1 0 2 0 1 1 0 0 1 0 0 0 0 0
-Morgan Geekie,BOS,P,0 1 0 0 3 0 2 1 1 0 0 1 0 0 1 1 2 1 0 1 0 2 3 1 0 2 1 3 0 2 2 0 0 1 1 0 0 1 0
-Morgan Geekie,BOS,SOG,1 0 1 3 1 1 0 1 1 1 2 0 2 3 3 2 2 5 0 0 3 2 3 2 3 4 1 3 1 3 4 3 4 6 3 2 1 1 0
-Morgan Rielly,TOR,A,1 1 1 0 0 1 0 0 0 0 3 1 1 1 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 1 0 0
-Morgan Rielly,TOR,G,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0 1 0 0 0 0 0 0 0 0
-Morgan Rielly,TOR,P,1 1 1 0 0 1 0 0 0 0 3 1 1 1 0 1 1 0 0 0 0 0 2 0 0 0 0 0 1 1 1 0 0 0 1 0 0
-Morgan Rielly,TOR,SOG,1 1 1 2 1 0 1 3 1 3 0 3 0 1 0 2 1 0 0 1 2 1 3 0 0 2 0 3 1 1 0 0 1 0 2 0 3
+Morgan Geekie,BOS,A,0 1 0 0 2 0 2 1 1 0 0 1 0 0 0 0 1 0 0 1 0 2 3 0 0 1 1 1 0 1 1 0 0 0 1 0 0 1 0 0
+Morgan Geekie,BOS,G,0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 1 1 1 0 0 0 0 0 1 0 1 0 2 0 1 1 0 0 1 0 0 0 0 0 0
+Morgan Geekie,BOS,P,0 1 0 0 3 0 2 1 1 0 0 1 0 0 1 1 2 1 0 1 0 2 3 1 0 2 1 3 0 2 2 0 0 1 1 0 0 1 0 0
+Morgan Geekie,BOS,SOG,1 0 1 3 1 1 0 1 1 1 2 0 2 3 3 2 2 5 0 0 3 2 3 2 3 4 1 3 1 3 4 3 4 6 3 2 1 1 0 1
+Morgan Rielly,TOR,A,1 1 1 0 0 1 0 0 0 0 3 1 1 1 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 1 0 0 1
+Morgan Rielly,TOR,G,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0
+Morgan Rielly,TOR,P,1 1 1 0 0 1 0 0 0 0 3 1 1 1 0 1 1 0 0 0 0 0 2 0 0 0 0 0 1 1 1 0 0 0 1 0 0 1
+Morgan Rielly,TOR,SOG,1 1 1 2 1 0 1 3 1 3 0 3 0 1 0 2 1 0 0 1 2 1 3 0 0 2 0 3 1 1 0 0 1 0 2 0 3 4
 Moritz Seider,DET,A,0 1 0 1 0 1 0 2 0 0 0 1 1 1 2 0 0 0 0 2 0 0 0 2 1 0 0 0 1 0 2 1 0 0 0 1 1 0 1 1
 Moritz Seider,DET,P,0 1 0 1 0 1 0 2 0 0 0 1 1 1 2 0 0 0 1 2 0 0 0 2 1 0 0 0 1 0 2 1 0 0 0 1 1 0 1 1
 Moritz Seider,DET,SOG,2 3 3 1 0 2 2 2 2 0 3 3 3 1 2 1 2 0 6 2 0 0 1 1 1 2 3 4 2 4 5 6 1 3 6 2 1 0 1 2
@@ -1777,10 +1783,10 @@ Nick Foligno,MIN,SOG,2 1 0 0 0 0 0 0 0 3 0 0 0 0 0 2 0 0 0 0 1 1 0 2 1
 Nick Lardis,CHI,A,0 0 1 1 0 0
 Nick Lardis,CHI,P,0 0 1 1 0 0
 Nick Lardis,CHI,SOG,2 0 1 0 1 2
-Nick Paul,TOR,A,0 1 0 0 0 2 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 2 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0
-Nick Paul,TOR,G,0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 1
-Nick Paul,TOR,P,0 1 0 0 1 2 0 0 0 1 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 2 0 0 1 0 1 0 1 0 0 0 0 0 0 0 1
-Nick Paul,TOR,SOG,0 1 2 2 2 0 0 1 0 1 2 1 1 1 0 2 0 1 2 2 0 2 3 1 2 2 1 1 3 2 2 2 1 0 1 1 3 3 1 1 1
+Nick Paul,TOR,A,0 1 0 0 0 2 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 2 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0
+Nick Paul,TOR,G,0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 1 0
+Nick Paul,TOR,P,0 1 0 0 1 2 0 0 0 1 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 2 0 0 1 0 1 0 1 0 0 0 0 0 0 0 1 0
+Nick Paul,TOR,SOG,0 1 2 2 2 0 0 1 0 1 2 1 1 1 0 2 0 1 2 2 0 2 3 1 2 2 1 1 3 2 2 2 1 0 1 1 3 3 1 1 1 0
 Nick Perbix,NSH,A,0 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1
 Nick Perbix,NSH,G,0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 Nick Perbix,NSH,P,0 0 0 0 0 0 0 0 0 0 0 0 2 1 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1
@@ -1830,10 +1836,10 @@ Nikita Nesterenko,ANA,SOG,0 0 1 2 3 2 2 1 1 1 0 2 2 0 1 0 0 2 0 0 3 2 3 0 0 3 0 
 Nikita Zadorov,BOS,A,0 2 0 0 0 0 1 0 1 0 0 0 0 0 1 0 0 1 1 0 0 0 0 0 1 1 0 0 0
 Nikita Zadorov,BOS,P,0 2 0 0 0 0 1 0 1 0 0 0 0 0 1 0 0 1 1 0 0 0 0 0 1 1 0 0 0
 Nikita Zadorov,BOS,SOG,1 0 2 1 1 4 1 0 1 1 0 0 1 0 1 0 0 2 0 2 1 1 0 2 3 0 1 0 0
-Niko Mikkola,FLA,A,0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 1 0 0 1 0 1 0 0 0 0 0 0 0 0 0
-Niko Mikkola,FLA,G,0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1
-Niko Mikkola,FLA,P,0 0 0 0 0 0 0 0 2 0 0 0 2 0 0 0 0 0 0 1 0 0 0 0 2 0 0 1 0 1 0 0 0 0 0 0 0 0 1
-Niko Mikkola,FLA,SOG,4 2 1 2 0 0 0 1 3 2 0 2 3 1 1 1 0 0 2 1 2 0 0 1 3 2 0 1 1 0 0 0 0 2 0 0 2 0 2
+Niko Mikkola,FLA,A,0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 1 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0
+Niko Mikkola,FLA,G,0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0
+Niko Mikkola,FLA,P,0 0 0 0 0 0 0 0 2 0 0 0 2 0 0 0 0 0 0 1 0 0 0 0 2 0 0 1 0 1 0 0 0 0 0 0 0 0 1 0
+Niko Mikkola,FLA,SOG,4 2 1 2 0 0 0 1 3 2 0 2 3 1 1 1 0 0 2 1 2 0 0 1 3 2 0 1 1 0 0 0 0 2 0 0 2 0 2 1
 Nikolaj Ehlers,CAR,A,0 0 1 1 0 1 0 1 0 0 1 1 0 1 1 2 0 0 1 1 3 0 1 0 0 0 1 0 1 1 2
 Nikolaj Ehlers,CAR,G,0 0 0 0 0 0 0 0 1 0 2 0 1 0 0 0 0 0 0 1 0 1 0 0 1 0 0 0 1 0 0
 Nikolaj Ehlers,CAR,P,0 0 1 1 0 1 0 1 1 0 3 1 1 1 1 2 0 0 1 2 3 1 1 0 1 0 1 0 2 1 2
@@ -1883,10 +1889,10 @@ Noel Acciari,PHI,SOG,1 0 1 0 0 0 0 1 1 2 4 0 1 1 0 2 1 2 2 1 2 1 1 0 0 0 1 1 1 0
 Nolan Allan,SJ,G,0 1 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0
 Nolan Allan,SJ,P,0 1 0 0 0 1 0 1 0 0 1 0 0 0 0 0 0
 Nolan Allan,SJ,SOG,1 2 0 0 2 3 0 0 1 1 1 1 1 2 0 0 2
-Olen Zellweger,BUF,A,0 0 0 0 1 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 1 1 0 0 0 0 0 0 0 2 1
-Olen Zellweger,BUF,G,0 0 0 0 0 2 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0
-Olen Zellweger,BUF,P,0 0 0 0 1 2 0 0 0 1 1 1 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 1 1 0 0 0 0 0 0 1 2 1
-Olen Zellweger,BUF,SOG,1 0 0 0 6 4 6 3 2 2 2 0 1 1 0 2 1 1 1 1 1 0 1 1 0 0 1 1 4 1 1 1 0 3 2 2 1 2
+Olen Zellweger,BUF,A,0 0 0 0 1 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 1 1 0 0 0 0 0 0 0 2 1 0
+Olen Zellweger,BUF,G,0 0 0 0 0 2 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0
+Olen Zellweger,BUF,P,0 0 0 0 1 2 0 0 0 1 1 1 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 1 1 0 0 0 0 0 0 1 2 1 0
+Olen Zellweger,BUF,SOG,1 0 0 0 6 4 6 3 2 2 2 0 1 1 0 2 1 1 1 1 1 0 1 1 0 0 1 1 4 1 1 1 0 3 2 2 1 2 2
 Oliver Bjorkstrand,NYR,A,0 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 1 0 0 0 0
 Oliver Bjorkstrand,NYR,G,0 0 0 0 2 0 0 0 0 0 2 1 0 0 0 1 0 0 0 0 1 0
 Oliver Bjorkstrand,NYR,P,0 1 0 0 2 0 0 0 0 0 2 1 1 0 0 1 1 1 0 0 1 0
@@ -1894,9 +1900,9 @@ Oliver Bjorkstrand,NYR,SOG,4 1 0 0 3 1 1 0 3 1 3 2 0 1 1 3 3 0 2 0 1 0
 Oliver Bonk,PHI,A,0 1 0 0 1 2 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0
 Oliver Bonk,PHI,P,0 1 0 0 1 2 0 1 0 1 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0
 Oliver Bonk,PHI,SOG,2 1 2 0 0 0 2 2 1 2 1 1 1 0 1 1 3 2 0 0 1 0 0 1 0 0 0 2
-Oliver Ekman-Larsson,TOR,A,0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0 1
-Oliver Ekman-Larsson,TOR,P,0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0 1
-Oliver Ekman-Larsson,TOR,SOG,1 2 0 0 0 0 0 0 0 1 1 1 2 3 0 0 3 0 0 1 6 2 1 0 1 1 0 0 0 0 1 1 2 0 0 0
+Oliver Ekman-Larsson,TOR,A,0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0 1 0
+Oliver Ekman-Larsson,TOR,P,0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0 1 0
+Oliver Ekman-Larsson,TOR,SOG,1 2 0 0 0 0 0 0 0 1 1 1 2 3 0 0 3 0 0 1 6 2 1 0 1 1 0 0 0 0 1 1 2 0 0 0 1
 Oliver Kapanen,MTL,A,0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 2 0 0 1 1 0 1 0
 Oliver Kapanen,MTL,G,0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 2 0 0 1 0 1 1 0 0 1 0 0
 Oliver Kapanen,MTL,P,0 0 0 0 0 0 1 0 0 1 0 0 0 0 1 0 1 0 0 0 0 0 2 0 0 1 2 1 1 1 1 1 1 0
@@ -1908,10 +1914,10 @@ Oliver Moore,CHI,SOG,2 2 1 0 1 2 0 3 2 0 3 3 2 3 2 3 0 1 1 2 0 0 1 0 2 3 0 0 1 0
 Olli Maatta,MIN,A,1 0 0 0 1 0 0 0 0 0 0 0 1 0 1 0 0 1 0 0 0 0 0 0 0
 Olli Maatta,MIN,P,1 0 0 0 1 0 0 1 0 0 0 0 1 0 1 0 0 1 0 0 0 0 0 0 0
 Olli Maatta,MIN,SOG,0 1 0 0 2 0 0 1 0 1 1 1 2 0 0 1 0 0 0 1 1 0 1 0 0
-Ondrej Palat,NYI,A,0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 1 1 0 0
-Ondrej Palat,NYI,G,0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0
-Ondrej Palat,NYI,P,0 1 0 0 1 0 0 0 1 0 0 1 0 0 0 0 0 0 1 0 0 2 0 0 0 0 0 0 0 0 0 1 0 2 0 1 1 0 0
-Ondrej Palat,NYI,SOG,2 4 1 0 0 0 2 0 1 0 2 1 0 0 2 0 0 1 1 2 1 5 0 1 1 1 3 0 1 1 2 1 1 2 0 2 0 3 0
+Ondrej Palat,NYI,A,0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 1 1 0 0 0
+Ondrej Palat,NYI,G,0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0
+Ondrej Palat,NYI,P,0 1 0 0 1 0 0 0 1 0 0 1 0 0 0 0 0 0 1 0 0 2 0 0 0 0 0 0 0 0 0 1 0 2 0 1 1 0 0 0
+Ondrej Palat,NYI,SOG,2 4 1 0 0 0 2 0 1 0 2 1 0 0 2 0 0 1 1 2 1 5 0 1 1 1 3 0 1 1 2 1 1 2 0 2 0 3 0 1
 Oskar Back,DAL,A,0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0
 Oskar Back,DAL,P,0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 1 1 0 0
 Oskar Back,DAL,SOG,0 2 1 0 1 0 0 0 1 1 0 2 2 1 0 1 0 5 0 0
@@ -1922,14 +1928,14 @@ Owen Beck,MTL,A,0 0 1 1 0 0 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0
 Owen Beck,MTL,G,0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 Owen Beck,MTL,P,0 0 1 1 1 0 0 0 0 1 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0
 Owen Beck,MTL,SOG,1 1 2 1 1 0 0 0 0 1 2 1 1 3 4 0 0 0 1 0 3 0 0 0 1
-Owen Michaels,EDM,A,0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-Owen Michaels,EDM,G,0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 0
-Owen Michaels,EDM,P,0 1 1 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 0
-Owen Michaels,EDM,SOG,0 1 3 1 1 0 0 1 1 0 0 1 1 1 0 1 1 0 0 0 1 0 0 1 1 0 0 1 0 1 0 0 0 0 0 0 1 1 0 1 1
-Owen Power,BUF,A,2 1 1 0 0 2 0 0 0 0 1 2 0 0 0 3 0 0 0 0 0 2 0 1 0 0 0 0 2 0 0 1 0 0 0 1 0 0 0
-Owen Power,BUF,G,0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0
-Owen Power,BUF,P,2 1 2 0 0 2 0 1 0 0 1 2 0 0 0 3 0 0 1 0 0 2 0 1 0 0 0 0 3 0 0 2 0 0 0 1 0 0 0
-Owen Power,BUF,SOG,0 1 2 2 0 1 0 2 3 2 2 1 2 0 1 2 1 2 1 0 0 1 0 1 1 3 0 0 2 1 2 3 1 1 2 4 1 0 2
+Owen Michaels,EDM,A,0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Owen Michaels,EDM,G,0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 0 0
+Owen Michaels,EDM,P,0 1 1 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 0 0
+Owen Michaels,EDM,SOG,0 1 3 1 1 0 0 1 1 0 0 1 1 1 0 1 1 0 0 0 1 0 0 1 1 0 0 1 0 1 0 0 0 0 0 0 1 1 0 1 1 0
+Owen Power,BUF,A,2 1 1 0 0 2 0 0 0 0 1 2 0 0 0 3 0 0 0 0 0 2 0 1 0 0 0 0 2 0 0 1 0 0 0 1 0 0 0 0
+Owen Power,BUF,G,0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0
+Owen Power,BUF,P,2 1 2 0 0 2 0 1 0 0 1 2 0 0 0 3 0 0 1 0 0 2 0 1 0 0 0 0 3 0 0 2 0 0 0 1 0 0 0 0
+Owen Power,BUF,SOG,0 1 2 2 0 1 0 2 3 2 2 1 2 0 1 2 1 2 1 0 0 1 0 1 1 3 0 0 2 1 2 3 1 1 2 4 1 0 2 2
 Owen Tippett,PHI,A,0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 1 0 0 2 0 0 0 0 0 0 0 0 0
 Owen Tippett,PHI,G,0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 1 0 0 0 1 0 0 1 1 0 0
 Owen Tippett,PHI,P,0 0 1 0 0 0 0 1 0 0 0 0 1 0 1 0 1 1 1 2 0 0 1 0 0 1 1 0 0
@@ -1945,10 +1951,10 @@ Patrick Kane,CHI,A,0 0 0 0 1 0 1 2 0 1 1 1 0 1 0 0 1 1 1 2 2 1 0
 Patrick Kane,CHI,G,1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0
 Patrick Kane,CHI,P,1 0 0 0 1 0 1 2 0 1 1 1 0 1 0 0 1 1 1 3 2 1 0
 Patrick Kane,CHI,SOG,4 0 0 2 0 5 0 2 3 3 2 1 1 2 0 4 3 2 2 7 3 1 3
-Paul Cotter,VAN,A,0 1 1 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-Paul Cotter,VAN,G,2 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-Paul Cotter,VAN,P,2 2 1 1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-Paul Cotter,VAN,SOG,3 1 1 2 0 0 1 0 1 0 0 0 1 1 0 1 0 1 0 0 0 2 1 0 3 2 0 0 0 3 0 0 2 1 2 0 1 3 2 1
+Paul Cotter,VAN,A,0 1 1 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Paul Cotter,VAN,G,2 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Paul Cotter,VAN,P,2 2 1 1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Paul Cotter,VAN,SOG,3 1 1 2 0 0 1 0 1 0 0 0 1 1 0 1 0 1 0 0 0 2 1 0 3 2 0 0 0 3 0 0 2 1 2 0 1 3 2 1 1
 Pavel Buchnevich,STL,A,0 0 1 0 0 3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 2 0 1 0 1 1 0 0 0 2 0 1 0
 Pavel Buchnevich,STL,G,0 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0 0 0 0 1 0 1 1 0 1 0 0 0 0 0 0 0 1 0 0 0
 Pavel Buchnevich,STL,P,0 0 1 0 1 3 0 0 1 0 0 0 1 0 0 0 0 0 0 1 1 1 1 2 1 1 0 1 1 0 0 0 3 0 1 0
@@ -1961,14 +1967,14 @@ Pavel Mintyukov,ANA,A,0 0 0 0 1 0 0 1 0 0 1 1 0 0 0 1 1 0 0 0 0 1 0 1 0 0 0 0 0 
 Pavel Mintyukov,ANA,G,0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0
 Pavel Mintyukov,ANA,P,0 0 0 0 1 0 0 1 0 0 1 3 0 0 0 1 1 0 0 0 0 1 0 1 1 0 0 0 0 0 0 0 0 0 0 1 0
 Pavel Mintyukov,ANA,SOG,1 0 2 0 2 0 0 0 0 0 2 4 0 1 1 2 2 1 2 1 0 2 3 0 1 3 0 4 0 1 0 3 1 0 2 2 1
-Pavel Zacha,BOS,A,0 0 0 0 1 0 0 2 0 2 0 0 0 1 1 0 2 0 1 0 1 0 1 0 1 0 0 1 1 1 0 1 1 0 0 0 0 1
-Pavel Zacha,BOS,G,0 0 0 0 0 1 1 0 0 0 0 1 0 0 0 2 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 2 0
-Pavel Zacha,BOS,P,0 0 0 0 1 1 1 2 0 2 0 1 0 1 1 2 2 0 1 0 2 0 1 0 2 0 0 1 1 1 0 1 1 0 0 1 2 1
-Pavel Zacha,BOS,SOG,3 3 1 1 1 1 1 1 4 1 1 2 1 3 1 2 1 3 3 0 3 1 1 3 2 1 2 1 4 0 0 1 0 3 0 1 2 0
-Peyton Krebs,BUF,A,0 1 1 0 0 2 0 0 0 0 0 0 3 0 0 1 0 1 0 0 0 1 0 1 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0
-Peyton Krebs,BUF,G,0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0
-Peyton Krebs,BUF,P,0 1 1 0 0 2 0 0 0 0 0 0 3 0 1 1 0 1 0 0 0 1 0 1 1 0 0 0 0 0 0 1 0 0 0 0 1 0 0
-Peyton Krebs,BUF,SOG,0 1 1 1 2 0 0 1 0 0 0 0 1 0 1 0 2 1 2 2 0 0 0 2 0 1 1 0 1 0 0 2 0 1 0 0 0 0 1
+Pavel Zacha,BOS,A,0 0 0 0 1 0 0 2 0 2 0 0 0 1 1 0 2 0 1 0 1 0 1 0 1 0 0 1 1 1 0 1 1 0 0 0 0 1 0
+Pavel Zacha,BOS,G,0 0 0 0 0 1 1 0 0 0 0 1 0 0 0 2 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 2 0 0
+Pavel Zacha,BOS,P,0 0 0 0 1 1 1 2 0 2 0 1 0 1 1 2 2 0 1 0 2 0 1 0 2 0 0 1 1 1 0 1 1 0 0 1 2 1 0
+Pavel Zacha,BOS,SOG,3 3 1 1 1 1 1 1 4 1 1 2 1 3 1 2 1 3 3 0 3 1 1 3 2 1 2 1 4 0 0 1 0 3 0 1 2 0 2
+Peyton Krebs,BUF,A,0 1 1 0 0 2 0 0 0 0 0 0 3 0 0 1 0 1 0 0 0 1 0 1 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0
+Peyton Krebs,BUF,G,0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0
+Peyton Krebs,BUF,P,0 1 1 0 0 2 0 0 0 0 0 0 3 0 1 1 0 1 0 0 0 1 0 1 1 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0
+Peyton Krebs,BUF,SOG,0 1 1 1 2 0 0 1 0 0 0 0 1 0 1 0 2 1 2 2 0 0 0 2 0 1 1 0 1 0 0 2 0 1 0 0 0 0 1 1
 Philip Broberg,STL,A,1 0 1 0 1 0 0 0 1 0 0 0 2 1 0 1 1 0 0 0 0 0 2 0 0 0 0 1 1 1 1 0 0 1 0 0 1 2 0 0 0
 Philip Broberg,STL,G,0 0 0 0 0 0 0 1 1 0 0 0 1 0 0 1 0 0 0 0 1 0 1 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 Philip Broberg,STL,P,1 0 1 0 1 0 0 1 2 0 0 0 3 1 0 2 1 0 0 0 1 0 3 1 0 1 0 1 1 1 1 0 0 1 0 0 1 2 0 0 0
@@ -1981,11 +1987,11 @@ Phillip Danault,MTL,A,0 0 1 0 0 0 0 0 1 1 0 0 1 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 
 Phillip Danault,MTL,G,0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0
 Phillip Danault,MTL,P,0 0 1 0 0 0 0 0 1 1 0 0 2 1 0 0 0 0 1 0 1 0 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 1
 Phillip Danault,MTL,SOG,0 0 3 2 1 3 1 0 4 3 1 0 2 1 0 1 0 1 3 3 5 0 1 1 2 1 0 1 0 2 0 1 1 1 1 1 0 0 1 0 0
-Pierre Engvall,NYI,SOG,0 0 1 2 1
-Pierre-Luc Dubois,WSH,A,2 0 1 0 0 2 1 0 0 1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 1 0 0 2 0
-Pierre-Luc Dubois,WSH,G,0 0 1 0 0 0 0 0 0 1 1 1 1 0 0 1 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0
-Pierre-Luc Dubois,WSH,P,2 0 2 0 0 2 1 0 0 2 1 1 1 0 0 1 0 1 1 0 0 1 0 0 0 1 1 0 0 2 0
-Pierre-Luc Dubois,WSH,SOG,1 1 3 1 2 1 2 3 0 3 1 2 2 0 3 5 3 2 1 1 1 1 0 0 1 0 0 1 2 1 2
+Pierre Engvall,NYI,SOG,0 0 1 2 1 0
+Pierre-Luc Dubois,WSH,A,2 0 1 0 0 2 1 0 0 1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 1 0 0 2 0 1
+Pierre-Luc Dubois,WSH,G,0 0 1 0 0 0 0 0 0 1 1 1 1 0 0 1 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 2
+Pierre-Luc Dubois,WSH,P,2 0 2 0 0 2 1 0 0 2 1 1 1 0 0 1 0 1 1 0 0 1 0 0 0 1 1 0 0 2 0 3
+Pierre-Luc Dubois,WSH,SOG,1 1 3 1 2 1 2 3 0 3 1 2 2 0 3 5 3 2 1 1 1 1 0 0 1 0 0 1 2 1 2 3
 Pius Suter,STL,A,1 0 0 0 0 1 1 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 2 1 0 0 0 1
 Pius Suter,STL,G,1 0 0 0 0 2 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 1 1 0
 Pius Suter,STL,P,2 0 0 0 0 3 1 0 0 0 0 0 0 1 1 0 0 1 0 0 1 0 0 0 0 0 0 0 1 1 1 0 0 0 0 2 1 0 1 1 1
@@ -1998,10 +2004,10 @@ Porter Martone,PHI,A,0 0 0 0 0 0 0 0 0 1 0 0 1 1 0 1 1 0 0 0 0 1 0 0 0 0 1 0 0 0
 Porter Martone,PHI,G,0 0 0 0 0 1 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0
 Porter Martone,PHI,P,0 0 0 0 0 1 0 0 0 2 0 0 2 1 0 1 1 0 0 0 0 1 0 0 0 0 1 1 0 0 0 0 1 0 1 1 0 0
 Porter Martone,PHI,SOG,0 1 1 0 0 3 0 1 1 4 1 2 1 2 2 2 1 1 2 4 1 0 2 4 0 1 0 5 1 3 4 1 0 2 1 0 1 3
-Quinn Finley,NYI,A,0 0 0 1 0 1 0 0
-Quinn Finley,NYI,G,0 0 0 1 1 1 0 1
-Quinn Finley,NYI,P,0 0 0 2 1 2 0 1
-Quinn Finley,NYI,SOG,2 2 0 3 2 1 0 3
+Quinn Finley,NYI,A,0 0 0 1 0 1 0 0 0
+Quinn Finley,NYI,G,0 0 0 1 1 1 0 1 0
+Quinn Finley,NYI,P,0 0 0 2 1 2 0 1 0
+Quinn Finley,NYI,SOG,2 2 0 3 2 1 0 3 1
 Quinn Hughes,MIN,A,1 1 1 1 1 2 1 2 0 1 0 1 1 2 1 0 1 2 1 1 1 1 2 1 1 1 0 0 1 1 1 2 0 0 1
 Quinn Hughes,MIN,G,0 1 0 1 0 0 0 0 0 0 0 0 1 0 1 1 0 1 0 0 0 1 0 1 0 0 0 0 0 0 0 0 1 1 0
 Quinn Hughes,MIN,P,1 2 1 2 1 2 1 2 0 1 0 1 2 2 2 1 1 3 1 1 1 2 2 2 1 1 0 0 1 1 1 2 1 1 1
@@ -2022,17 +2028,17 @@ Rasmus Andersson,VGK,A,0 0 0 1 0 0 0 2 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 2 1
 Rasmus Andersson,VGK,G,0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0
 Rasmus Andersson,VGK,P,0 0 0 1 0 0 1 2 0 1 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 2 1 1 0 1 0 1 0 0 0
 Rasmus Andersson,VGK,SOG,2 2 1 0 3 2 4 2 3 2 1 0 2 0 2 2 3 4 0 0 3 2 5 2 0 1 0 1 1 1 1 2 0 4 6 0 0
-Rasmus Dahlin,BUF,A,0 0 1 0 1 0 0 1 0 2 2 0 0 0 0 1 0 1 1 0 1 1 1 0 1 0 0 1 1 1 2 3 0 2 1 0
-Rasmus Dahlin,BUF,G,0 1 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 1 1 0 0 1 0 0 0 1 0 0 1 0 0 0
-Rasmus Dahlin,BUF,P,0 1 1 0 1 1 0 1 0 2 2 0 1 0 0 1 0 1 2 0 1 2 2 0 1 1 0 1 1 2 2 3 1 2 1 0
-Rasmus Dahlin,BUF,SOG,4 3 3 1 4 4 4 3 2 4 2 1 4 2 3 3 1 2 2 3 2 2 1 2 0 1 2 3 5 3 1 4 4 1 1 2
+Rasmus Dahlin,BUF,A,0 0 1 0 1 0 0 1 0 2 2 0 0 0 0 1 0 1 1 0 1 1 1 0 1 0 0 1 1 1 2 3 0 2 1 0 1
+Rasmus Dahlin,BUF,G,0 1 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 1 1 0 0 1 0 0 0 1 0 0 1 0 0 0 0
+Rasmus Dahlin,BUF,P,0 1 1 0 1 1 0 1 0 2 2 0 1 0 0 1 0 1 2 0 1 2 2 0 1 1 0 1 1 2 2 3 1 2 1 0 1
+Rasmus Dahlin,BUF,SOG,4 3 3 1 4 4 4 3 2 4 2 1 4 2 3 3 1 2 2 3 2 2 1 2 0 1 2 3 5 3 1 4 4 1 1 2 4
 Rasmus Ristolainen,PHI,A,0 0 0 0 1 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0
 Rasmus Ristolainen,PHI,G,0 1 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 Rasmus Ristolainen,PHI,P,0 1 0 0 1 0 1 0 0 1 1 1 0 0 0 0 0 0 0 0 0 0 0 1 0
 Rasmus Ristolainen,PHI,SOG,0 4 0 1 1 2 0 1 0 3 2 0 1 1 3 1 4 0 0 4 0 4 0 2 1
-Rasmus Sandin,WSH,A,0 0 1 0 1 0 0 1 0
-Rasmus Sandin,WSH,P,0 0 1 0 1 0 0 3 0
-Rasmus Sandin,WSH,SOG,1 2 0 0 1 2 0 2 0
+Rasmus Sandin,WSH,A,0 0 1 0 1 0 0 1 0 0
+Rasmus Sandin,WSH,P,0 0 1 0 1 0 0 3 0 0
+Rasmus Sandin,WSH,SOG,1 2 0 0 1 2 0 2 0 0
 Reid Schaefer,NSH,A,0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0
 Reid Schaefer,NSH,G,0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0
 Reid Schaefer,NSH,P,0 0 0 0 0 0 1 0 1 0 0 0 0 0 1 1 0 0 0 0 0 0 1 1 0 0 0
@@ -2089,13 +2095,13 @@ Ryan Hartman,MIN,A,0 1 0 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 1 0 0 0 1 0 0 0 1 1 1
 Ryan Hartman,MIN,G,0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0 0 0 0 1 0 0 0 0 2 1 0 0 0 0
 Ryan Hartman,MIN,P,0 1 0 0 0 0 0 0 0 1 0 1 0 0 1 0 0 0 0 0 1 2 0 0 1 0 0 0 1 1 2 0 1 1 0 2 2 0 0 0 1
 Ryan Hartman,MIN,SOG,0 0 0 0 4 2 0 0 2 1 1 1 0 4 2 3 0 1 0 2 0 4 1 2 0 2 1 2 0 1 1 3 0 1 2 7 7 9 2 1 1
-Ryan Leonard,WSH,A,0 0 0 1 1 2 0 0 0 0 0 0 0 1 1 0 0 1 0 0 1 1 1 2 0 1 1 1 1 0 0 0 0 0 0 1
-Ryan Leonard,WSH,G,1 0 1 0 0 0 0 1 1 0 0 0 0 1 0 0 1 1 1 1 0 1 0 0 0 0 1 1 0 0 0 0 1 1 0 0
-Ryan Leonard,WSH,P,1 0 1 1 1 2 0 1 1 0 0 0 0 2 1 0 1 2 1 1 1 2 1 2 0 1 2 2 1 0 0 0 1 1 0 1
-Ryan Leonard,WSH,SOG,3 3 2 2 4 2 2 2 2 3 4 3 3 2 3 2 4 2 3 4 2 5 3 3 2 5 2 2 1 5 1 2 4 5 2 2
-Ryan Lindgren,SEA,A,0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1
-Ryan Lindgren,SEA,P,0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 1
-Ryan Lindgren,SEA,SOG,0 2 1 0 0 1 2 1 0 1 0 1 1 2 0 0 1 2 1 0 2 2 0 1
+Ryan Leonard,WSH,A,0 0 0 1 1 2 0 0 0 0 0 0 0 1 1 0 0 1 0 0 1 1 1 2 0 1 1 1 1 0 0 0 0 0 0 1 0
+Ryan Leonard,WSH,G,1 0 1 0 0 0 0 1 1 0 0 0 0 1 0 0 1 1 1 1 0 1 0 0 0 0 1 1 0 0 0 0 1 1 0 0 0
+Ryan Leonard,WSH,P,1 0 1 1 1 2 0 1 1 0 0 0 0 2 1 0 1 2 1 1 1 2 1 2 0 1 2 2 1 0 0 0 1 1 0 1 0
+Ryan Leonard,WSH,SOG,3 3 2 2 4 2 2 2 2 3 4 3 3 2 3 2 4 2 3 4 2 5 3 3 2 5 2 2 1 5 1 2 4 5 2 2 4
+Ryan Lindgren,SEA,A,0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 0
+Ryan Lindgren,SEA,P,0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 1 0
+Ryan Lindgren,SEA,SOG,0 2 1 0 0 1 2 1 0 1 0 1 1 2 0 0 1 2 1 0 2 2 0 1 0
 Ryan Lomberg,CBJ,SOG,0 2 1 3 3 2 1 2 1 1 0 0 0 2 1 1 0 1 0 0 1 1 2
 Ryan McDonagh,TB,A,0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 1
 Ryan McDonagh,TB,G,0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0
@@ -2105,10 +2111,10 @@ Ryan McLeod,NYR,A,1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 1 1 0 0 1 0 0 0 0 0 
 Ryan McLeod,NYR,G,0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0
 Ryan McLeod,NYR,P,1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 1 1 1 0 1 0 0 0 0 0 0 0 0 0 3
 Ryan McLeod,NYR,SOG,0 1 1 1 0 2 0 2 0 1 1 3 1 0 0 1 2 0 0 1 1 2 2 2 0 1 2 2 0 1 1 0 3 1 0 2
-Ryan Nugent-Hopkins,EDM,A,1 0 1 2 0 0 1 2 0 0 0 0 0 1 0 1 0 0 0 1 0 0 1 0 0 0 0
-Ryan Nugent-Hopkins,EDM,G,1 0 0 0 2 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0
-Ryan Nugent-Hopkins,EDM,P,2 0 1 2 2 0 2 2 0 0 0 0 0 1 0 1 0 0 0 1 1 0 1 0 0 0 0
-Ryan Nugent-Hopkins,EDM,SOG,4 1 5 2 3 0 1 1 0 1 1 1 1 1 2 3 4 4 1 1 2 0 1 0 0 3 1
+Ryan Nugent-Hopkins,EDM,A,1 0 1 2 0 0 1 2 0 0 0 0 0 1 0 1 0 0 0 1 0 0 1 0 0 0 0 2
+Ryan Nugent-Hopkins,EDM,G,1 0 0 0 2 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0
+Ryan Nugent-Hopkins,EDM,P,2 0 1 2 2 0 2 2 0 0 0 0 0 1 0 1 0 0 0 1 1 0 1 0 0 0 0 2
+Ryan Nugent-Hopkins,EDM,SOG,4 1 5 2 3 0 1 1 0 1 1 1 1 1 2 3 4 4 1 1 2 0 1 0 0 3 1 0
 Ryan O'Reilly,NSH,A,0 1 1 0 0 1 0 0 0 1 2 0 1 1 0 2 0 0 0 0 1 0 1 2 1 0 1 3 0 2 0 1 0 1 1 0 0 0 0 1
 Ryan O'Reilly,NSH,G,0 0 0 1 0 1 1 1 0 0 2 1 0 0 0 0 0 0 0 2 0 0 0 0 0 0 0 0 0 0 0 2 0 1 0 0 1 0 0 0
 Ryan O'Reilly,NSH,P,0 1 1 1 0 2 1 1 0 1 4 1 1 1 0 2 0 0 0 2 1 0 1 2 1 0 1 3 0 2 0 3 0 2 1 0 1 0 0 1
@@ -2117,32 +2123,32 @@ Ryan Poehling,ANA,A,0 0 0 0 1 0 0 0 0 0 1 0 0 1 0 0 1 0 1
 Ryan Poehling,ANA,G,0 0 0 0 1 0 2 0 1 0 0 1 0 0 0 0 0 0 0
 Ryan Poehling,ANA,P,0 0 0 0 2 0 2 0 1 0 1 1 0 1 0 0 1 0 1
 Ryan Poehling,ANA,SOG,2 1 0 1 2 2 3 1 1 2 0 2 2 1 1 1 1 0 0
-Ryan Pulock,NYI,A,0 0 0 0 0 0 0 0 0 0 1 0 0 2 0 1 0
-Ryan Pulock,NYI,P,0 0 0 0 0 0 0 0 0 0 1 0 0 2 0 1 0
-Ryan Pulock,NYI,SOG,0 0 1 0 0 0 0 1 0 4 0 2 0 2 1 3 1
-Ryan Shea,EDM,A,1 0 1 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 1 0 0 1 0 1 0 0 0 1 0 1 0 0 0 0 0 0 0 0
-Ryan Shea,EDM,P,1 1 1 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 1 0 0 1 0 1 0 0 0 1 0 1 0 0 0 0 0 0 0 0
-Ryan Shea,EDM,SOG,0 1 0 2 0 1 1 0 1 0 4 0 0 1 0 0 1 0 2 0 1 2 0 1 0 3 2 1 2 0 2 2 1 2 0 1 0 1 2 1 0
+Ryan Pulock,NYI,A,0 0 0 0 0 0 0 0 0 0 1 0 0 2 0 1 0 0
+Ryan Pulock,NYI,P,0 0 0 0 0 0 0 0 0 0 1 0 0 2 0 1 0 0
+Ryan Pulock,NYI,SOG,0 0 1 0 0 0 0 1 0 4 0 2 0 2 1 3 1 2
+Ryan Shea,EDM,A,1 0 1 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 1 0 0 1 0 1 0 0 0 1 0 1 0 0 0 0 0 0 0 0 1
+Ryan Shea,EDM,P,1 1 1 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 1 0 0 1 0 1 0 0 0 1 0 1 0 0 0 0 0 0 0 0 1
+Ryan Shea,EDM,SOG,0 1 0 2 0 1 1 0 1 0 4 0 0 1 0 0 1 0 2 0 1 2 0 1 0 3 2 1 2 0 2 2 1 2 0 1 0 1 2 1 0 2
 Ryan Strome,CGY,A,0 0 0 1 0 1 0 0 0 0 0 0 0 1 0 0 0 0 1 0 1 2 0 1 0 0 0 0 2 0 0 1 0 0 0 0 0 0 0 0
 Ryan Strome,CGY,G,1 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 Ryan Strome,CGY,P,1 0 0 1 0 1 0 0 0 1 0 0 1 1 0 0 0 0 1 0 1 2 0 2 0 1 0 0 2 0 0 1 0 0 0 0 0 0 0 0
 Ryan Strome,CGY,SOG,4 2 0 0 3 7 2 0 0 3 5 4 2 1 1 1 2 1 3 1 2 0 2 2 0 3 0 3 0 1 1 2 1 2 3 0 0 0 3 0
 Ryan Tverberg,TOR,SOG,2 0 1 0 0 0 1
-Ryan Winterton,SEA,A,1 0 0 0 2 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 1 0 0 0 0 0
-Ryan Winterton,SEA,G,0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 2 0 0 0 0 2 0 0 0 0
-Ryan Winterton,SEA,P,1 0 0 0 2 2 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 2 1 0 1 1 2 0 0 0 0
-Ryan Winterton,SEA,SOG,3 1 3 1 0 1 1 4 2 0 2 0 1 1 1 3 0 1 4 1 3 0 2 0 0 1 2 3 0 0 1 0 2 2 2 2 1
+Ryan Winterton,SEA,A,1 0 0 0 2 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 1 0 0 0 0 0 0
+Ryan Winterton,SEA,G,0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 2 0 0 0 0 2 0 0 0 0 0
+Ryan Winterton,SEA,P,1 0 0 0 2 2 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 2 1 0 1 1 2 0 0 0 0 0
+Ryan Winterton,SEA,SOG,3 1 3 1 0 1 1 4 2 0 2 0 1 1 1 3 0 1 4 1 3 0 2 0 0 1 2 3 0 0 1 0 2 2 2 2 1 2
 Ryker Evans,SEA,A,1 0 1 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 1 0 0 0 0
 Ryker Evans,SEA,G,0 0 0 0 0 0 0 0 1 1 0 0 1 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0
 Ryker Evans,SEA,P,1 0 1 0 0 1 0 0 1 1 1 0 1 0 0 0 0 0 0 1 0 0 0 1 0 0 0 1 1 0 0 1 0 0 0 0
 Ryker Evans,SEA,SOG,1 2 1 0 0 0 0 2 2 1 1 0 2 1 0 0 0 0 1 2 0 1 1 2 0 0 1 2 1 0 2 2 1 1 1 1
-Sam Bennett,FLA,A,0 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 1 0 0 1 1 1 0 0 0 0 0 0 1 2 0 1
-Sam Bennett,FLA,G,0 0 0 0 0 0 0 0 3 0 0 0 0 0 1 0 1 0 2 0 0 0 0 3 1 1 0 1 0 0 0 0 0 1 0 0 0 0 0
-Sam Bennett,FLA,P,0 1 1 1 0 0 0 0 3 0 0 0 0 0 1 0 1 0 2 0 1 0 1 4 1 1 1 2 1 0 0 0 0 1 0 1 2 0 1
-Sam Bennett,FLA,SOG,1 1 4 1 2 1 1 6 4 2 4 3 2 2 5 0 3 3 5 1 0 5 0 4 1 4 1 3 2 2 3 2 0 3 0 2 6 2 3
-Sam Carrick,BUF,A,0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0
-Sam Carrick,BUF,P,0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0
-Sam Carrick,BUF,SOG,0 1 0 0 0 4 2 2 0 1 0 0 0 0 0 0 1 2 2 0 1 1 1 0 1 1 0 0
+Sam Bennett,FLA,A,0 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 1 0 0 1 1 1 0 0 0 0 0 0 1 2 0 1 0
+Sam Bennett,FLA,G,0 0 0 0 0 0 0 0 3 0 0 0 0 0 1 0 1 0 2 0 0 0 0 3 1 1 0 1 0 0 0 0 0 1 0 0 0 0 0 0
+Sam Bennett,FLA,P,0 1 1 1 0 0 0 0 3 0 0 0 0 0 1 0 1 0 2 0 1 0 1 4 1 1 1 2 1 0 0 0 0 1 0 1 2 0 1 0
+Sam Bennett,FLA,SOG,1 1 4 1 2 1 1 6 4 2 4 3 2 2 5 0 3 3 5 1 0 5 0 4 1 4 1 3 2 2 3 2 0 3 0 2 6 2 3 4
+Sam Carrick,BUF,A,0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 1
+Sam Carrick,BUF,P,0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 1
+Sam Carrick,BUF,SOG,0 1 0 0 0 4 2 2 0 1 0 0 0 0 0 0 1 2 2 0 1 1 1 0 1 1 0 0 1
 Sam Colangelo,ANA,A,0 0 0 0 0 1 0 2 1 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0
 Sam Colangelo,ANA,G,0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0
 Sam Colangelo,ANA,P,0 1 0 0 0 1 0 2 1 0 0 0 0 0 0 0 1 1 0 0 0 0 1 0 0 0 0
@@ -2158,10 +2164,10 @@ Sam Malinski,COL,SOG,2 1 1 0 0 4 0 2 0 1 0 3 3 2 1 3 0 2 4 1 5 3 1 2 1 2 1 2 4 6
 Sam O'Reilly,TB,G,0 0 0 1 0 0 0 0 1 1 0 1 0 0 0 0
 Sam O'Reilly,TB,P,1 0 0 1 0 0 0 0 1 1 0 1 0 0 0 0
 Sam O'Reilly,TB,SOG,0 0 2 2 1 0 1 0 1 1 1 2 3 1 4 1
-Sam Reinhart,FLA,A,0 0 0 0 0 0 1 1 1 0 0 1 0 1 0 2 1 0 0 0 1 1 0 1 0 0 0 3 0 0 3 0 0 0 0 1 0 0 1
-Sam Reinhart,FLA,G,0 0 0 0 0 2 2 0 1 0 0 0 1 1 1 1 0 0 1 1 1 0 0 0 0 0 0 0 0 1 0 0 1 0 1 1 1 1 0
-Sam Reinhart,FLA,P,0 0 0 0 0 2 3 1 2 0 0 1 1 2 1 3 1 0 1 1 2 1 0 1 0 0 0 3 0 1 3 0 1 0 1 2 1 1 1
-Sam Reinhart,FLA,SOG,2 2 3 3 2 2 7 5 3 0 6 2 2 4 3 6 2 3 3 4 4 2 2 1 6 0 1 3 1 1 5 2 3 1 4 3 1 4 3
+Sam Reinhart,FLA,A,0 0 0 0 0 0 1 1 1 0 0 1 0 1 0 2 1 0 0 0 1 1 0 1 0 0 0 3 0 0 3 0 0 0 0 1 0 0 1 0
+Sam Reinhart,FLA,G,0 0 0 0 0 2 2 0 1 0 0 0 1 1 1 1 0 0 1 1 1 0 0 0 0 0 0 0 0 1 0 0 1 0 1 1 1 1 0 1
+Sam Reinhart,FLA,P,0 0 0 0 0 2 3 1 2 0 0 1 1 2 1 3 1 0 1 1 2 1 0 1 0 0 0 3 0 1 3 0 1 0 1 2 1 1 1 1
+Sam Reinhart,FLA,SOG,2 2 3 3 2 2 7 5 3 0 6 2 2 4 3 6 2 3 3 4 4 2 2 1 6 0 1 3 1 1 5 2 3 1 4 3 1 4 3 7
 Sam Rinzel,CHI,A,0 0 0 1 0 0 0 0 0 0 0 0 1 0 1 1 0 2 2 3 2 2 0 1 0 1 0 0 0 0 0 0 0 1 0 0 0
 Sam Rinzel,CHI,G,0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0
 Sam Rinzel,CHI,P,0 0 1 1 0 0 0 0 0 0 0 0 1 0 1 1 0 2 2 3 2 3 0 1 0 1 0 0 0 0 1 0 0 1 1 0 0
@@ -2176,15 +2182,17 @@ Samuel Girard,PIT,G,0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 1 0 0 0 0 0 0 
 Samuel Girard,PIT,P,2 1 0 1 1 0 1 1 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 1 0 0 0 0 0 0 1 0 1
 Samuel Girard,PIT,SOG,2 3 1 1 0 2 1 2 0 2 2 0 3 1 0 3 0 2 1 1 0 0 0 1 0 0 3 1 1 0 1 0 0
 Samuel Helenius,LA,SOG,1 0 2 1 0 3 0 0 1 0 0 0 1 1 1
-Sandis Vilmanis,FLA,A,0 0 0 0 0 1 0 0 0 0 0 0 0 1 2 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0
-Sandis Vilmanis,FLA,G,0 0 0 0 0 0 0 0 0 0 1 0 0 0 2 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0
-Sandis Vilmanis,FLA,P,0 0 0 0 0 1 0 0 0 0 1 0 0 1 4 0 0 1 0 0 2 0 0 0 0 0 0 0 0 0 0 1 0 1 0
-Sandis Vilmanis,FLA,SOG,0 2 4 1 0 0 1 1 2 0 4 2 2 1 2 0 0 0 1 1 2 0 1 1 1 0 3 0 1 0 2 2 2 0 0
-Scott Laughton,LA,A,0 0 0 0 1 0 0 0 0 1 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0
-Scott Laughton,LA,G,0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0
-Scott Laughton,LA,P,0 0 0 0 1 0 1 0 1 1 0 0 1 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0
-Scott Laughton,LA,SOG,3 0 2 2 1 2 3 1 1 0 1 2 0 0 0 1 1 3 1 1 0 1 0 1 0 6 2 0 0 3 0 0 2 1
-Scott Mayfield,NYI,SOG,0 1 0 1 2 0 1 1 0 2 0 1 1 0 2 0 1
+Sandis Vilmanis,FLA,A,0 0 0 0 0 1 0 0 0 0 0 0 0 1 2 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0
+Sandis Vilmanis,FLA,G,0 0 0 0 0 0 0 0 0 0 1 0 0 0 2 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0
+Sandis Vilmanis,FLA,P,0 0 0 0 0 1 0 0 0 0 1 0 0 1 4 0 0 1 0 0 2 0 0 0 0 0 0 0 0 0 0 1 0 1 0 0
+Sandis Vilmanis,FLA,SOG,0 2 4 1 0 0 1 1 2 0 4 2 2 1 2 0 0 0 1 1 2 0 1 1 1 0 3 0 1 0 2 2 2 0 0 0
+Scott Laughton,LA,A,0 0 0 0 1 0 0 0 0 1 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0
+Scott Laughton,LA,G,0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0
+Scott Laughton,LA,P,0 0 0 0 1 0 1 0 1 1 0 0 1 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0
+Scott Laughton,LA,SOG,3 0 2 2 1 2 3 1 1 0 1 2 0 0 0 1 1 3 1 1 0 1 0 1 0 6 2 0 0 3 0 0 2 1 1
+Scott Mayfield,NYI,A,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1
+Scott Mayfield,NYI,P,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1
+Scott Mayfield,NYI,SOG,0 1 0 1 2 0 1 1 0 2 0 1 1 0 2 0 1 0
 Scott Morrow,NYR,A,1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0
 Scott Morrow,NYR,G,0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0
 Scott Morrow,NYR,P,1 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 1 0
@@ -2221,10 +2229,10 @@ Seth Jarvis,CAR,A,0 2 0 2 2 0 0 0 0 1 0 0 1 1 0 3 0 0 2 1 0 0 0 1 0 1 1 0
 Seth Jarvis,CAR,G,1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 0 0 1 0 1 0 0 1 1 1 2
 Seth Jarvis,CAR,P,1 2 0 2 2 0 0 1 0 1 0 0 1 1 0 3 1 0 2 2 0 1 0 1 1 2 2 2
 Seth Jarvis,CAR,SOG,3 3 0 3 3 1 0 2 1 2 1 2 3 4 5 4 2 3 5 3 3 2 0 1 3 5 3 3
-Seth Jones,FLA,A,0 0 0 0 0 2 4 2 1 1 0 1 3 2 0 0 1 0 1 1 0 1 0 2 1 0 0 1 0 1 1 1 0 0 0 1 1 1 1
-Seth Jones,FLA,G,0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 1 0 1 0 0 0
-Seth Jones,FLA,P,0 0 0 1 0 2 4 2 1 1 0 1 3 3 0 1 1 0 1 1 0 1 0 2 1 0 0 1 1 1 1 1 1 1 0 2 1 1 1
-Seth Jones,FLA,SOG,1 2 4 2 3 4 3 5 1 3 1 4 3 1 0 4 1 3 0 2 4 2 1 0 3 1 1 1 1 3 2 3 3 3 2 2 3 5 1
+Seth Jones,FLA,A,0 0 0 0 0 2 4 2 1 1 0 1 3 2 0 0 1 0 1 1 0 1 0 2 1 0 0 1 0 1 1 1 0 0 0 1 1 1 1 0
+Seth Jones,FLA,G,0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 1 0 1 0 0 0 0
+Seth Jones,FLA,P,0 0 0 1 0 2 4 2 1 1 0 1 3 3 0 1 1 0 1 1 0 1 0 2 1 0 0 1 1 1 1 1 1 1 0 2 1 1 1 0
+Seth Jones,FLA,SOG,1 2 4 2 3 4 3 5 1 3 1 4 3 1 0 4 1 3 0 2 4 2 1 0 3 1 1 1 1 3 2 3 3 3 2 2 3 5 1 2
 Shakir Mukhamadullin,EDM,P,0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0
 Shakir Mukhamadullin,EDM,SOG,0 0 0 0 1 0 3 1 0 0 2 1 0 0 0 2 0 0 0 0 2 1 2 0 0 2 1 1 0 0 0
 Shane Pinto,OTT,A,1 1 0 1 1 0 1 0 0 0 0 0 0 0 1 0 0 1 0 1 0 0 0 0 0 0 0 0 2 0 0 0 0 1 0 0 0 0 1 1
@@ -2254,10 +2262,10 @@ Simon Benoit,PHI,SOG,0 1 0 0 0 0 4 0 1 1 1 2 1 0 1 0 0 2 0 1 0 1 0 1 1
 Simon Edvinsson,DET,A,0 0 1 1 0 0 2 0 1 0
 Simon Edvinsson,DET,P,0 0 1 1 0 1 2 0 1 0
 Simon Edvinsson,DET,SOG,3 1 1 1 1 4 2 0 1 2
-Simon Holmstrom,NYI,A,0 1 0 0 0 0 0 0 0 0 0 1 1 0 0 1 1 1 0 1 1 0 0 0 0 1 2 0 0 0 0 0 0 0 0 1 1 0 0
-Simon Holmstrom,NYI,G,0 1 0 0 0 0 0 2 1 0 0 0 0 0 0 1 0 1 3 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 1 0
-Simon Holmstrom,NYI,P,0 2 0 0 0 0 0 2 1 0 0 1 1 0 0 2 1 2 3 1 1 1 0 0 0 1 2 1 0 0 0 0 0 0 0 1 2 1 0
-Simon Holmstrom,NYI,SOG,0 1 1 0 0 4 1 2 3 3 1 3 2 3 2 2 2 2 3 0 1 2 1 0 1 3 1 2 1 1 4 1 2 3 2 2 4 3 3
+Simon Holmstrom,NYI,A,0 1 0 0 0 0 0 0 0 0 0 1 1 0 0 1 1 1 0 1 1 0 0 0 0 1 2 0 0 0 0 0 0 0 0 1 1 0 0 0
+Simon Holmstrom,NYI,G,0 1 0 0 0 0 0 2 1 0 0 0 0 0 0 1 0 1 3 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 1 0 0
+Simon Holmstrom,NYI,P,0 2 0 0 0 0 0 2 1 0 0 1 1 0 0 2 1 2 3 1 1 1 0 0 0 1 2 1 0 0 0 0 0 0 0 1 2 1 0 0
+Simon Holmstrom,NYI,SOG,0 1 1 0 0 4 1 2 3 3 1 3 2 3 2 2 2 2 3 0 1 2 1 0 1 3 1 2 1 1 4 1 2 3 2 2 4 3 3 1
 Simon Nemec,CGY,A,0 0 0 0 1 2 0 0 0 0 2 0 0 0 0 0 1 1 0 0 0 0 0 1 1 1 2 0 0 0 1 0 0 0 1 0 0 0 1 1
 Simon Nemec,CGY,G,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 1
 Simon Nemec,CGY,P,0 0 0 0 1 2 0 0 0 0 2 0 0 0 0 0 1 1 0 0 0 1 1 1 1 1 2 0 0 0 1 1 0 0 1 0 0 0 2 2
@@ -2286,14 +2294,14 @@ T.J. Hughes,COL,A,0 0 0 1 0 0 0 0 0 0 1 0 0 0 2 0 0 1 1 1 1 0 1 2 1 2 0 0 1 0 0 
 T.J. Hughes,COL,G,0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 1 0 0 0 0 0 1 0 0 0
 T.J. Hughes,COL,P,0 0 0 1 0 0 0 1 1 0 1 0 0 0 2 0 0 1 1 1 1 0 1 2 2 2 1 0 2 0 0 0 0 0 2 2 0 1
 T.J. Hughes,COL,SOG,2 2 1 6 3 1 0 2 2 2 4 1 3 2 3 2 6 4 0 0 3 1 2 3 6 1 3 0 1 3 1 1 0 3 4 2 2 3
-Tage Thompson,BUF,A,0 1 1 0 0 1 0 1 0 0 0 1 2 0 1 1 0 0 0 0 1 0 1 0 2 1 0 1 0 0 0 1 0 0 2 1 0 2 0
-Tage Thompson,BUF,G,0 1 1 0 1 1 0 0 1 0 0 0 3 2 0 0 0 1 1 0 1 1 1 2 0 0 0 0 0 0 1 1 0 1 1 0 0 2 1
-Tage Thompson,BUF,P,0 2 2 0 1 2 0 1 1 0 0 1 5 2 1 1 0 1 1 0 2 1 2 2 2 1 0 1 0 0 1 2 0 1 3 1 0 4 1
-Tage Thompson,BUF,SOG,4 4 9 6 6 1 1 6 5 3 0 6 4 8 2 3 2 3 2 4 6 4 1 5 2 1 3 1 1 2 3 3 1 4 2 2 5 6 12
-Tanner Jeannot,BOS,A,0 0 0 0 0 0 0 0 0 1 1 0 0 0 1 0 1 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0
-Tanner Jeannot,BOS,G,0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-Tanner Jeannot,BOS,P,0 0 1 0 0 0 0 0 0 1 1 0 0 0 1 0 1 0 0 0 0 0 1 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0
-Tanner Jeannot,BOS,SOG,0 0 1 1 0 0 0 0 2 1 0 1 2 1 2 0 1 1 0 0 2 2 2 1 3 2 2 0 4 0 2 0 3 1 1 1 2 0
+Tage Thompson,BUF,A,0 1 1 0 0 1 0 1 0 0 0 1 2 0 1 1 0 0 0 0 1 0 1 0 2 1 0 1 0 0 0 1 0 0 2 1 0 2 0 1
+Tage Thompson,BUF,G,0 1 1 0 1 1 0 0 1 0 0 0 3 2 0 0 0 1 1 0 1 1 1 2 0 0 0 0 0 0 1 1 0 1 1 0 0 2 1 0
+Tage Thompson,BUF,P,0 2 2 0 1 2 0 1 1 0 0 1 5 2 1 1 0 1 1 0 2 1 2 2 2 1 0 1 0 0 1 2 0 1 3 1 0 4 1 1
+Tage Thompson,BUF,SOG,4 4 9 6 6 1 1 6 5 3 0 6 4 8 2 3 2 3 2 4 6 4 1 5 2 1 3 1 1 2 3 3 1 4 2 2 5 6 12 2
+Tanner Jeannot,BOS,A,0 0 0 0 0 0 0 0 0 1 1 0 0 0 1 0 1 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0
+Tanner Jeannot,BOS,G,0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+Tanner Jeannot,BOS,P,0 0 1 0 0 0 0 0 0 1 1 0 0 0 1 0 1 0 0 0 0 0 1 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 1
+Tanner Jeannot,BOS,SOG,0 0 1 1 0 0 0 0 2 1 0 1 2 1 2 0 1 1 0 0 2 2 2 1 3 2 2 0 4 0 2 0 3 1 1 1 2 0 2
 Taylor Hall,CAR,A,0 0 0 0 2 0 0 0 0 1 0 1 0 1 1 0 1 3 1 0 0 0 1 2 0 0 0 2 0 0
 Taylor Hall,CAR,G,0 0 0 2 0 1 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 1
 Taylor Hall,CAR,P,0 0 0 2 2 1 0 0 0 1 0 1 0 2 1 0 1 3 1 1 0 0 1 2 0 0 0 2 1 1
@@ -2302,10 +2310,10 @@ Taylor Makar,COL,SOG,0 1 0 0 0 2 2 0 1
 Taylor Raddysh,NYR,A,0 1 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0
 Taylor Raddysh,NYR,P,0 1 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0
 Taylor Raddysh,NYR,SOG,0 1 2 0 0 0 0 0 0 1 0 0 1 0 0 1 0 1 0
-Teddy Blueger,TOR,A,0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0
-Teddy Blueger,TOR,G,0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-Teddy Blueger,TOR,P,0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 2 0 0 0 0 1 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0
-Teddy Blueger,TOR,SOG,1 0 0 1 0 1 1 3 2 2 0 1 1 3 0 2 0 0 3 2 0 0 2 0 2 2 0 1 4 1 0 4 0 1 0 0 2 1 1 3 1
+Teddy Blueger,TOR,A,0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0
+Teddy Blueger,TOR,G,0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Teddy Blueger,TOR,P,0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 2 0 0 0 0 1 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0
+Teddy Blueger,TOR,SOG,1 0 0 1 0 1 1 3 2 2 0 1 1 3 0 2 0 0 3 2 0 0 2 0 2 2 0 1 4 1 0 4 0 1 0 0 2 1 1 3 1 2
 Teuvo Teravainen,CHI,A,0 1 1 0 1 0 0 0 0 1 0 0 0 0 0 2 0 0 0 0 0 0 1 1 0 0 0 0 0 0 1 1 0 0
 Teuvo Teravainen,CHI,G,0 0 0 0 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0 0 1 1 0 0 0
 Teuvo Teravainen,CHI,P,0 1 1 0 3 0 0 0 0 1 0 0 0 0 0 2 0 0 0 0 0 0 3 1 0 0 0 0 0 1 2 1 0 0
@@ -2336,13 +2344,13 @@ Timo Meier,NJ,SOG,4 6 8 4 1 2 2 3 8 5 3 0 1 2 2 6 8 5 3 4 3 3 3 5 2 5 3 4 1 1 4 
 Timothy Liljegren,WSH,A,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1
 Timothy Liljegren,WSH,P,0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1
 Timothy Liljegren,WSH,SOG,0 1 1 2 0 0 0 1 0 0 1 0 0 0 0 0 1 1 2 1 0 0 2 0 3 1 0 1 1 1 2 1
-Tom Willander,VAN,A,0 1 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1
-Tom Willander,VAN,P,0 1 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1
-Tom Willander,VAN,SOG,0 0 0 1 0 1 2 2 1 0 0 1 1 0 3 0 3 1 1 0 2 0 2 0 1 0 2 1 0 0 2 0 2 0 1 1
-Tom Wilson,WSH,A,1 0 2 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 1 0 1 0 1 0 0 0 0 0 0 1
-Tom Wilson,WSH,G,0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0
-Tom Wilson,WSH,P,1 0 3 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 0 1 0 0 0 1 0 2 0 1 1 0 0 0 0 0 1
-Tom Wilson,WSH,SOG,0 2 2 3 3 0 5 1 3 3 1 3 2 1 0 0 2 2 0 1 2 3 1 1 2 2 4 0 1 2 0 1 1 1 0 2
+Tom Willander,VAN,A,0 1 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 1
+Tom Willander,VAN,P,0 1 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 1
+Tom Willander,VAN,SOG,0 0 0 1 0 1 2 2 1 0 0 1 1 0 3 0 3 1 1 0 2 0 2 0 1 0 2 1 0 0 2 0 2 0 1 1 2
+Tom Wilson,WSH,A,1 0 2 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 1 0 1 0 1 0 0 0 0 0 0 1 1
+Tom Wilson,WSH,G,0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0
+Tom Wilson,WSH,P,1 0 3 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 0 1 0 0 0 1 0 2 0 1 1 0 0 0 0 0 1 1
+Tom Wilson,WSH,SOG,0 2 2 3 3 0 5 1 3 3 1 3 2 1 0 0 2 2 0 1 2 3 1 1 2 2 4 0 1 2 0 1 1 1 0 2 1
 Tomas Hertl,VGK,A,0 0 0 2 0 0 1 0 0 0 0 0 0 0 0 1 0 1 0 1 1 1 0 1 1 0 1 0 2 0 0 0 0 1 0 0 0 0 1 1 0
 Tomas Hertl,VGK,G,0 1 0 2 0 0 0 1 0 0 0 0 1 0 0 0 2 0 2 0 0 0 0 0 1 0 0 1 0 0 1 0 0 0 0 1 0 1 0 0 0
 Tomas Hertl,VGK,P,0 1 0 4 0 0 1 1 0 0 0 0 1 0 0 1 2 1 2 1 1 1 0 1 2 0 1 1 2 0 1 0 0 1 0 1 0 1 1 1 0
@@ -2369,10 +2377,10 @@ Trevor Connelly,VGK,A,0 0 0 1 0 1 0 0 0 1 0 0 1 1 0 0 0 0 0 0 0 0 2 1 1 1 0 1 0 
 Trevor Connelly,VGK,G,1 0 0 0 0 1 0 1 0 1 0 0 0 0 0 1 1 1 0 0 0 0 0 0 0 2 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0
 Trevor Connelly,VGK,P,1 0 0 1 0 2 0 1 0 2 0 0 1 1 0 1 1 1 0 0 0 0 2 1 1 3 0 2 0 0 1 1 0 0 1 1 1 0 1 0 0
 Trevor Connelly,VGK,SOG,4 0 2 0 3 6 0 2 1 2 1 0 1 2 2 1 4 2 1 2 4 3 6 4 3 5 0 4 1 3 1 1 0 2 7 1 0 0 3 2 2
-Trevor Moore,LA,A,0 0 0 0 1 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0
-Trevor Moore,LA,G,1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 1 1 0 0 1 1 0 0 0 0 0 0 0 0 0 0
-Trevor Moore,LA,P,1 0 0 0 1 0 0 0 0 1 0 1 1 0 0 0 1 0 0 1 1 1 0 1 1 0 0 0 0 0 0 0 0 0 0
-Trevor Moore,LA,SOG,2 2 2 1 4 3 0 3 1 0 2 3 3 2 1 1 5 2 1 6 1 2 1 2 2 3 3 0 1 4 1 2 2 0 2
+Trevor Moore,LA,A,0 0 0 0 1 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Trevor Moore,LA,G,1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 0 1 1 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0
+Trevor Moore,LA,P,1 0 0 0 1 0 0 0 0 1 0 1 1 0 0 0 1 0 0 1 1 1 0 1 1 0 0 0 0 0 0 0 0 0 0 0
+Trevor Moore,LA,SOG,2 2 2 1 4 3 0 3 1 0 2 3 3 2 1 1 5 2 1 6 1 2 1 2 2 3 3 0 1 4 1 2 2 0 2 1
 Trevor Zegras,PHI,A,0 0 1 0 1 0 0 0 0 0 3 0 2 1 1 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 1 0 0
 Trevor Zegras,PHI,G,0 0 0 0 0 0 0 1 0 1 0 1 0 1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0
 Trevor Zegras,PHI,P,0 0 1 0 1 0 0 1 0 1 3 1 2 2 1 0 1 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 1 0 1 1 1 0 0
@@ -2385,10 +2393,10 @@ Tristan Luneau,ANA,A,1 0 0 0 0 0 1 0 0 0 2 1 0 2 1 1 0 0 0 1 0 0 0 0 0 0 1 2 0 2
 Tristan Luneau,ANA,G,0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 1 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0
 Tristan Luneau,ANA,P,1 0 0 0 0 0 1 0 0 0 3 1 1 2 1 1 1 1 0 1 0 0 0 0 0 0 1 3 0 2 1 1 0 0 0 0 0 0 0 1 0
 Tristan Luneau,ANA,SOG,0 1 0 0 0 2 1 1 2 0 2 2 3 1 2 1 3 2 0 3 4 1 1 5 0 2 3 1 1 0 2 0 2 1 3 2 0 2 0 3 3
-Troy Stecher,TOR,A,0 0 0 0 0 0 0 0 1 0 0 0 0 1 1 0 0 0 0 0 1 0 0 0 1 0 1 0 1 0 0 0 0 1 0 0 0 0 0 0 0
-Troy Stecher,TOR,G,0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-Troy Stecher,TOR,P,0 0 0 0 0 0 0 0 1 0 0 1 1 1 1 0 0 0 0 0 1 0 0 0 1 0 1 0 1 0 0 0 0 1 0 0 0 0 0 0 0
-Troy Stecher,TOR,SOG,0 0 2 1 1 1 0 1 0 1 2 1 3 1 4 1 0 2 1 1 4 1 0 1 1 0 0 0 1 0 0 2 1 1 2 1 2 1 0 2 1
+Troy Stecher,TOR,A,0 0 0 0 0 0 0 0 1 0 0 0 0 1 1 0 0 0 0 0 1 0 0 0 1 0 1 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0
+Troy Stecher,TOR,G,0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Troy Stecher,TOR,P,0 0 0 0 0 0 0 0 1 0 0 1 1 1 1 0 0 0 0 0 1 0 0 0 1 0 1 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0
+Troy Stecher,TOR,SOG,0 0 2 1 1 1 0 1 0 1 2 1 3 1 4 1 0 2 1 1 4 1 0 1 1 0 0 0 1 0 0 2 1 1 2 1 2 1 0 2 1 0
 Troy Terry,ANA,A,0 0 1 1 0 0 0 0 0 0 1 0 0 0
 Troy Terry,ANA,P,0 0 1 1 0 0 0 0 0 0 1 1 0 0
 Troy Terry,ANA,SOG,0 2 1 1 2 1 2 2 2 4 0 2 0 0
@@ -2398,9 +2406,9 @@ Ty Dellandrea,SJ,SOG,0 1 1 2 1 0 0 0 1 3 1 0 2 0 0 2 1 1 1 0 1 2 2 0 0 1 0 2 1
 Ty Emberson,EDM,A,0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0
 Ty Emberson,EDM,P,0 0 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0
 Ty Emberson,EDM,SOG,0 0 0 0 1 0 3 0 2 1 0 0 0 3 1 0 1 0 0 0 1 1 0 0 0 2 1 0 2 1 0 2 0 0
-Ty Mueller,VAN,A,0 0 0 0 0 0 1 0 0 1 2 0 1 0 0 0 0
-Ty Mueller,VAN,P,0 0 0 0 0 0 1 0 0 1 2 0 1 0 0 0 0
-Ty Mueller,VAN,SOG,1 1 0 1 0 0 0 0 3 2 2 0 0 1 0 1 2
+Ty Mueller,VAN,A,0 0 0 0 0 0 1 0 0 1 2 0 1 0 0 0 0 1
+Ty Mueller,VAN,P,0 0 0 0 0 0 1 0 0 1 2 0 1 0 0 0 0 1
+Ty Mueller,VAN,SOG,1 1 0 1 0 0 0 0 3 2 2 0 0 1 0 1 2 1
 Tye Kartye,NYR,A,0 0 1 1 0 0 0 2 0 0 1 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 1 0
 Tye Kartye,NYR,G,0 0 0 0 0 0 2 0 0 0 0 1 0 1 0 0 1 1 0 1 0 0 0 0 0 0 0 1 0 1 0 0 0 1 0 0 0 0 0 0
 Tye Kartye,NYR,P,0 0 1 1 0 0 2 2 0 0 1 1 0 2 0 1 1 1 0 1 0 0 0 0 0 0 0 2 0 1 0 0 0 1 0 0 0 1 1 0
@@ -2431,24 +2439,24 @@ Tyson Foerster,PHI,G,0 0 0 1 0 0 0 0 0 0 0 1 0 0 0 1 0 0 0 1 0 0 0 1 0 0 1 0 0 0
 Tyson Foerster,PHI,P,0 0 0 1 0 0 0 0 0 0 0 1 1 0 0 1 1 0 0 1 1 0 0 3 0 2 2 0 1 0 0 0 3 0 0 1 0 0 1 0
 Tyson Foerster,PHI,SOG,1 2 3 4 3 1 1 2 2 3 3 3 3 1 1 3 1 2 0 3 1 1 1 2 3 2 1 2 2 5 0 5 6 1 0 2 1 1 1 1
 Tyson Hinds,ANA,SOG,0 4 2 0 1 1 1 2 2 3 0 0 0 2 2 2 0
-Tyson Kozak,BUF,A,0 0 0 0 0 0 0 0 1 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0
-Tyson Kozak,BUF,P,0 0 0 0 1 0 0 0 1 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0
-Tyson Kozak,BUF,SOG,0 0 1 0 1 0 0 0 1 1 2 0 0 1 0 0 0 0 1 1 2 2 2 0
-Uvis Balinskis,FLA,A,0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0
-Uvis Balinskis,FLA,P,0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0
-Uvis Balinskis,FLA,SOG,1 0 1 0 0 0 1 1 1 4 1 0 0 2 2 1 2 1 0 3 0 2
+Tyson Kozak,BUF,A,0 0 0 0 0 0 0 0 1 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0
+Tyson Kozak,BUF,P,0 0 0 0 1 0 0 0 1 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0
+Tyson Kozak,BUF,SOG,0 0 1 0 1 0 0 0 1 1 2 0 0 1 0 0 0 0 1 1 2 2 2 0 1
+Uvis Balinskis,FLA,A,0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0 0
+Uvis Balinskis,FLA,P,0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0 1
+Uvis Balinskis,FLA,SOG,1 0 1 0 0 0 1 1 1 4 1 0 0 2 2 1 2 1 0 3 0 2 3
 Valeri Nichushkin,CBJ,A,1 0 0 0 1 0 0 1 1 1 0 0 1 0 0 1 0 1 0 1 0 0 0 0 1 0 0 0 1 0 0 1 0 4 1 1 1 0 1
 Valeri Nichushkin,CBJ,G,0 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0 0 0 0 0 0 0 0
 Valeri Nichushkin,CBJ,P,1 0 0 1 1 0 0 1 1 1 0 0 2 0 0 1 0 1 0 1 0 0 0 0 1 0 2 0 1 0 0 1 0 4 1 1 1 0 1
 Valeri Nichushkin,CBJ,SOG,0 2 1 4 2 0 1 0 2 1 1 3 1 1 0 4 0 0 3 4 1 0 3 3 3 1 3 0 2 0 1 2 2 4 1 2 1 2 1
-Vasily Podkolzin,EDM,A,0 1 1 0 0 0 0 2 1 0 0 0 0 0 0 0 0 0 1 0 0 0 1 1 0 1 0 1 0 0 1 0 0 0 0 0 1 0 0 0 0
-Vasily Podkolzin,EDM,G,2 1 0 1 1 2 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 1 2 0 1 0 1 0 0 0 2 1 0 0 0 0 0 0 0 2 0
-Vasily Podkolzin,EDM,P,2 2 1 1 1 2 0 2 1 0 0 1 0 1 0 0 0 0 1 0 0 1 3 1 1 1 1 1 0 0 3 1 0 0 0 0 1 0 0 2 0
-Vasily Podkolzin,EDM,SOG,7 4 2 3 1 3 2 0 0 3 1 1 2 2 1 1 2 1 1 3 2 2 2 1 3 1 2 0 3 1 3 3 3 1 1 3 2 3 3 3 2
-Victor Eklund,NYI,A,0 1 0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 1 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 1 1 1 0 0
-Victor Eklund,NYI,G,0 1 0 0 0 0 0 0 1 1 0 0 0 0 1 1 1 1 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0
-Victor Eklund,NYI,P,0 2 0 0 0 0 0 0 1 1 0 0 1 0 2 1 1 1 1 0 0 0 0 1 0 0 1 0 0 0 1 0 1 0 1 1 1 0 0
-Victor Eklund,NYI,SOG,2 1 2 0 0 3 0 0 4 3 0 3 0 1 3 2 2 2 1 1 1 0 3 3 0 0 0 0 1 0 3 1 1 2 0 1 1 0 1
+Vasily Podkolzin,EDM,A,0 1 1 0 0 0 0 2 1 0 0 0 0 0 0 0 0 0 1 0 0 0 1 1 0 1 0 1 0 0 1 0 0 0 0 0 1 0 0 0 0 0
+Vasily Podkolzin,EDM,G,2 1 0 1 1 2 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 1 2 0 1 0 1 0 0 0 2 1 0 0 0 0 0 0 0 2 0 1
+Vasily Podkolzin,EDM,P,2 2 1 1 1 2 0 2 1 0 0 1 0 1 0 0 0 0 1 0 0 1 3 1 1 1 1 1 0 0 3 1 0 0 0 0 1 0 0 2 0 1
+Vasily Podkolzin,EDM,SOG,7 4 2 3 1 3 2 0 0 3 1 1 2 2 1 1 2 1 1 3 2 2 2 1 3 1 2 0 3 1 3 3 3 1 1 3 2 3 3 3 2 2
+Victor Eklund,NYI,A,0 1 0 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 1 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 1 1 1 0 0 0
+Victor Eklund,NYI,G,0 1 0 0 0 0 0 0 1 1 0 0 0 0 1 1 1 1 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0
+Victor Eklund,NYI,P,0 2 0 0 0 0 0 0 1 1 0 0 1 0 2 1 1 1 1 0 0 0 0 1 0 0 1 0 0 0 1 0 1 0 1 1 1 0 0 0
+Victor Eklund,NYI,SOG,2 1 2 0 0 3 0 0 4 3 0 3 0 1 3 2 2 2 1 1 1 0 3 3 0 0 0 0 1 0 3 1 1 2 0 1 1 0 1 0
 Victor Hedman,TB,A,0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1
 Victor Hedman,TB,G,0 0 0 0 0 0 1 0 1 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 0 0
 Victor Hedman,TB,P,0 0 0 0 1 1 1 0 1 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 1 1
@@ -2472,13 +2480,13 @@ Ville Koivunen,PIT,P,1 1 0 0 0 1 0 0 1 1 0 0 0 0 1 0 0 0 0 0 2 1 0 0 1 0 1 0 0 0
 Ville Koivunen,PIT,SOG,2 1 1 0 1 1 2 0 0 3 1 0 0 0 0 1 1 0 2 2 2 2 0 2 0 3 1 0 0 0 0 4 3 0 2
 Ville Ottavainen,SEA,P,0 0 0 1 0 0 0 0 0 0 0 1
 Ville Ottavainen,SEA,SOG,0 2 1 1 1 2 4 2 0 2 0 1
-Vince Dunn,SEA,A,2 0 1 0 0 1 0 1 0 0 1 0 1 0 0 0 0 0 1 0 0 0 0 0 0 2 0 0 0 0 1 0 0 1 0 1 0
-Vince Dunn,SEA,G,1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 1 0 0 0 0 0 1 1 0 1 0 0 0 0 0
-Vince Dunn,SEA,P,3 0 1 0 1 1 0 1 0 0 1 0 1 0 0 1 0 0 1 0 1 0 1 0 0 2 0 0 1 1 1 1 0 1 0 1 0
-Vince Dunn,SEA,SOG,2 1 0 1 2 2 4 1 3 1 1 4 2 0 4 6 1 1 2 3 2 2 5 0 2 1 0 0 4 3 2 3 2 0 0 2 1
-Vincent Desharnais,WSH,A,0 0 0 1 0 0 0 2 0 0 0 1 0 1 0 0 0 0 2 0 0
-Vincent Desharnais,WSH,P,0 0 0 1 0 0 0 2 0 0 0 1 0 1 0 0 0 0 2 0 0
-Vincent Desharnais,WSH,SOG,0 1 0 0 0 1 0 0 1 0 0 0 0 1 1 1 1 0 0 0 0
+Vince Dunn,SEA,A,2 0 1 0 0 1 0 1 0 0 1 0 1 0 0 0 0 0 1 0 0 0 0 0 0 2 0 0 0 0 1 0 0 1 0 1 0 0
+Vince Dunn,SEA,G,1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 0 1 0 0 0 0 0 1 1 0 1 0 0 0 0 0 0
+Vince Dunn,SEA,P,3 0 1 0 1 1 0 1 0 0 1 0 1 0 0 1 0 0 1 0 1 0 1 0 0 2 0 0 1 1 1 1 0 1 0 1 0 0
+Vince Dunn,SEA,SOG,2 1 0 1 2 2 4 1 3 1 1 4 2 0 4 6 1 1 2 3 2 2 5 0 2 1 0 0 4 3 2 3 2 0 0 2 1 2
+Vincent Desharnais,WSH,A,0 0 0 1 0 0 0 2 0 0 0 1 0 1 0 0 0 0 2 0 0 0
+Vincent Desharnais,WSH,P,0 0 0 1 0 0 0 2 0 0 0 1 0 1 0 0 0 0 2 0 0 0
+Vincent Desharnais,WSH,SOG,0 1 0 0 0 1 0 0 1 0 0 0 0 1 1 1 1 0 0 0 0 1
 Vincent Trocheck,UTA,A,1 0 0 0 0 0 0 1 0 0 0 2 0 1 1 0 1 0 0 0 0 0 1 0 1 1 1 0 0 1 0 0 0 0 0 0 0 0 0 0 3
 Vincent Trocheck,UTA,G,0 0 0 1 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 1 1 0 0 0 0 1 2 0 0 0 1 0 0 0 0 0 0 0
 Vincent Trocheck,UTA,P,1 0 0 1 0 0 1 1 0 0 1 2 0 1 1 0 1 0 0 0 0 1 2 1 1 1 1 0 1 3 0 0 0 1 0 0 0 0 0 0 3
@@ -2520,10 +2528,10 @@ William Karlsson,VGK,A,0 0 0 0 1 0 0 0 1 1 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 1 0 0 0
 William Karlsson,VGK,G,0 0 0 0 0 0 1 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 2 1 0 0 0 3 2 0 0 1 0 0 0 0 0 0 1 1 1
 William Karlsson,VGK,P,0 0 0 0 1 0 1 1 1 1 0 0 0 1 0 0 0 0 0 1 0 1 2 1 0 1 0 3 2 0 0 1 0 0 0 1 1 0 1 1 1
 William Karlsson,VGK,SOG,1 2 2 1 1 3 3 2 1 1 3 1 1 1 1 1 2 0 5 0 5 4 4 2 2 1 1 5 4 1 3 2 3 1 1 1 2 4 3 1 3
-William Nylander,TOR,A,0 0 1 2 0 3 1 0 0 1 1 1 0 0 0 1 0 0 0 0 0 0 0 2 1 0 0 0 0 0 0 0 0 0 1 1 0 0 1 1 3
-William Nylander,TOR,G,2 0 0 1 0 2 0 0 0 0 1 0 2 1 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0
-William Nylander,TOR,P,2 0 1 3 0 5 1 0 0 1 2 1 2 1 0 2 0 1 0 0 0 0 0 2 1 0 0 0 0 0 0 0 1 0 1 1 0 0 1 1 3
-William Nylander,TOR,SOG,5 1 2 1 5 4 4 5 1 3 2 1 3 4 3 2 3 4 3 0 1 1 2 1 1 0 3 2 2 4 1 2 2 3 1 4 0 1 3 5 1
+William Nylander,TOR,A,0 0 1 2 0 3 1 0 0 1 1 1 0 0 0 1 0 0 0 0 0 0 0 2 1 0 0 0 0 0 0 0 0 0 1 1 0 0 1 1 3 0
+William Nylander,TOR,G,2 0 0 1 0 2 0 0 0 0 1 0 2 1 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0
+William Nylander,TOR,P,2 0 1 3 0 5 1 0 0 1 2 1 2 1 0 2 0 1 0 0 0 0 0 2 1 0 0 0 0 0 0 0 1 0 1 1 0 0 1 1 3 0
+William Nylander,TOR,SOG,5 1 2 1 5 4 4 5 1 3 2 1 3 4 3 2 3 4 3 0 1 1 2 1 1 0 3 2 2 4 1 2 2 3 1 4 0 1 3 5 1 3
 William Stromgren,CGY,G,1 0 1 0 0 0
 William Stromgren,CGY,P,1 0 1 0 0 0
 William Stromgren,CGY,SOG,2 1 1 0 0 0
@@ -2560,10 +2568,10 @@ Zac Jones,UTA,A,0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1
 Zac Jones,UTA,G,0 2 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0
 Zac Jones,UTA,P,0 2 0 0 0 0 0 0 1 0 0 0 1 0 0 0 1
 Zac Jones,UTA,SOG,2 4 2 2 0 2 0 1 1 1 2 0 3 0 2 2 0
-Zach Benson,BUF,A,1 0 0 0 0 1 1 2 1 0 1 0 2 2 1 1 0 0 0 0 1 0 1 2 1 0 2 0 1 1 2 0 1 1 0 1 0
-Zach Benson,BUF,G,0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 1 0 1 1 1 2 0 0 0 1 0 1 2 1 0 1
-Zach Benson,BUF,P,1 0 0 0 0 1 1 2 1 0 1 1 3 2 1 1 0 0 0 0 1 1 1 3 2 1 4 0 1 1 3 0 2 3 1 1 1
-Zach Benson,BUF,SOG,1 1 2 4 1 2 0 4 3 1 2 5 3 4 3 3 3 4 2 2 1 2 3 4 1 2 3 7 2 1 2 1 4 2 1 1 3
+Zach Benson,BUF,A,1 0 0 0 0 1 1 2 1 0 1 0 2 2 1 1 0 0 0 0 1 0 1 2 1 0 2 0 1 1 2 0 1 1 0 1 0 1
+Zach Benson,BUF,G,0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 1 0 1 1 1 2 0 0 0 1 0 1 2 1 0 1 1
+Zach Benson,BUF,P,1 0 0 0 0 1 1 2 1 0 1 1 3 2 1 1 0 0 0 0 1 1 1 3 2 1 4 0 1 1 3 0 2 3 1 1 1 2
+Zach Benson,BUF,SOG,1 1 2 4 1 2 0 4 3 1 2 5 3 4 3 3 3 4 2 2 1 2 3 4 1 2 3 7 2 1 2 1 4 2 1 1 3 5
 Zach Bogosian,MIN,A,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 1 0 0 1 0 0 0 1 0
 Zach Bogosian,MIN,G,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 0
 Zach Bogosian,MIN,P,0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 1 0 1 0 1 0 0 1 0 0 0 2 0
